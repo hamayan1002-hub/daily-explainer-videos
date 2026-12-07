@@ -1,0 +1,117 @@
+{
+  "video_id": "venus_full_001",
+  "title": "Why Astronauts Can Never Walk on Venus (Even for 1 Second)",
+  "description": "Venus is almost the same size as Earth, formed from the same materials, and orbits right next door. So why would a human last less than a second on its surface?\n\nIn this video we look at the crushing pressure, the 465°C heat, the sulfuric acid clouds, a rotation slower than its own year, a planet that spins backwards, volcanoes that may still be erupting, and the surprising Earth-like layer high in its atmosphere. We also cover NASA's upcoming VERITAS and DAVINCI missions and ESA's EnVision.\n\nFacts are based on NASA and ESA public mission information.",
+  "tags": [
+    "venus",
+    "space",
+    "astronomy",
+    "planets",
+    "science facts",
+    "solar system",
+    "universe",
+    "nasa",
+    "venera",
+    "greenhouse effect",
+    "space documentary",
+    "space facts"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Venus Mariner 10",
+      "highlight_text": "EARTH'S TWIN?",
+      "narration": "Venus is almost the same size as Earth. It formed from the same materials, and it orbits right next door. For centuries, people imagined oceans and jungles hidden under its bright clouds."
+    },
+    {
+      "source": "nasa",
+      "query": "Venus surface Magellan",
+      "highlight_text": "465°C / 870°F",
+      "narration": "The reality is far worse. The surface of Venus sits at about 465 degrees Celsius, or 870 degrees Fahrenheit. That is hot enough to melt lead, day and night, at the poles and at the equator."
+    },
+    {
+      "source": "nasa",
+      "query": "Mercury MESSENGER",
+      "highlight_text": "HOTTER THAN MERCURY",
+      "narration": "Here is the strange part. Mercury is much closer to the Sun, yet Venus is the hottest planet in the solar system. Distance is not the reason. The air is."
+    },
+    {
+      "source": "pixabay",
+      "query": "greenhouse effect",
+      "highlight_text": "96% CARBON DIOXIDE",
+      "narration": "The atmosphere of Venus is about 96 percent carbon dioxide. It traps heat so efficiently that sunlight gets in, but the warmth can never escape. Scientists call this a runaway greenhouse effect."
+    },
+    {
+      "source": "pixabay",
+      "query": "deep sea",
+      "highlight_text": "90x EARTH PRESSURE",
+      "narration": "That atmosphere is also incredibly heavy. Standing on Venus would feel like being about 900 meters under the ocean, with roughly 90 times the pressure we feel on Earth."
+    },
+    {
+      "source": "nasa",
+      "query": "Venus clouds",
+      "highlight_text": "SULFURIC ACID CLOUDS",
+      "narration": "Then there are the clouds. They are not made of water. They are made of droplets of sulfuric acid, wrapping the entire planet in a thick, yellowish blanket."
+    },
+    {
+      "source": "nasa",
+      "query": "Venus Moon night sky",
+      "highlight_text": "BRIGHTEST AFTER THE MOON",
+      "narration": "Those clouds are also why Venus shines so brightly. They reflect about 70 percent of the sunlight that hits them, making Venus the brightest natural object in our night sky after the Moon. Ancient skywatchers called it the morning star and the evening star."
+    },
+    {
+      "source": "nasa",
+      "query": "Venera lander",
+      "highlight_text": "SURVIVED 127 MINUTES",
+      "narration": "Humans have actually landed machines there. In 1982, the Soviet Venera 13 probe touched down and sent back color photos. It survived for 127 minutes before the heat and pressure destroyed it."
+    },
+    {
+      "source": "pixabay",
+      "query": "venus planet",
+      "highlight_text": "1 SPIN = 243 EARTH DAYS",
+      "narration": "Time works differently there, too. Venus spins so slowly that one full rotation takes 243 Earth days. That is longer than its year, which takes only 225 days."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunrise clouds",
+      "highlight_text": "SUN RISES IN THE WEST",
+      "narration": "And it spins backwards. If you could stand on Venus and see through the clouds, the Sun would rise in the west and set in the east."
+    },
+    {
+      "source": "pixabay",
+      "query": "storm clouds timelapse",
+      "highlight_text": "360 KM/H WINDS",
+      "narration": "High above the surface, winds race around the planet at about 360 kilometers per hour, circling all of Venus in just four Earth days. Down below, the air barely moves."
+    },
+    {
+      "source": "nasa",
+      "query": "Maat Mons",
+      "highlight_text": "A WORLD OF VOLCANOES",
+      "narration": "The surface itself is covered in volcanoes, more than on any other planet we know. Radar images from NASA's Magellan mission revealed huge lava plains and mountains like Maat Mons."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano eruption lava",
+      "highlight_text": "STILL ACTIVE?",
+      "narration": "And Venus may still be alive. In 2023, scientists comparing old Magellan images found a volcanic vent that appeared to change shape, a likely sign of a recent eruption."
+    },
+    {
+      "source": "pixabay",
+      "query": "above the clouds",
+      "highlight_text": "50 KM UP",
+      "narration": "Strangely, the most Earth-like place in the solar system might also be on Venus. About 50 kilometers above the surface, the pressure and temperature are close to what we feel at home."
+    },
+    {
+      "source": "pixabay",
+      "query": "space probe",
+      "highlight_text": "THE NEXT MISSIONS",
+      "narration": "In the coming years, NASA's VERITAS and DAVINCI missions, along with Europe's EnVision, plan to return to Venus to learn how Earth's twin became a hellscape."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth Blue Marble",
+      "highlight_text": "NOT EVEN 1 SECOND",
+      "narration": "Understanding Venus helps us understand Earth, two similar worlds that took very different paths. So, could you walk on Venus for even one second? Not a chance."
+    }
+  ]
+}

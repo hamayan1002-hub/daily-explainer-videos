@@ -1,0 +1,20 @@
+{
+  "video_id": "space_mystery_001",
+  "title": "Why Astronauts Can Never Walk on Venus (Even for 1 Second)",
+  "description": "Venus is often called Earth's twin, yet its surface is a deadly inferno. Here is why no human could survive even one second on the second planet from the Sun.",
+  "tags": ["space", "venus", "astronomy", "science facts", "universe"],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Venus surface planet",
+      "highlight_text": "465°C / 870°F",
+      "narration": "At first glance, Venus looks like Earth's twin sister. But its surface temperature reaches a scorching 465 degrees Celsius, hot enough to melt lead."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano lava",
+      "highlight_text": "90x EARTH PRESSURE",
+      "narration": "Even if you survived the heat, the atmospheric pressure would crush you instantly, equivalent to standing 900 meters underwater."
+    }
+  ]
+}

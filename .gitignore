@@ -1,0 +1,7 @@
+.env
+assets/*
+!assets/.gitkeep
+!assets/media_cache.json
+output/
+input/*.error
+__pycache__/
