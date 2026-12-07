@@ -1,0 +1,129 @@
+{
+  "video_id": "dead_sea_floating",
+  "title": "Why You Can't Sink in the Dead Sea (And Why It's Shrinking)",
+  "description": "In the Dead Sea, people float so easily they can sit up in the water as if in an invisible chair. What makes this lake so different from every ocean on Earth?\n\nIn this video we look at how much salt the Dead Sea really holds, why salty water pushes you up, why its shore is the lowest exposed land on the planet, why its level drops by around a meter every year, the sinkholes that follow, the salt that piles up on its floor, and the tiny microbes that prove it is not completely dead.\n\nFacts are based on publicly available information from NASA Earth Observatory, the USGS, Encyclopaedia Britannica and peer-reviewed research.",
+  "tags": [
+    "dead sea",
+    "floating",
+    "salt lake",
+    "geography",
+    "earth science",
+    "science facts",
+    "buoyancy",
+    "lowest place on earth",
+    "salt",
+    "lakes",
+    "nature",
+    "explainer",
+    "physics"
+  ],
+  "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/getting-saltier-145373/",
+    "https://water.usgs.gov/edu/gallery/dead-sea-floating.html",
+    "https://www.britannica.com/facts/Dead-Sea",
+    "https://britannica.com/place/Dead-Sea/Human-imprint",
+    "https://manoa.hawaii.edu/exploringourfluidearth/physical/density-effects/measuring-salinity/weird-science-salty-lakes",
+    "https://ui.adsabs.harvard.edu/abs/2016HydJ...24..601Y/abstract",
+    "https://cris.bgu.ac.il/en/publications/salt-dissolution-and-sinkhole-formation-along-the-dead-sea-shore-2/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4389652",
+    "https://microbewiki.kenyon.edu/index.php/Hypersaline_Lakes_and_the_Dead_Sea"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "dead sea salt",
+      "highlight_text": "YOU CAN'T SINK",
+      "narration": "There is a lake where you can lie back, put your hands behind your head, and simply float. Trying to sink here is almost harder than trying to swim."
+    },
+    {
+      "source": "nasa",
+      "query": "Dead Sea",
+      "highlight_text": "A LAKE, NOT A SEA",
+      "narration": "This is the Dead Sea. Despite its name, it is actually a landlocked salt lake. It sits at the bottom of a deep rift valley, fed mainly by the Jordan River."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt crystals",
+      "highlight_text": "ABOUT 1/3 SALT",
+      "narration": "What makes it special is salt. Roughly a third of the water's weight is dissolved salt and minerals. NASA describes it as nearly ten times saltier than the ocean."
+    },
+    {
+      "source": "pixabay",
+      "query": "desert heat",
+      "highlight_text": "NO WAY OUT",
+      "narration": "Why so salty? Water flows into the Dead Sea, but no river flows out. In the hot, dry climate, water escapes only by evaporating, leaving its salts behind, year after year."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea swimmer",
+      "highlight_text": "DENSER THAN YOU",
+      "narration": "All that salt makes the water much denser than fresh water or seawater. Your body pushes aside water that is heavier than you are, so the lake pushes you upward."
+    },
+    {
+      "source": "pixabay",
+      "query": "swimming pool",
+      "highlight_text": "THE BUOYANCY TRICK",
+      "narration": "In a normal pool, your body is only slightly lighter than the water, so you float low. In the Dead Sea, you ride so high that visitors can sit upright, as if in a chair."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt lake",
+      "highlight_text": "LOWEST LAND ON EARTH",
+      "narration": "The Dead Sea holds another record. Its shoreline is the lowest exposed land on Earth. NASA put it at around 435 meters below sea level in 2019, and that number keeps growing."
+    },
+    {
+      "source": "pixabay",
+      "query": "dry lake bed",
+      "highlight_text": "~1 METER PER YEAR",
+      "narration": "That is because the lake is shrinking. According to NASA, its surface has been dropping by about one point two meters per year in recent decades, faster than in the 1970s and 1980s."
+    },
+    {
+      "source": "pixabay",
+      "query": "river valley",
+      "highlight_text": "LESS RIVER WATER",
+      "narration": "The main reason is that much of the water from the Jordan River is now used by surrounding communities before it reaches the lake. With less water flowing in, evaporation wins."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt mine",
+      "highlight_text": "SALT FROM THE SEA",
+      "narration": "Lake water is also pumped into huge evaporation ponds. As they dry, companies harvest sodium chloride and potassium salts. Potash for fertilizer has been produced here since 1929."
+    },
+    {
+      "source": "pixabay",
+      "query": "cracked earth",
+      "highlight_text": "SINKHOLES",
+      "narration": "As the shoreline retreats, fresh groundwater moves in and dissolves buried salt layers. That leaves hidden cavities, and the ground above can suddenly collapse into sinkholes."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt crust",
+      "highlight_text": "+10 CM OF SALT A YEAR",
+      "narration": "The lake is now so salty that salt crystals fall out of the water and coat the bottom. NASA reports this layer has grown about ten centimeters thicker every year."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope bacteria",
+      "highlight_text": "NOT TRULY DEAD",
+      "narration": "So is the Dead Sea really dead? No fish can live in it. But scientists have found hardy microbes that survive in its brine, and after rainy winters, algae and red microbes have bloomed."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt shore",
+      "highlight_text": "AT THE EDGE OF LIFE",
+      "narration": "Those microbes live near the limit of what life can handle. The water is so salty and so rich in magnesium that very few organisms on the planet could survive there."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset lake",
+      "highlight_text": "A LAKE IN DANGER",
+      "narration": "Scientists keep studying ways to slow the decline. The Dead Sea has existed for thousands of years, yet its future now depends on how people use water."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea surface",
+      "highlight_text": "SALT = FLOAT",
+      "narration": "So why can't you sink in the Dead Sea? Because about a third of its weight is salt, making the water far denser than your body. It pushes you up before you can go down."
+    }
+  ]
+}

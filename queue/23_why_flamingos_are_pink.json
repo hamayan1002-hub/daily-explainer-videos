@@ -1,0 +1,128 @@
+{
+  "video_id": "why_flamingos_are_pink",
+  "title": "Why Are Flamingos Pink? (They Aren't Born That Way)",
+  "description": "Flamingo chicks hatch white-grey, and a flamingo that stops eating the right food can slowly fade to pale pink or even white. So where does that famous color really come from?\n\nIn this video we look at carotenoid pigments, the algae and brine shrimp that carry them, how flamingos filter feed with their heads upside down, the whirlpools they create to trap food, the natural makeup greater flamingos apply during breeding season, and why their color works as a signal to other flamingos.\n\nFacts are based on publicly available information from the Smithsonian's National Zoo, Stanford University, UC Berkeley and peer-reviewed research.",
+  "tags": [
+    "flamingo",
+    "why are flamingos pink",
+    "birds",
+    "animals",
+    "carotenoids",
+    "brine shrimp",
+    "filter feeding",
+    "wildlife",
+    "nature",
+    "animal facts",
+    "biology",
+    "science facts"
+  ],
+  "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2021/07/13/10-things-you-didnt-know-about-flamingos/",
+    "https://web.stanford.edu/group/stanfordbirds/text/essays/Flamingo_Feeding.html",
+    "https://ielc.libguides.com/sdzg/factsheets/americanflamingo/diet",
+    "https://news.berkeley.edu/2025/05/12/flamingos-create-water-tornados-to-trap-their-prey/",
+    "https://www.nationalgeographic.com/animals/article/101110-flamingos-makeup-mating-science-animals",
+    "https://sciencedaily.com/releases/2010/10/101025101634.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8525176",
+    "https://pubmed.ncbi.nlm.nih.gov/27526328/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "flamingo",
+      "highlight_text": "NOT BORN PINK",
+      "narration": "Flamingos are famous for being pink. But they are not born that way, and a flamingo that stops eating the right food can slowly fade to pale pink or even white. So where does the color come from?"
+    },
+    {
+      "source": "pixabay",
+      "query": "fluffy chick",
+      "highlight_text": "CHICKS ARE GREY",
+      "narration": "Flamingo chicks hatch covered in white-grey, downy feathers, with straight bills. It takes several years for them to grow their pink plumage and their famous hooked beaks."
+    },
+    {
+      "source": "pixabay",
+      "query": "carrots",
+      "highlight_text": "CAROTENOIDS",
+      "narration": "The secret is a group of pigments called carotenoids. These are the red, orange and yellow pigments that also color foods like carrots and tomatoes."
+    },
+    {
+      "source": "pixabay",
+      "query": "pink lake",
+      "highlight_text": "IT STARTS WITH ALGAE",
+      "narration": "In the wild, carotenoids are made by microscopic algae. Tiny crustaceans like brine shrimp eat the algae, and flamingos eat both, so the pigment travels up the food chain."
+    },
+    {
+      "source": "pixabay",
+      "query": "pink feathers",
+      "highlight_text": "YOU ARE WHAT YOU EAT",
+      "narration": "Inside the flamingo, the body processes those pigments and deposits them into its growing feathers. In other words, a flamingo's pink is quite literally made from its dinner."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingos zoo",
+      "highlight_text": "ZOO DIET SUPPLEMENTS",
+      "narration": "Zoos know this well. Keepers add carotenoids such as beta-carotene and canthaxanthin to flamingo food. Without them, the birds would gradually lose their color."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt lake",
+      "highlight_text": "SALTY SHALLOWS",
+      "narration": "In the wild, flamingos often feed in salty or alkaline lakes and lagoons. Few animals can live there, but algae and brine shrimp can thrive, which means plenty of food."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo feeding",
+      "highlight_text": "HEAD UPSIDE DOWN",
+      "narration": "And the way they eat is bizarre. A flamingo lowers its head into the water and turns it upside down, so its bill lies flat near the bottom, then sweeps it from side to side."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo beak",
+      "highlight_text": "A BUILT-IN SIEVE",
+      "narration": "Its bill works like a sieve. Comb-like plates called lamellae line the edges, and the tongue acts like a pump, pushing water in and out several times a second while trapping food."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo water",
+      "highlight_text": "A MOVING UPPER JAW",
+      "narration": "Unlike most birds, a flamingo's upper bill is not fixed rigidly to its skull. It moves up and down as the bird filters, which suits feeding with its head upside down."
+    },
+    {
+      "source": "pixabay",
+      "query": "whirlpool water",
+      "highlight_text": "THEY MAKE WHIRLPOOLS",
+      "narration": "A 2025 study found flamingos are far from passive filters. They stomp their webbed feet to stir up sediment, and chatter their bills to create small whirlpools that pull food toward their mouths."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo flock",
+      "highlight_text": "COLOR = WELL FED",
+      "narration": "Their color also sends a message. Because the pigment comes from food, a deep pink flamingo is advertising that it has been eating well. Researchers see it as a likely signal of health and quality."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo preening",
+      "highlight_text": "FLAMINGO MAKEUP",
+      "narration": "Greater flamingos even wear makeup. During the breeding season, they rub pigment-rich oil from a gland near the base of their tail onto their feathers, making their plumage look brighter."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo pair",
+      "highlight_text": "BRIGHTER = NEST EARLIER",
+      "narration": "In one study, the most colorful flamingos started nesting earlier, and the makeup faded once breeding began. That suggests the extra color mainly helps attract a mate."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingo flying",
+      "highlight_text": "6 SPECIES",
+      "narration": "There are six species of flamingo, found in parts of the Americas, Africa, Europe and Asia. Their shades range from pale pink to deep red, but all of them get their color from food."
+    },
+    {
+      "source": "pixabay",
+      "query": "flamingos lake",
+      "highlight_text": "THEY ARE WHAT THEY EAT",
+      "narration": "So why are flamingos pink? Because they are what they eat. Pigments made by algae travel through brine shrimp into their feathers, turning a grey chick into one of the most colorful birds on Earth."
+    }
+  ]
+}

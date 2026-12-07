@@ -1,0 +1,125 @@
+{
+  "video_id": "kola_superdeep_borehole",
+  "title": "The Deepest Hole Ever Dug: What Scientists Found 12 km Down",
+  "description": "In 1970, Soviet scientists began drilling into the Arctic rock of Russia's Kola Peninsula. Nearly twenty years later, one branch of the Kola Superdeep Borehole reached 12,262 meters, the deepest point humans have ever drilled.\n\nIn this video we look at why they dug it, the surprising heat, the missing basalt layer, water and hydrogen deep in solid rock, tiny ancient fossils, and why the drilling finally had to stop.\n\nFacts are based on publicly available information from Guinness World Records, Scientific American, the University of Alaska Fairbanks and the University of Texas EarthDate program.",
+  "tags": [
+    "kola superdeep borehole",
+    "deepest hole",
+    "geology",
+    "earth science",
+    "earth crust",
+    "drilling",
+    "science facts",
+    "soviet science",
+    "planet earth",
+    "science explained",
+    "history of science",
+    "extreme earth"
+  ],
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust",
+    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+    "https://www.earthdate.org/episodes/kola-superdeep",
+    "https://gi.alaska.edu/alaska-science-forum/worlds-deepest-hole",
+    "https://pubs.usgs.gov/of/1986/0517/report.pdf",
+    "https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "quarry",
+      "highlight_text": "12,262 METERS DOWN",
+      "narration": "Somewhere in the Arctic north of Russia, under a small rusty metal cap, lies the deepest hole humans have ever drilled. It goes more than 12 kilometers straight down into solid rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "arctic tundra",
+      "highlight_text": "KOLA PENINSULA",
+      "narration": "It is called the Kola Superdeep Borehole. Soviet scientists started drilling it in May 1970 near the town of Zapolyarny, on Russia's Kola Peninsula, far above the Arctic Circle."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth crust",
+      "highlight_text": "A SCIENCE PROJECT",
+      "narration": "They were not looking for oil or gas. The goal was pure science: to see how Earth's continental crust is built and how it formed, by reaching depths no one had ever sampled."
+    },
+    {
+      "source": "pixabay",
+      "query": "drilling rig",
+      "highlight_text": "ONLY 23 CM WIDE",
+      "narration": "Do not picture a giant pit. The borehole is only about 23 centimeters wide, roughly the width of a dinner plate. Only drilling tools and instruments could ever travel down it."
+    },
+    {
+      "source": "pixabay",
+      "query": "excavator",
+      "highlight_text": "ABOUT 20 YEARS",
+      "narration": "Progress was painfully slow. The team drilled several branches from the main hole, and in 1989, after nearly two decades of work, one branch finally reached 12,262 meters."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth Blue Marble",
+      "highlight_text": "0.2% TO THE CENTER",
+      "narration": "That sounds enormous, yet it is less than one fifth of one percent of the way to Earth's center. Scientists estimate it got only about halfway through the crust in that region."
+    },
+    {
+      "source": "pixabay",
+      "query": "granite rock",
+      "highlight_text": "NO BASALT",
+      "narration": "The first big surprise was the rock itself. Geologists expected granite to give way to basalt a few kilometers down. The basalt never appeared. The drill kept finding granite and other old rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "rock layers",
+      "highlight_text": "A NEW EXPLANATION",
+      "narration": "So what was the boundary seen in earthquake waves? It turned out to be rock that had been changed by heat and pressure, not a different type of rock. A long-held idea had to be revised."
+    },
+    {
+      "source": "pixabay",
+      "query": "water drops",
+      "highlight_text": "WATER IN SOLID ROCK",
+      "narration": "Even stranger, rock several kilometers down was cracked and soaked with hot, mineral-rich water. Scientists think it was squeezed out of the minerals themselves and trapped under a layer of impermeable rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubbles",
+      "highlight_text": "BUBBLING HYDROGEN",
+      "narration": "The drilling mud also bubbled with hydrogen gas. Scientists think reactions between water and rock deep underground were producing it, a sign that the crust there is still chemically active."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope",
+      "highlight_text": "24 KINDS OF MICROFOSSILS",
+      "narration": "At around six to seven kilometers down, project scientists reported about 24 species of microfossils, microscopic remains of ancient life thought to be roughly two billion years old."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano lava",
+      "highlight_text": "ABOUT 180°C",
+      "narration": "Then came the heat. At the bottom, temperatures reached about 180 degrees Celsius, around 356 degrees Fahrenheit. Engineers had expected only about 100 degrees Celsius at that depth."
+    },
+    {
+      "source": "pixabay",
+      "query": "molten metal",
+      "highlight_text": "ROCK LIKE PLASTIC",
+      "narration": "At that heat and pressure, the rock began behaving more like plastic than solid stone, slowly creeping into the hole. Drill bits and pipes were damaged, and progress became almost impossible."
+    },
+    {
+      "source": "pixabay",
+      "query": "abandoned building",
+      "highlight_text": "STOPPED IN 1992",
+      "narration": "Drilling stopped around 1992, well short of the goal of about 15 kilometers. As the Soviet Union collapsed, the money ran out too, and the site was later abandoned and sealed."
+    },
+    {
+      "source": "pixabay",
+      "query": "oil platform",
+      "highlight_text": "STILL THE DEEPEST",
+      "narration": "Some modern oil wells are longer, because they run sideways under the ground. But no hole has gone deeper straight down. Kola still holds the record for the deepest point reached."
+    },
+    {
+      "source": "pixabay",
+      "query": "rocky cliff",
+      "highlight_text": "12 KM OF SURPRISES",
+      "narration": "So what did scientists find 12 kilometers down? No basalt, water and hydrogen locked in rock, ancient microfossils, and heat far beyond predictions. The deepest hole proved how little we knew."
+    }
+  ]
+}

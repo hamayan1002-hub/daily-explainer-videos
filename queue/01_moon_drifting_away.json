@@ -1,0 +1,128 @@
+{
+  "video_id": "moon_drifting_away",
+  "title": "The Moon Is Slowly Leaving Us. Here's How We Know",
+  "description": "Every year, the Moon drifts about 3.8 centimeters farther from Earth. We can measure it thanks to mirrors that Apollo astronauts left on the lunar surface more than fifty years ago.\n\nIn this video we look at how lunar laser ranging works, why ocean tides push the Moon outward, how this slowly makes our days longer, and what it could mean for total solar eclipses in the very distant future.\n\nFacts are based on publicly available information from NASA, JPL and NASA Goddard.",
+  "tags": [
+    "moon",
+    "space",
+    "astronomy",
+    "apollo",
+    "lunar laser ranging",
+    "tides",
+    "solar eclipse",
+    "earth",
+    "science facts",
+    "nasa",
+    "space facts",
+    "solar system"
+  ],
+  "sources": [
+    "https://www.jpl.nasa.gov/news/earth-moon-system/",
+    "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html",
+    "https://www.jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving/",
+    "https://earth.gsfc.nasa.gov/geo/projects/sgp/updates/reflectors-placed-moon-apollo-11-astronauts-50-years-ago-continue-provide",
+    "https://ntrs.nasa.gov/api/citations/20240015373/downloads/Lunar%20Laser%20Ranging%20Artemis%20Era%20presentation.pdf",
+    "https://www.space.com/astronomy/moon/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why",
+    "https://cordis.europa.eu/article/id/120604-trending-science-earths-days-are-getting-longer-by-two-milliseconds-a-century",
+    "https://eclipse2017.nasa.gov/what's-very-last-solar-eclipse",
+    "https://www.space.com/37627-total-solar-eclipse-earth-moon-alignment-future.html"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "full Moon",
+      "highlight_text": "THE MOON IS LEAVING",
+      "narration": "Every night the Moon looks exactly the same. But it is quietly moving away from us. Each year it drifts a little farther from Earth, and scientists can measure it with astonishing precision."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth and Moon",
+      "highlight_text": "3.8 CM PER YEAR",
+      "narration": "The Moon is moving away at about 3.8 centimeters per year, or roughly one and a half inches. That is far too slow to ever notice by eye."
+    },
+    {
+      "source": "nasa",
+      "query": "Apollo 11 laser ranging",
+      "highlight_text": "MIRRORS ON THE MOON",
+      "narration": "So how do we know? In 1969, the Apollo 11 astronauts placed a special panel of reflectors on the lunar surface. Later, the Apollo 14 and Apollo 15 crews left more of them."
+    },
+    {
+      "source": "nasa",
+      "query": "Apollo 14 laser",
+      "highlight_text": "100 CORNER CUBES",
+      "narration": "The Apollo 11 panel holds one hundred small glass corner cubes. Like a bicycle reflector, each cube sends light straight back in the direction it came from."
+    },
+    {
+      "source": "pixabay",
+      "query": "telescope moon",
+      "highlight_text": "LASER TO THE MOON",
+      "narration": "Observatories on Earth, like McDonald Observatory in Texas, fire laser pulses through a telescope toward those reflectors, then time how long the light takes to make the round trip."
+    },
+    {
+      "source": "pixabay",
+      "query": "laser beam",
+      "highlight_text": "1 PHOTON BACK",
+      "narration": "It is incredibly hard. By the time the beam reaches the Moon, it has spread over several kilometers. NASA says only about one photon returns every few seconds."
+    },
+    {
+      "source": "nasa",
+      "query": "Moon surface",
+      "highlight_text": "STILL WORKING TODAY",
+      "narration": "Measurements are now accurate to a few centimeters across roughly 384,000 kilometers. More than fifty years later, the Apollo reflectors are still in use, though dust seems to be dimming them."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean tide waves",
+      "highlight_text": "IT'S THE TIDES",
+      "narration": "But why is the Moon drifting away at all? The answer is tides. The Moon's gravity pulls on Earth's oceans, raising bulges of water on opposite sides of our planet."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth Blue Marble",
+      "highlight_text": "A GRAVITY TUG",
+      "narration": "Earth spins faster than the Moon orbits, so it drags those bulges slightly ahead of the Moon. Their gravity tugs the Moon forward, lifting it into a slightly wider orbit."
+    },
+    {
+      "source": "pixabay",
+      "query": "beach low tide",
+      "highlight_text": "FRICTION SLOWS EARTH",
+      "narration": "That energy has to come from somewhere. Tidal friction acts like a gentle brake on Earth's spin, so our planet slowly loses some of its rotation."
+    },
+    {
+      "source": "pixabay",
+      "query": "clock hands",
+      "highlight_text": "LONGER DAYS",
+      "narration": "The result is that our days are getting longer. Studies of ancient eclipse records suggest the day grows by roughly two thousandths of a second per century. Tiny, but it adds up."
+    },
+    {
+      "source": "pixabay",
+      "query": "seashell",
+      "highlight_text": "23.5-HOUR DAYS",
+      "narration": "Over deep time it adds up a lot. Growth layers in fossil shells suggest that about seventy million years ago, a day lasted only about twenty-three and a half hours."
+    },
+    {
+      "source": "nasa",
+      "query": "Moon formation impact",
+      "highlight_text": "A CLOSER, BIGGER MOON",
+      "narration": "The Moon probably formed about 4.5 billion years ago, much closer to Earth than today. In the early sky, it would have looked far larger than it does now."
+    },
+    {
+      "source": "nasa",
+      "query": "total solar eclipse",
+      "highlight_text": "LAST TOTAL ECLIPSE?",
+      "narration": "There is a strange future consequence. Total solar eclipses happen because the Moon looks just big enough to cover the Sun. As it drifts away, it will appear slightly smaller in our sky."
+    },
+    {
+      "source": "nasa",
+      "query": "annular eclipse",
+      "highlight_text": "~600 MILLION YEARS",
+      "narration": "NASA scientists estimate that in roughly six hundred million years, the Moon will no longer cover the whole Sun. After that, Earth would only see annular eclipses, with a bright ring of sunlight around the Moon."
+    },
+    {
+      "source": "nasa",
+      "query": "Moon over Earth",
+      "highlight_text": "SLOWLY SAYING GOODBYE",
+      "narration": "So yes, the Moon is leaving us, but very slowly. Thanks to a few mirrors left by astronauts, we can watch it happen, one laser pulse and a few centimeters at a time."
+    }
+  ]
+}

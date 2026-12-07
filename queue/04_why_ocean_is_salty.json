@@ -1,0 +1,125 @@
+{
+  "video_id": "why_ocean_is_salty",
+  "title": "Why Is the Ocean Salty When Rivers Are Not?",
+  "description": "Rivers pour fresh water into the sea every second, yet the ocean is salty. So where does all that salt come from, and why does it stay there?\n\nIn this video we follow salt from slightly acidic rain and crumbling rocks, through rivers, down to hot vents on the seafloor. We look at how salty the ocean really is, why sodium and chloride build up while other minerals do not, and why rivers stay fresh.\n\nFacts are based on publicly available information from NOAA, the USGS and the Woods Hole Oceanographic Institution.",
+  "tags": [
+    "ocean",
+    "sea salt",
+    "why is the ocean salty",
+    "earth science",
+    "geology",
+    "oceanography",
+    "rivers",
+    "hydrothermal vents",
+    "water cycle",
+    "science facts",
+    "nature",
+    "noaa"
+  ],
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+    "https://www.usgs.gov/water-science-school/science/why-ocean-salty",
+    "https://www.usgs.gov/faqs/why-ocean-salty",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
+    "https://www.nsta.org/resources/science-101-why-are-oceans-salty-and-lakes-and-rivers-not"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "ocean waves",
+      "highlight_text": "WHY SALTY?",
+      "narration": "Rivers pour fresh water into the ocean every single second. So why is the ocean salty? And if the salt comes from rivers, why don't rivers taste salty too?"
+    },
+    {
+      "source": "nasa",
+      "query": "Earth ocean from space",
+      "highlight_text": "3.5% SALT",
+      "narration": "First, how salty is it? On average, seawater is about three and a half percent salt by weight. That is roughly thirty-five grams of dissolved salts in every kilogram of seawater."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt flats",
+      "highlight_text": "500 FEET OF SALT",
+      "narration": "That adds up. According to the US Geological Survey, if all the salt in the sea were spread evenly over Earth's land, it would form a layer more than five hundred feet thick."
+    },
+    {
+      "source": "pixabay",
+      "query": "raindrops stone",
+      "highlight_text": "IT STARTS WITH RAIN",
+      "narration": "The story begins with rain. As raindrops fall, they absorb a little carbon dioxide from the air. This forms a weak acid called carbonic acid, making rainwater slightly acidic."
+    },
+    {
+      "source": "pixabay",
+      "query": "rocky mountain stream",
+      "highlight_text": "ROCKS DISSOLVE",
+      "narration": "When that rain hits the land, it slowly breaks down rocks, both physically and chemically. Tiny amounts of minerals dissolve into the water as charged particles called ions."
+    },
+    {
+      "source": "pixabay",
+      "query": "river aerial",
+      "highlight_text": "4 BILLION TONS/YEAR",
+      "narration": "Streams and rivers then carry these dissolved minerals downhill to the sea. NOAA estimates that the world's rivers deliver about four billion tons of dissolved salts to the ocean every year."
+    },
+    {
+      "source": "pixabay",
+      "query": "river delta",
+      "highlight_text": "ONE-WAY TRIP",
+      "narration": "For salt, the ocean is a dead end. Water escapes by evaporating into the sky, but the salt cannot evaporate with it. It stays behind, and over millions of years it has accumulated."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea evaporation",
+      "highlight_text": "WATER LEAVES, SALT STAYS",
+      "narration": "Then that evaporated water falls again as rain, runs over rocks, and brings more minerals back to the sea. It is a giant conveyor belt that keeps delivering salt in one direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountain river",
+      "highlight_text": "WHY RIVERS ARE FRESH",
+      "narration": "So why aren't rivers salty? Rivers do carry salt, just very little. They are constantly refilled with fresh rain and melting snow, which keeps diluting the small amounts they pick up."
+    },
+    {
+      "source": "pixabay",
+      "query": "black smoker",
+      "highlight_text": "HOT VENTS",
+      "narration": "Rivers are not the only source. On the seafloor, ocean water seeps into cracks in the crust. Deep down, it is heated by magma and picks up dissolved minerals from the surrounding rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "hot spring bubbles",
+      "highlight_text": "10-20 MILLION YEARS",
+      "narration": "That hot, mineral-rich water then gushes back out through hydrothermal vents. The USGS says the entire ocean may cycle through these vent systems every ten to twenty million years."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano lava sea",
+      "highlight_text": "UNDERWATER VOLCANOES",
+      "narration": "Underwater volcanic eruptions add minerals too, as hot rock reacts with seawater. Together, land rocks, vents, and volcanoes have been seasoning the ocean for an extremely long time."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt crystals",
+      "highlight_text": "SODIUM + CHLORIDE",
+      "narration": "But why table salt in particular? Sodium and chloride are by far the most common ions in seawater. Together they make up roughly eighty-five to ninety percent of everything dissolved in it."
+    },
+    {
+      "source": "pixabay",
+      "query": "coral reef fish",
+      "highlight_text": "LIFE TAKES THE REST",
+      "narration": "Sea life uses up many other minerals. Organisms remove elements like iron, zinc, and copper from the water. Sodium and chloride are mostly left alone, so they have built up over time."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean surface",
+      "highlight_text": "IN BALANCE",
+      "narration": "Is the ocean getting saltier? Probably not by much. Some salt settles to the seafloor as sediment, and NOAA notes this may roughly balance what rivers bring in each year."
+    },
+    {
+      "source": "pixabay",
+      "query": "beach waves",
+      "highlight_text": "ROCKS + RAIN + TIME",
+      "narration": "So the ocean is salty because rain dissolves rocks, rivers carry the minerals to the sea, vents add more, and evaporation leaves the salt behind. Rivers stay fresh because rain keeps refilling them."
+    }
+  ]
+}

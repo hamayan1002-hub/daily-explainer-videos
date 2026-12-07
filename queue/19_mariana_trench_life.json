@@ -1,0 +1,131 @@
+{
+  "video_id": "mariana_trench_life",
+  "title": "What Actually Lives at the Bottom of the Mariana Trench?",
+  "description": "Drop Mount Everest into the Challenger Deep and its peak would still be about two kilometers underwater. The pressure is more than a thousand times what we feel at sea level, there is no sunlight, and the water is barely above freezing. So is anything alive down there?\n\nIn this video we look at how deep the trench really is, the 1960 Trieste dive, the 2012 solo dive, wood-eating amphipods, the snailfish that hold the record for the deepest fish ever filmed, and why scientists think fish have a depth limit.\n\nFacts are based on publicly available information from NOAA, the U.S. Navy History and Heritage Command, National Geographic, JAMSTEC, the University of Western Australia and peer-reviewed research.",
+  "tags": [
+    "mariana trench",
+    "challenger deep",
+    "deep sea",
+    "ocean",
+    "snailfish",
+    "amphipods",
+    "deep sea creatures",
+    "trieste",
+    "ocean exploration",
+    "marine biology",
+    "science facts",
+    "hadal zone"
+  ],
+  "sources": [
+    "https://www.fisheries.noaa.gov/pacific-islands/habitat-conservation/mariana-trench-marine-national-monument",
+    "https://www.ncei.noaa.gov/node/239",
+    "https://www.pmel.noaa.gov/pubs/PDF/dzia4367/dzia4367.pdf",
+    "https://www.livescience.com/how-deep-is-the-mariana-trench",
+    "https://research.noaa.gov/?p=1504",
+    "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+    "https://www.nationalgeographic.com/adventure/article/120325-james-cameron-mariana-trench-challenger-deepest-returns-science-sub",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3419748/",
+    "https://www.jamstec.go.jp/e/about/press_release/20120816",
+    "https://uwa.edu.au/news/Article/2023/April/Scientists-break-new-record-after-finding-worlds-deepest-fish",
+    "https://www.smithsonianmag.com/smart-news/behold-the-deepest-fish-ever-filmed-180981937/",
+    "https://nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "deep sea",
+      "highlight_text": "DEEPER THAN EVEREST",
+      "narration": "If you dropped Mount Everest into the deepest part of the ocean, its peak would still sit about two kilometers underwater. So what could possibly survive all the way down there?"
+    },
+    {
+      "source": "nasa",
+      "query": "Pacific Ocean",
+      "highlight_text": "2,500 KM LONG",
+      "narration": "The Mariana Trench is a crescent-shaped gash in the floor of the western Pacific Ocean, more than 2,500 kilometers long. It forms where one huge tectonic plate slides beneath another."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean waves aerial",
+      "highlight_text": "~10,900 METERS DOWN",
+      "narration": "Its deepest point, the Challenger Deep, lies roughly 10,900 to 11,000 meters below the surface. The exact figure depends on the survey, because measuring something that deep is surprisingly hard."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater bubbles",
+      "highlight_text": "1,000x SURFACE PRESSURE",
+      "narration": "At the bottom, the water pressure is more than one thousand times what you feel at sea level. That is roughly eight tons pushing on every square inch of whatever is down there."
+    },
+    {
+      "source": "pixabay",
+      "query": "deep sea dark",
+      "highlight_text": "NO SUNLIGHT",
+      "narration": "Sunlight fades out long before you get this deep. The trench floor is completely dark, and the water hovers just a few degrees above freezing, all year round."
+    },
+    {
+      "source": "pixabay",
+      "query": "submarine",
+      "highlight_text": "JANUARY 1960",
+      "narration": "Yet humans have been there. In January 1960, Jacques Piccard and United States Navy lieutenant Don Walsh sealed themselves inside a bathyscaphe called Trieste. The descent took almost five hours."
+    },
+    {
+      "source": "pixabay",
+      "query": "seabed sand",
+      "highlight_text": "20 MINUTES ON THE BOTTOM",
+      "narration": "They spent only about twenty minutes on the bottom, peering through a small window at a cloud of stirred-up silt. Still, they had proved people could reach the deepest place on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater exploration",
+      "highlight_text": "2012: FIRST SOLO DIVE",
+      "narration": "Fifty-two years passed before anyone went back. In 2012, filmmaker James Cameron made the first solo dive to the Challenger Deep in a submersible called Deepsea Challenger, collecting samples for scientists."
+    },
+    {
+      "source": "pixabay",
+      "query": "shrimp underwater",
+      "highlight_text": "LIFE AT THE BOTTOM",
+      "narration": "So what lives down there? Among the stars are amphipods, small shrimp-like scavengers. One species, Hirondellea gigas, is found right at the bottom of the Challenger Deep."
+    },
+    {
+      "source": "pixabay",
+      "query": "driftwood beach",
+      "highlight_text": "THEY DIGEST WOOD",
+      "narration": "Japanese researchers found that these amphipods carry an unusual enzyme that breaks down cellulose. That likely lets them feed on bits of wood and plant debris that sink from far above."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater particles",
+      "highlight_text": "FOOD FALLS FROM ABOVE",
+      "narration": "Almost all food arrives as leftovers. Dead plankton and other debris drift down like snow, and the steep walls of the trench help funnel that material toward the deepest floor."
+    },
+    {
+      "source": "pixabay",
+      "query": "fish deep water",
+      "highlight_text": "8,000+ METERS DEEP",
+      "narration": "Fish live surprisingly deep too. Pale, soft-bodied snailfish have been filmed more than eight kilometers down in the Mariana Trench, gliding over the mud and sucking up tiny prey."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish",
+      "highlight_text": "NO SWIM BLADDER",
+      "narration": "Their secret is a body built for pressure. Hadal snailfish have no gas-filled swim bladder that could be crushed, and their bodies are soft and jelly-like rather than stiff and bony."
+    },
+    {
+      "source": "nasa",
+      "query": "Japan from space",
+      "highlight_text": "RECORD: 8,336 METERS",
+      "narration": "The deepest fish ever filmed was a young snailfish at about 8,336 meters, recorded in 2022 in the Izu-Ogasawara Trench south of Japan. Two others were caught at about 8,022 meters."
+    },
+    {
+      "source": "pixabay",
+      "query": "abyss underwater",
+      "highlight_text": "A LIMIT FOR FISH?",
+      "narration": "Scientists suspect fish cannot go much deeper than about 8,400 meters. Fish rely on special molecules to protect their proteins from pressure, and below that depth, they would likely need more than their bodies can handle."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean underwater light",
+      "highlight_text": "LIFE FINDS A WAY",
+      "narration": "So what lives at the bottom of the Mariana Trench? Wood-eating amphipods, microbes, and other hardy scavengers, with snailfish not far above. Even in crushing darkness, life has found a home."
+    }
+  ]
+}

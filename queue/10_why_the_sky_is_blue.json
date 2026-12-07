@@ -1,0 +1,125 @@
+{
+  "video_id": "why_the_sky_is_blue",
+  "title": "Why Is the Sky Blue and Not Violet? And Why Mars Sunsets Are Blue",
+  "description": "Sunlight is white, so why does the sky look blue? And if violet light scatters even more than blue, why is the sky not purple?\n\nIn this video we look at Rayleigh scattering, why our eyes see blue instead of violet, why sunsets turn red and orange, and why the sky on Mars does the opposite, with a reddish day and blue sunsets photographed by NASA's Curiosity rover.\n\nFacts are based on publicly available information from NASA, NOAA and Encyclopaedia Britannica.",
+  "tags": [
+    "why is the sky blue",
+    "rayleigh scattering",
+    "sky",
+    "sunset",
+    "light",
+    "physics",
+    "mars",
+    "nasa",
+    "curiosity rover",
+    "science explained",
+    "atmosphere",
+    "science facts"
+  ],
+  "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/en/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+    "https://www.britannica.com/science/Rayleigh-scattering",
+    "https://svs.gsfc.nasa.gov/11875",
+    "https://www.jpl.nasa.gov/images/pia00917-color-variations-in-the-sky-at-sunset/",
+    "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "blue sky clouds",
+      "highlight_text": "WHY BLUE?",
+      "narration": "Look up on a clear day and the sky is blue. But sunlight is white, and space is black. So where does all that blue actually come from?"
+    },
+    {
+      "source": "pixabay",
+      "query": "prism rainbow",
+      "highlight_text": "WHITE = ALL COLORS",
+      "narration": "Sunlight looks white, but it is really a mix of every color of the rainbow. Each color is light with a different wavelength, from long red waves to short blue and violet waves."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth atmosphere limb",
+      "highlight_text": "A SEA OF MOLECULES",
+      "narration": "When sunlight enters our atmosphere, it hits countless molecules of nitrogen and oxygen. These molecules are far smaller than the wavelength of light, and they scatter some of it in every direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "light rays",
+      "highlight_text": "RAYLEIGH SCATTERING",
+      "narration": "This is called Rayleigh scattering, after the British physicist Lord Rayleigh, who worked out the math in 1871. Shorter wavelengths get scattered far more strongly than longer ones."
+    },
+    {
+      "source": "pixabay",
+      "query": "sun sky",
+      "highlight_text": "BLUE SCATTERS MORE",
+      "narration": "So blue light bounces around the sky, while most red, yellow and green light travels straight through. Wherever you look away from the Sun, you are seeing that scattered blue light."
+    },
+    {
+      "source": "pixabay",
+      "query": "purple flowers",
+      "highlight_text": "BUT WHY NOT VIOLET?",
+      "narration": "But here is the puzzle. Violet has an even shorter wavelength than blue, so it scatters even more. By that logic, the sky should look purple. Why does it not?"
+    },
+    {
+      "source": "pixabay",
+      "query": "iris eye",
+      "highlight_text": "OUR EYES PREFER BLUE",
+      "narration": "According to NOAA, there are two main reasons. Some violet light is absorbed high in the atmosphere, and our eyes are less sensitive to violet than to blue. Our brains read the mix as sky blue."
+    },
+    {
+      "source": "pixabay",
+      "query": "horizon sky",
+      "highlight_text": "PALER AT THE HORIZON",
+      "narration": "You may notice the sky looks paler near the horizon. That light has passed through much more air, and the blue has been scattered so many times that less of it reaches your eyes."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset",
+      "highlight_text": "RED SUNSETS",
+      "narration": "The same physics paints our sunsets. When the Sun is low, its light crosses far more atmosphere. Most of the blue is scattered away along the path, letting reds and yellows through."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset clouds orange",
+      "highlight_text": "DUST MAKES IT GLOW",
+      "narration": "Larger particles like dust, pollution and water droplets can also scatter light at sunset. That is why some evenings the whole western sky seems to glow red and orange."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars surface",
+      "highlight_text": "WHAT ABOUT MARS?",
+      "narration": "Now travel to Mars. Its atmosphere is very thin, but it is full of fine dust. NASA says these dust particles scatter light very differently from the gas molecules in Earth's air."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars sky",
+      "highlight_text": "ORANGE DAYTIME SKY",
+      "narration": "The result is a sky that is upside down compared to ours. During the day, the Martian sky takes on an orange or reddish color, tinted by all that dust."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars sunset",
+      "highlight_text": "BLUE SUNSETS ON MARS",
+      "narration": "And at sunset, the sky around the Sun turns blue gray. NASA's Curiosity rover photographed exactly this in April 2015, as the Sun slipped below the horizon."
+    },
+    {
+      "source": "nasa",
+      "query": "Curiosity rover",
+      "highlight_text": "DUST LETS BLUE THROUGH",
+      "narration": "NASA explains that the fine Martian dust lets blue light pass through the atmosphere more efficiently than red light. So near the setting Sun, blue light reaches the rover's camera."
+    },
+    {
+      "source": "nasa",
+      "query": "Apollo lunar surface",
+      "highlight_text": "NO AIR = BLACK SKY",
+      "narration": "And where there is almost no air at all, like on the Moon, there is nothing to scatter sunlight. Even in full daylight, the sky above stays black."
+    },
+    {
+      "source": "pixabay",
+      "query": "sky timelapse",
+      "highlight_text": "SCATTERED SUNLIGHT",
+      "narration": "So why is the sky blue and not violet? Air scatters short wavelengths most, some violet is absorbed high up, and our eyes favor blue. The color of any sky depends on what fills it."
+    }
+  ]
+}

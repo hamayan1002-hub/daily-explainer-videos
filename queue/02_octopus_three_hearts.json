@@ -1,0 +1,127 @@
+{
+  "video_id": "octopus_three_hearts",
+  "title": "Three Hearts, Blue Blood: The Octopus Is Stranger Than You Think",
+  "description": "An octopus has three hearts, blood that turns blue, and most of its nerve cells outside its brain. Its suckers can even taste what they touch.\n\nIn this video we look at why octopuses need two extra hearts, why swimming wears them out, how copper turns their blood blue, how their semi-independent arms work, and how they change color, pattern and even skin texture in a fraction of a second.\n\nFacts are based on publicly available information from Smithsonian, National Geographic, PBS Nature and Harvard University research.",
+  "tags": [
+    "octopus",
+    "ocean animals",
+    "marine biology",
+    "animal facts",
+    "cephalopods",
+    "camouflage",
+    "sea creatures",
+    "blue blood",
+    "science facts",
+    "nature documentary",
+    "deep sea",
+    "biology"
+  ],
+  "sources": [
+    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+    "https://www.pbs.org/wnet/nature/group/other-species/octopus/",
+    "https://www.nationalgeographic.com/animals/article/octopus-facts-research-intelligence",
+    "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/",
+    "https://www.scientificamerican.com/article/sensational-sucker/",
+    "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+    "https://aqua.org/stories/2020-10-08-an-ode-to-the-octopus",
+    "https://www.britannica.com/science/hemocyanin"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "octopus ocean",
+      "highlight_text": "3 HEARTS?",
+      "narration": "Imagine an animal with three hearts, blue blood, and arms that can taste what they touch. It sounds like science fiction, but it lives in oceans all around the world. Meet the octopus."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea snail",
+      "highlight_text": "~300 SPECIES",
+      "narration": "Scientists study roughly three hundred species of octopus. They are mollusks, which makes them distant relatives of snails and clams, yet they are among the most complex animals in the sea."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus sea",
+      "highlight_text": "HEART #1 AND #2",
+      "narration": "Let's start with the hearts. Two of them are called branchial hearts. Their only job is to pump blood through the gills, where it picks up oxygen from the water."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus marine life",
+      "highlight_text": "HEART #3",
+      "narration": "The third heart, the systemic heart, then pushes that oxygen-rich blood around the rest of the body, to the brain, the muscles, and all eight arms."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus coral reef",
+      "highlight_text": "SWIMMING = EXHAUSTING",
+      "narration": "Here is the odd part. When an octopus swims, its systemic heart stops beating. That helps explain why swimming tires octopuses out quickly, and why they often prefer to crawl along the seafloor instead."
+    },
+    {
+      "source": "pixabay",
+      "query": "red blood cells",
+      "highlight_text": "BLUE BLOOD",
+      "narration": "Now, the blood. Our blood is red because it carries oxygen with hemoglobin, a protein built around iron. Octopus blood uses a different protein called hemocyanin, which is built around copper."
+    },
+    {
+      "source": "pixabay",
+      "query": "blue ink water",
+      "highlight_text": "COPPER, NOT IRON",
+      "narration": "When hemocyanin picks up oxygen, it turns blue. So octopus blood has a blue color, a trait it shares with many other mollusks and with some crustaceans."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus underwater",
+      "highlight_text": "~500 MILLION NEURONS",
+      "narration": "Then there is the nervous system. A common octopus has an estimated five hundred million neurons. That is a remarkable number for an animal without a backbone."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus arm",
+      "highlight_text": "2/3 IN THE ARMS",
+      "narration": "But most of those neurons are not in the brain. Researchers estimate that about two thirds of them sit in the arms. Each arm has its own cluster of nerves that can control movement locally."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus aquarium",
+      "highlight_text": "ARMS THAT THINK",
+      "narration": "Studies have found that even an arm separated from the body can still reach for, identify, and grasp objects for a short time. The arms seem to make some decisions on their own."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus suckers",
+      "highlight_text": "TASTE BY TOUCH",
+      "narration": "Each arm can carry hundreds of suckers. In 2020, Harvard researchers showed that the suckers hold special receptors that detect chemicals on surfaces. In other words, an octopus can taste by touching."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus camouflage",
+      "highlight_text": "INSTANT CAMOUFLAGE",
+      "narration": "And then there is the disappearing act. Octopuses can change their color and pattern in a fraction of a second, blending into rocks, sand, or coral almost perfectly."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus color change",
+      "highlight_text": "CHROMATOPHORES",
+      "narration": "The trick comes from huge numbers of tiny pigment sacs in the skin called chromatophores. Muscles stretch or squeeze each sac, and the nervous system controls them like pixels on a living screen."
+    },
+    {
+      "source": "pixabay",
+      "query": "seaweed underwater",
+      "highlight_text": "SHAPE-SHIFTING SKIN",
+      "narration": "They can even change texture. Muscles in the skin raise small bumps and spikes, so a smooth octopus can suddenly look like a lumpy rock or a clump of seaweed."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater rocks",
+      "highlight_text": "NO BONES",
+      "narration": "With no skeleton, only a hard beak, an octopus can also squeeze into surprisingly small cracks. Its soft body is a perfect match for a life of hiding and ambushing prey."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus diving",
+      "highlight_text": "ALIEN OF THE SEA",
+      "narration": "So why three hearts and blue blood? Two hearts push blood through the gills, one serves the body, and copper carries the oxygen. Add thinking arms and living camouflage, and you get one truly remarkable animal."
+    }
+  ]
+}

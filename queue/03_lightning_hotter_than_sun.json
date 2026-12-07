@@ -1,0 +1,130 @@
+{
+  "video_id": "lightning_hotter_than_sun",
+  "title": "Lightning Is About 5 Times Hotter Than the Sun's Surface",
+  "description": "For a split second, a lightning bolt heats the air around it to about 50,000 degrees Fahrenheit. That is roughly five times hotter than the visible surface of the Sun.\n\nIn this video we look at how storms build up electric charge, why lightning creates thunder, how to estimate how far away a storm is, how often lightning flashes around the planet, where it strikes the most, and why lightning really can strike the same place twice.\n\nFacts are based on publicly available information from NOAA, the National Weather Service and NASA.",
+  "tags": [
+    "lightning",
+    "thunder",
+    "thunderstorm",
+    "weather",
+    "science facts",
+    "physics",
+    "sun",
+    "storms",
+    "noaa",
+    "nasa",
+    "nature",
+    "earth science"
+  ],
+  "sources": [
+    "https://www.weather.gov/safety/lightning-temperature",
+    "https://www.weather.gov/mlb/what_is_lightning",
+    "https://www.nssl.noaa.gov/education/svrwx101/lightning/",
+    "https://www.weather.gov/safety/lightning-myths",
+    "https://science.nasa.gov/sun/facts/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+    "https://ntrs.nasa.gov/search.jsp?R=20020051098",
+    "https://www.earthdata.nasa.gov/topics/atmosphere/lightning",
+    "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/",
+    "https://www.earthdata.nasa.gov/learn/sensing-our-planet/the-maracaibo-beacon",
+    "https://earthobservatory.nasa.gov/images/85600/global-lightning-activity"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "lightning storm night",
+      "highlight_text": "HOTTER THAN THE SUN?",
+      "narration": "What is hotter, the surface of the Sun or a single bolt of lightning? It sounds like a trick question, but for a split second, lightning wins by a huge margin."
+    },
+    {
+      "source": "pixabay",
+      "query": "lightning bolt",
+      "highlight_text": "50,000°F",
+      "narration": "According to the United States National Weather Service, lightning can heat the air it passes through to about fifty thousand degrees Fahrenheit. That is close to twenty-eight thousand degrees Celsius."
+    },
+    {
+      "source": "nasa",
+      "query": "Sun SDO",
+      "highlight_text": "SUN: ~10,000°F",
+      "narration": "Now compare that to the Sun. NASA puts its visible surface at about ten thousand degrees Fahrenheit, or roughly five thousand five hundred degrees Celsius. Lightning is about five times hotter."
+    },
+    {
+      "source": "nasa",
+      "query": "solar corona",
+      "highlight_text": "ONLY FOR AN INSTANT",
+      "narration": "There is a catch. The Sun's core and outer atmosphere are far hotter, and the Sun shines for billions of years. Lightning stays that hot only for a tiny fraction of a second."
+    },
+    {
+      "source": "pixabay",
+      "query": "storm clouds timelapse",
+      "highlight_text": "ICE + COLLISIONS",
+      "narration": "So where does all that energy come from? Inside a thunderstorm, strong updrafts toss ice crystals and small soft hail pellets around. As they collide, they pick up opposite electric charges."
+    },
+    {
+      "source": "pixabay",
+      "query": "cumulonimbus cloud",
+      "highlight_text": "CHARGE SEPARATION",
+      "narration": "The lighter ice crystals are carried higher, building positive charge near the top of the cloud, while negative charge gathers lower down. Scientists are still debating some of the exact details."
+    },
+    {
+      "source": "pixabay",
+      "query": "lightning clouds",
+      "highlight_text": "100 MILLION VOLTS",
+      "narration": "When the charges grow strong enough, the air can no longer insulate them. A giant spark jumps across. The National Weather Service says the voltage can reach about one hundred million volts."
+    },
+    {
+      "source": "pixabay",
+      "query": "lightning sky",
+      "highlight_text": "~80% STAY IN CLOUDS",
+      "narration": "Most lightning never touches the ground. The Weather Service estimates that about seventy-five to eighty percent of flashes happen inside the clouds. The rest reach down to Earth as cloud-to-ground strikes."
+    },
+    {
+      "source": "pixabay",
+      "query": "thunderstorm rain",
+      "highlight_text": "THUNDER = EXPLOSION",
+      "narration": "That heat is what creates thunder. The air in the lightning channel heats so fast that it expands explosively, sending out a pressure wave that we hear as a crack or rumble."
+    },
+    {
+      "source": "pixabay",
+      "query": "dark clouds thunder",
+      "highlight_text": "COUNT THE SECONDS",
+      "narration": "Light is about a million times faster than sound, so you see the flash first. Count the seconds until the thunder. Divide by three for kilometers, or by five for miles."
+    },
+    {
+      "source": "pixabay",
+      "query": "storm night sky",
+      "highlight_text": "HEARD ~10 MILES AWAY",
+      "narration": "Thunder can usually be heard up to about ten miles, or sixteen kilometers, away. Up close, it sounds like a sharp tearing crack. Far away, it fades into a long, low rumble."
+    },
+    {
+      "source": "nasa",
+      "query": "lightning from space",
+      "highlight_text": "~44 FLASHES / SECOND",
+      "narration": "How often does lightning flash on Earth? Using satellites, NASA scientists estimated about forty-four flashes every second, averaged over the year. That adds up to roughly 1.4 billion flashes annually."
+    },
+    {
+      "source": "nasa",
+      "query": "lightning ISS",
+      "highlight_text": "WHERE IT STRIKES",
+      "narration": "Lightning is not spread evenly. It is far more common over land than over oceans, especially in warm tropical regions where moist air rises quickly."
+    },
+    {
+      "source": "pixabay",
+      "query": "lake lightning",
+      "highlight_text": "LAKE MARACAIBO",
+      "narration": "The world's top hotspot is Lake Maracaibo in Venezuela. A NASA-supported study found about 233 flashes per square kilometer every year there, with storms lighting up the lake on most nights."
+    },
+    {
+      "source": "pixabay",
+      "query": "skyscraper storm",
+      "highlight_text": "23 HITS A YEAR",
+      "narration": "And the old saying is wrong. Lightning often strikes the same place twice, especially tall, pointed objects. The Empire State Building in New York is hit about twenty-three times a year on average."
+    },
+    {
+      "source": "pixabay",
+      "query": "lightning strike",
+      "highlight_text": "5x HOTTER THAN SUN",
+      "narration": "So yes, lightning really is hotter than the surface of the Sun, about five times hotter, but only for an instant. And that brief burst of heat is the source of every clap of thunder."
+    }
+  ]
+}

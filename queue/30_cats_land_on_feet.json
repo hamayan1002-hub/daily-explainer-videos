@@ -1,0 +1,127 @@
+{
+  "video_id": "cats_land_on_feet",
+  "title": "How Do Cats Land on Their Feet? The Physics of the Twist",
+  "description": "Drop almost anything and it lands however it happens to fall. A cat, somehow, twists in midair and comes down feet first. How does it turn without anything to push against?\n\nIn this video we look at the cat righting reflex: the balance sensors in the inner ear, the famous 1894 falling cat photographs, the two-part twist that puzzled physicists, the flexible spine and the tiny collarbone that is not attached to the rest of the skeleton, and what veterinarians learned from cats that fell from tall buildings. Spoiler: landing on their feet does not make cats safe, so please keep windows and balconies secure.\n\nFacts are based on publicly available information from the Journal of the American Veterinary Medical Association, Washington State University, the University of Minnesota, the Science Museum Group and peer-reviewed research.",
+  "tags": [
+    "cats",
+    "cat righting reflex",
+    "how cats land on their feet",
+    "cat facts",
+    "animal facts",
+    "physics",
+    "biology",
+    "pets",
+    "high-rise syndrome",
+    "science facts",
+    "animals",
+    "explainer"
+  ],
+  "sources": [
+    "https://askdruniverse.wsu.edu/2016/10/31/how-do-cats-land-on-their-feet/",
+    "https://pubmed.ncbi.nlm.nih.gov/3692980/",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8352428/chronophotograph-of-chat-chute-or-cat-falling",
+    "https://gwern.net/doc/cat/biology/2019-souza.pdf",
+    "https://pressbooks.umn.edu/dogcatanatomylabguide/back-matter/appendix",
+    "https://www.chewy.com/education/cat/training-and-behavior/cats-always-land-feet",
+    "https://livescience.com/32117-why-do-cats-land-on-their-feet.html",
+    "https://en.wikipedia.org/wiki/Cat_righting_reflex"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "cat jumping",
+      "highlight_text": "ALWAYS FEET FIRST?",
+      "narration": "Cats have a reputation for always landing on their feet. Even when they start a fall upside down, they twist in midair and touch down paws first. How do they do it?"
+    },
+    {
+      "source": "pixabay",
+      "query": "cat portrait",
+      "highlight_text": "THE RIGHTING REFLEX",
+      "narration": "Scientists call it the righting reflex. It is automatic, not something a cat has to think about, and it can turn a cat from upside down to feet down in under a second."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat ears",
+      "highlight_text": "INNER EAR SENSORS",
+      "narration": "It starts inside the ear. Deep in the inner ear sits the vestibular system, a set of tiny fluid filled sensors that detect motion and tell the brain which way is up."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat eyes",
+      "highlight_text": "EYES CHECK TOO",
+      "narration": "The eyes help as well. Together, the inner ear and the eyes let a falling cat work out its orientation almost instantly, and then the body starts to turn."
+    },
+    {
+      "source": "pixabay",
+      "query": "old film camera",
+      "highlight_text": "1894 PHOTOS",
+      "narration": "In the 1890s, French scientist Etienne-Jules Marey filmed a falling cat at twelve pictures a second. The images showed the cat was not spinning at the start, yet still turned over."
+    },
+    {
+      "source": "pixabay",
+      "query": "physics experiment",
+      "highlight_text": "A PHYSICS PUZZLE",
+      "narration": "That puzzled physicists. A falling object with no spin cannot simply start spinning on its own, and there is nothing in the air to push against."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat stretching",
+      "highlight_text": "TWO-PART TWIST",
+      "narration": "The trick is that a cat does not turn as one solid piece. It bends in the middle and twists its front half one way, while its back half turns a smaller amount the other way."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat paws",
+      "highlight_text": "FRONT, THEN BACK",
+      "narration": "By tucking and stretching its legs at the right moments, the cat changes which half is easier to rotate. First the front end turns, then the rear end follows."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat sleeping",
+      "highlight_text": "SUPER FLEXIBLE SPINE",
+      "narration": "This only works because cats are built for it. They have an unusually flexible backbone, which lets the front and back halves of the body twist fairly independently."
+    },
+    {
+      "source": "pixabay",
+      "query": "kitten playing",
+      "highlight_text": "A FLOATING COLLARBONE",
+      "narration": "Cats also have a tiny collarbone that is not connected to the rest of the skeleton. It sits loose in the shoulder muscles, giving the front legs extra freedom."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat leaping",
+      "highlight_text": "ARCHED BACK LANDING",
+      "narration": "Once facing down, the cat spreads its legs, arches its back and lands with its legs slightly bent, which helps absorb some of the impact."
+    },
+    {
+      "source": "pixabay",
+      "query": "city buildings",
+      "highlight_text": "132 CATS STUDIED",
+      "narration": "Veterinarians have studied what happens when cats fall from buildings. A well known 1987 study in New York looked at 132 cats brought to a clinic after falling from high rise windows."
+    },
+    {
+      "source": "pixabay",
+      "query": "parachute",
+      "highlight_text": "THE SKYDIVER POSE?",
+      "narration": "Most of those cats survived, and some that fell from greater heights had fewer injuries. The authors suggested that after reaching top speed, cats may relax and spread out like a parachute."
+    },
+    {
+      "source": "pixabay",
+      "query": "veterinarian cat",
+      "highlight_text": "FALLS STILL HURT",
+      "narration": "But be careful with that conclusion. Cats that died may never have reached a clinic, which could skew the data. And many survivors needed emergency treatment for broken bones, chest injuries and jaw injuries."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat window",
+      "highlight_text": "KEEP WINDOWS SAFE",
+      "narration": "Short falls can be risky too, because the cat may not have enough time to turn over. That is why vets call this high rise syndrome and urge owners to secure windows and balconies."
+    },
+    {
+      "source": "pixabay",
+      "query": "cat garden",
+      "highlight_text": "BUILT TO TWIST",
+      "narration": "So how do cats land on their feet? Inner ear sensors, a flexible spine and a loose collarbone let them twist in two halves. It is an amazing reflex, but it is not a safety net."
+    }
+  ]
+}

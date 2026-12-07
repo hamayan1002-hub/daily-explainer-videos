@@ -1,0 +1,131 @@
+{
+  "video_id": "bamboo_fastest_growing",
+  "title": "Bamboo Can Grow Almost a Meter a Day. How Is That Possible?",
+  "description": "Some bamboo species have been found to grow up to about 91 centimeters in a single day, making bamboo the fastest-growing plant on Earth according to Guinness World Records. And it isn't even a tree.\n\nIn this video we look at why bamboo is actually a giant grass, how its shoots shoot up to full height in just a few months, its bizarre once-in-decades mass flowering, what's true and what's exaggerated about bamboo being stronger than steel, and why giant pandas depend on it.\n\nFacts are based on publicly available information from Guinness World Records, San Diego Zoo Wildlife Alliance, the Smithsonian's National Zoo, National Geographic and peer-reviewed materials research.",
+  "tags": [
+    "bamboo",
+    "fastest growing plant",
+    "plants",
+    "grass",
+    "nature",
+    "botany",
+    "bamboo flowering",
+    "bamboo vs steel",
+    "giant panda",
+    "guinness world records",
+    "science facts",
+    "biology"
+  ],
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant",
+    "https://animals.sandiegozoo.org/plants/bamboo",
+    "https://www.britannica.com/plant/bamboo",
+    "https://www.discoverwildlife.com/plant-facts/fastest-growing-plant",
+    "https://www.nationalgeographic.com/science/phenomena/2015/05/15/bamboo-mathematicians/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7180196",
+    "https://www.pbs.org/wgbh/nova/article/plant-vs-predator/",
+    "https://discovery.dundee.ac.uk/en/publications/a-reconnaissance-study-on-tensile-strength-of-bamboo-based-on-glo/",
+    "https://link.springer.com/content/pdf/10.1617/s11527-018-1228-6.pdf",
+    "https://bambus.arch.rwth-aachen.de/eng/PDF-Files/Mechanical properties of bamboo.pdf",
+    "https://www.nationalzoo.si.edu/animals/news/keep-national-zoos-pandas-satisfied-staff-prepare-endless-supply-bamboo",
+    "https://nationalzoo.si.edu/webcams/panda-cam"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "bamboo forest",
+      "highlight_text": "UP TO 91 CM A DAY",
+      "narration": "Some plants grow so fast you could almost watch them move. Certain bamboo species have been found to grow up to about 91 centimeters in a single day. That is nearly a meter in twenty-four hours."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo",
+      "highlight_text": "~4 CM PER HOUR",
+      "narration": "Guinness World Records lists bamboo as the fastest-growing plant on Earth. At that top speed, a shoot is adding almost four centimeters every hour, day and night."
+    },
+    {
+      "source": "pixabay",
+      "query": "wheat field",
+      "highlight_text": "IT'S A GRASS",
+      "narration": "Here is the surprise. Bamboo is not a tree. It is a grass, part of the same plant family as lawn grass, wheat and rice. Some species just happen to grow as tall as trees."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo grove",
+      "highlight_text": "1,000+ SPECIES",
+      "narration": "There are more than a thousand species of bamboo. Some stay small enough for a garden pot, while the biggest giants can tower around thirty meters high."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo shoots",
+      "highlight_text": "BORN FULL WIDTH",
+      "narration": "So how does it grow so fast? A new shoot pushes up from underground stems called rhizomes, and it emerges already as thick as it will ever be."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo wind",
+      "highlight_text": "LIKE A TELESCOPE",
+      "narration": "The stalk, called a culm, is divided into segments, and many of them stretch at the same time, a bit like a telescope sliding open. In roughly three months, the culm reaches full height."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo leaves",
+      "highlight_text": "THEN IT STOPS",
+      "narration": "After that, the culm never gets taller or thicker. Unlike a tree, it cannot add new rings of wood. Instead, the plant puts its energy into sending up new shoots."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo blossom",
+      "highlight_text": "FLOWERS EVERY ~50+ YEARS",
+      "narration": "Bamboo also has one of the strangest life cycles in nature. Many species flower only rarely, some roughly every fifty years, and others wait more than a century."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from space",
+      "highlight_text": "FLOWERING IN SYNC",
+      "narration": "When a species finally blooms, its plants tend to flower at about the same time, even when they grow far apart. After making seeds, many of those plants die."
+    },
+    {
+      "source": "pixabay",
+      "query": "kyoto bamboo",
+      "highlight_text": "~120-YEAR CYCLE",
+      "narration": "Japanese timber bamboo is famous for this. Its mass flowering cycle is estimated at roughly 120 years, and its last big flowering began in the late 1960s."
+    },
+    {
+      "source": "pixabay",
+      "query": "rodent",
+      "highlight_text": "TOO MANY SEEDS TO EAT",
+      "narration": "Why wait so long? One leading idea is that releasing a flood of seeds all at once overwhelms seed-eating animals like rodents, so some seeds survive. Scientists still debate the reason."
+    },
+    {
+      "source": "pixabay",
+      "query": "steel structure",
+      "highlight_text": "STRONGER THAN STEEL?",
+      "narration": "You may have heard that bamboo is stronger than steel. That claim needs care. Measured by raw tensile strength, bamboo is usually weaker than common structural steel."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo scaffolding",
+      "highlight_text": "STRONG FOR ITS WEIGHT",
+      "narration": "But bamboo is far lighter, so kilogram for kilogram, its strength can rival or even beat steel. It is much less stiff, though, and its strength varies a lot between stalks."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo house",
+      "highlight_text": "BUILT WITH BAMBOO",
+      "narration": "That mix of lightness and strength is why bamboo is used for scaffolding, houses, furniture and floors in many parts of the world. Silica in its hollow stems adds extra toughness."
+    },
+    {
+      "source": "pixabay",
+      "query": "panda eating",
+      "highlight_text": "90%+ OF A PANDA'S DIET",
+      "narration": "And for one famous animal, it is almost the only thing on the menu. Bamboo makes up well over ninety percent of a giant panda's diet, and pandas can spend around half the day eating."
+    },
+    {
+      "source": "pixabay",
+      "query": "bamboo forest path",
+      "highlight_text": "A GIANT GRASS",
+      "narration": "So how fast does bamboo grow? Up to almost a meter a day, reaching full height in just a few months. Not bad for a plant that is, technically, just a giant grass."
+    }
+  ]
+}

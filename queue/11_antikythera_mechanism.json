@@ -1,0 +1,128 @@
+{
+  "video_id": "antikythera_mechanism",
+  "title": "The 2,000-Year-Old Computer Found in a Greek Shipwreck",
+  "description": "In 1901, sponge divers pulled a lump of corroded bronze from an ancient shipwreck off the Greek island of Antikythera. More than a century later, scientists are still uncovering what it could do.\n\nIn this video we look at the Antikythera Mechanism: how it was found, its interlocking bronze gears, how X-ray scans revealed hidden inscriptions, how it predicted eclipses and tracked the Sun, Moon and planets, and why its exact age is still debated.\n\nFacts are based on publicly available information from University College London, the Computer History Museum, Scientific American and peer-reviewed research.",
+  "tags": [
+    "antikythera mechanism",
+    "ancient greece",
+    "ancient technology",
+    "archaeology",
+    "history",
+    "astronomy",
+    "shipwreck",
+    "ancient computer",
+    "gears",
+    "science history",
+    "mysteries",
+    "science explained"
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2021/03/210312084716.htm",
+    "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+    "https://doi.org/10.1038/s41598-021-84310-w",
+    "https://www.computerhistory.org/revolution/calculators/1/42",
+    "https://www.scientificamerican.com/article/unique-marvel-of-ancient/",
+    "https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets/",
+    "https://archaeology.org/news/2014/12/01/141201-antikythera-mechanism-eclipses",
+    "https://www.pugetsound.edu/news/james-evans-and-christian-carman-find-clues-ancient-greek-riddle",
+    "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "shipwreck underwater",
+      "highlight_text": "2,000 YEARS OLD",
+      "narration": "What if I told you that ancient Greeks built a machine that could predict eclipses, more than 2,000 years ago? It sounds like science fiction, but the evidence sits in a museum in Athens."
+    },
+    {
+      "source": "pixabay",
+      "query": "scuba diver",
+      "highlight_text": "FOUND IN 1901",
+      "narration": "In 1901, Greek sponge divers were exploring a Roman era shipwreck near the small island of Antikythera, between mainland Greece and Crete. Among statues and treasures, they brought up something odd."
+    },
+    {
+      "source": "pixabay",
+      "query": "greek island",
+      "highlight_text": "A LUMP OF BRONZE",
+      "narration": "It looked like a shapeless lump of corroded bronze and wood. Only later did people notice tiny gear wheels inside. Nobody expected gears from that era, and the object stayed a mystery for decades."
+    },
+    {
+      "source": "pixabay",
+      "query": "sailing ship",
+      "highlight_text": "AROUND 60 BC WRECK",
+      "narration": "The ship itself probably sank sometime in the first century before the common era. Scholars' estimates vary, from roughly 70 BC to a few decades later."
+    },
+    {
+      "source": "pixabay",
+      "query": "gears mechanism",
+      "highlight_text": "30 BRONZE GEARS",
+      "narration": "Today the device survives as 82 fragments, only about a third of the original machine. Inside them, researchers have identified 30 surviving bronze gear wheels, all badly corroded."
+    },
+    {
+      "source": "pixabay",
+      "query": "clockwork",
+      "highlight_text": "TURN THE HANDLE",
+      "narration": "It was powered by hand. Turning a handle drove the gears, which moved pointers on dials at the front and back. It worked like a calculator for the sky."
+    },
+    {
+      "source": "pixabay",
+      "query": "full moon",
+      "highlight_text": "SUN, MOON, PLANETS",
+      "narration": "Its dials could show the positions of the Sun and the Moon through the year, and the phases of the Moon. Researchers believe it also displayed the five planets known in ancient times."
+    },
+    {
+      "source": "nasa",
+      "query": "solar eclipse",
+      "highlight_text": "PREDICTED ECLIPSES",
+      "narration": "One of its most impressive jobs was predicting solar and lunar eclipses. To do this, it used long eclipse cycles based on the records of Babylonian astronomers."
+    },
+    {
+      "source": "pixabay",
+      "query": "olympic stadium",
+      "highlight_text": "OLYMPIC CALENDAR",
+      "narration": "It even had a dial tracking the four-year cycle of major athletic games in ancient Greece, including the Olympic Games. Science and everyday life were built into the same machine."
+    },
+    {
+      "source": "pixabay",
+      "query": "x-ray",
+      "highlight_text": "X-RAYS REVEAL GEARS",
+      "narration": "For a long time, the inner workings were hidden. In the twentieth century, early X-ray images showed the gearing inside, but those flat pictures could only reveal part of the story."
+    },
+    {
+      "source": "pixabay",
+      "query": "computer scan",
+      "highlight_text": "2005: 3D X-RAY SCANS",
+      "narration": "Then, in 2005, researchers used three-dimensional X-ray scans and advanced surface imaging. They revealed hidden gears and tiny engraved text that had been locked inside the fragments for centuries."
+    },
+    {
+      "source": "pixabay",
+      "query": "old book",
+      "highlight_text": "A BUILT-IN MANUAL",
+      "narration": "Those inscriptions work almost like a user's manual. They describe the motions of the Sun, the Moon, and all five planets known in antiquity, and how they were shown on the front."
+    },
+    {
+      "source": "nasa",
+      "query": "Venus planet",
+      "highlight_text": "VENUS: 462 YEARS",
+      "narration": "In 2021, a team at University College London proposed a full model of the front display. It matched a gear for Venus to an ancient cycle of 462 years. It is still a reconstruction, not proof."
+    },
+    {
+      "source": "pixabay",
+      "query": "greek temple",
+      "highlight_text": "WHEN WAS IT MADE?",
+      "narration": "Its exact age is debated. The style of its lettering suggests roughly 150 to 100 BC. Another study argued its eclipse dial starts in 205 BC, though that may simply be a starting date."
+    },
+    {
+      "source": "pixabay",
+      "query": "museum statue",
+      "highlight_text": "WHO BUILT IT?",
+      "narration": "Who built it is unknown. Historians know of nothing comparable from that era, and geared machines of similar complexity do not appear in surviving records for many centuries afterward."
+    },
+    {
+      "source": "nasa",
+      "query": "night sky stars",
+      "highlight_text": "AN ANCIENT COMPUTER",
+      "narration": "So what was found in that Greek shipwreck? A hand-cranked, gear-driven calculator of the heavens, roughly 2,000 years old, that tracked the Sun, Moon and planets and predicted eclipses."
+    }
+  ]
+}

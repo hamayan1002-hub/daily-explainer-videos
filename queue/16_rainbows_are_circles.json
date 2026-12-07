@@ -1,0 +1,129 @@
+{
+  "video_id": "rainbows_are_circles",
+  "title": "Rainbows Are Actually Circles. Here's Why You Only See an Arch",
+  "description": "Every rainbow you have ever seen was only part of the shape. A rainbow is really a full circle, and from the ground, the horizon hides the rest.\n\nIn this video we look at how raindrops bend and reflect sunlight, the magic 42 degree angle, why you rarely see rainbows at midday, full-circle rainbows seen from airplanes, double rainbows with reversed colors, and Alexander's dark band.\n\nFacts are based on publicly available information from NOAA, the National Weather Service, the World Meteorological Organization and the Met Office.",
+  "tags": [
+    "rainbow",
+    "rainbows",
+    "double rainbow",
+    "optics",
+    "physics",
+    "light",
+    "weather",
+    "science facts",
+    "meteorology",
+    "refraction",
+    "atmospheric optics",
+    "nature"
+  ],
+  "sources": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+    "https://scijinks.gov/rainbow",
+    "https://cloudatlas.wmo.int/en/primary-rainbow.html",
+    "https://www.weather.gov/fgz/Rainbow",
+    "https://metoffice.gov.uk/learning/optics/rainbows/how-are-rainbows-formed",
+    "https://www.astronomy.com/science/rare-rainbow-phenomena/",
+    "https://meted.ucar.edu/ams/wim_2014/14a.html",
+    "https://www.usgs.gov/media/images/if-there-no-landscape-interfere-rainbows-are-actually-circular",
+    "https://media.bom.gov.au/social/blog/899/how-do-rainbows-form/",
+    "https://mathpages.com/home/kmath611/kmath611.htm"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "rainbow",
+      "highlight_text": "NOT AN ARCH",
+      "narration": "Every rainbow you have ever seen was only part of the picture. A rainbow is not really an arch. It is a full circle, and the ground hides the rest."
+    },
+    {
+      "source": "pixabay",
+      "query": "rain drops",
+      "highlight_text": "SUN + WATER DROPS",
+      "narration": "To make one, you need sunlight and water droplets floating in the air, from rain, mist, spray, or a garden hose. And the Sun has to be behind you."
+    },
+    {
+      "source": "pixabay",
+      "query": "water drop slow motion",
+      "highlight_text": "BEND, BOUNCE, BEND",
+      "narration": "When sunlight enters a raindrop, it slows down and bends. This is called refraction. The light then reflects off the back of the drop and bends again as it leaves."
+    },
+    {
+      "source": "pixabay",
+      "query": "prism light",
+      "highlight_text": "WHITE LIGHT SPLITS",
+      "narration": "Each color bends by a slightly different amount. Violet bends the most and red the least, so white sunlight fans out into a spectrum, just like light passing through a glass prism."
+    },
+    {
+      "source": "pixabay",
+      "query": "shadow person",
+      "highlight_text": "THE MAGIC 42°",
+      "narration": "Here is the key. Drops send this colored light back toward you most strongly at about 42 degrees from the point directly opposite the Sun. That point is where your head's shadow falls."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow field",
+      "highlight_text": "A CIRCLE OF DROPS",
+      "narration": "Every drop sitting at that same 42 degree angle sends colored light to your eyes. And all the points at the same angle around a center form one shape, a circle."
+    },
+    {
+      "source": "pixabay",
+      "query": "horizon landscape",
+      "highlight_text": "THE GROUND CUTS IT",
+      "narration": "While the Sun is up, that center point is always below the horizon. So the ground slices through the circle, and we only see the top part as a bow."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow sky",
+      "highlight_text": "LOW SUN, TALL BOW",
+      "narration": "This explains when rainbows appear. When the Sun is low, in the morning or late afternoon, the bow stands tall. Right at sunset, you can see close to a full half circle."
+    },
+    {
+      "source": "pixabay",
+      "query": "summer sun sky",
+      "highlight_text": "NO BOW AT NOON",
+      "narration": "But if the Sun climbs higher than about 42 degrees, the whole rainbow sinks below the horizon. That is why, from the ground, you rarely see rainbows around midday in summer."
+    },
+    {
+      "source": "pixabay",
+      "query": "airplane window",
+      "highlight_text": "FULL CIRCLE VIEW",
+      "narration": "Now go higher. From an airplane, with the Sun behind you and droplets below, there is no ground in the way. Under the right conditions, you can see the entire circle."
+    },
+    {
+      "source": "pixabay",
+      "query": "double rainbow",
+      "highlight_text": "DOUBLE RAINBOW",
+      "narration": "Sometimes a second, fainter bow appears outside the first. It forms when light reflects twice inside each drop. This secondary rainbow sits at roughly 50 to 51 degrees."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow rain",
+      "highlight_text": "COLORS REVERSED",
+      "narration": "Look closely and you will notice its colors are flipped. The main rainbow has red on the outside. The secondary rainbow has red on the inside, facing the first bow."
+    },
+    {
+      "source": "pixabay",
+      "query": "dark clouds",
+      "highlight_text": "ALEXANDER'S DARK BAND",
+      "narration": "Between the two bows, the sky often looks darker. Few drops send light toward you from that zone. It is called Alexander's dark band, after Alexander of Aphrodisias, who described it around the year 200."
+    },
+    {
+      "source": "pixabay",
+      "query": "waterfall rainbow",
+      "highlight_text": "YOUR OWN RAINBOW",
+      "narration": "Here is a strange consequence. Because a rainbow depends on the angle between the Sun, the drops and your eyes, each person sees light from a different set of drops. Your rainbow is truly your own."
+    },
+    {
+      "source": "pixabay",
+      "query": "light spectrum colors",
+      "highlight_text": "DESCARTES, 1637",
+      "narration": "The geometry was worked out by René Descartes in 1637. Decades later, Isaac Newton showed that white light is a mix of colors, explaining why the circle is painted in a spectrum."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow clouds",
+      "highlight_text": "ALWAYS A CIRCLE",
+      "narration": "So why are rainbows circles? Because every drop that sends you color sits at the same angle around the shadow of your head. The ground simply hides the rest."
+    }
+  ]
+}

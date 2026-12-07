@@ -1,0 +1,127 @@
+{
+  "video_id": "roman_concrete_self_healing",
+  "title": "Roman Concrete Can Heal Its Own Cracks? What Scientists Found",
+  "description": "Some Roman concrete structures have stood for around two thousand years, while modern concrete in seawater can crumble within decades. What did the Romans know that we forgot?\n\nIn this video we look at the Pantheon's giant dome, the mysterious white lime clasts, the 2023 MIT study on hot mixing and self-healing cracks, new evidence from a Roman building site at Pompeii, and a 2017 University of Utah study on how seawater grew new crystals inside Roman harbor walls. These are research findings, and scientists are still testing them.\n\nFacts are based on publicly available information from MIT, the University of Utah, Lawrence Berkeley National Laboratory and peer-reviewed research.",
+  "tags": [
+    "roman concrete",
+    "ancient rome",
+    "pantheon",
+    "self-healing concrete",
+    "engineering",
+    "materials science",
+    "history",
+    "archaeology",
+    "science facts",
+    "ancient technology",
+    "pompeii",
+    "architecture"
+  ],
+  "sources": [
+    "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+    "https://dspace.mit.edu/handle/1721.1/147056",
+    "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209",
+    "https://unews.utah.edu/articles/roman-concrete/",
+    "https://newscenter.lbl.gov/2017/07/03/ancient-concrete-could-teach-us-to-do-as-romans-did/",
+    "https://web.mit.edu/21h.405/www/Pantheon/Pantheon/Dome.html",
+    "https://kids.britannica.com/students/article/Pantheon/609620",
+    "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "roman ruins",
+      "highlight_text": "2,000 YEARS STRONG",
+      "narration": "Modern concrete in seawater can start crumbling within decades. Yet some Roman harbor walls and buildings have stood for around two thousand years. Scientists are finally uncovering why."
+    },
+    {
+      "source": "pixabay",
+      "query": "pantheon rome",
+      "highlight_text": "43-METER DOME",
+      "narration": "The most famous example is the Pantheon in Rome, dedicated around the year 128. Its dome is about 43 meters across, and it is still the largest unreinforced concrete dome in the world."
+    },
+    {
+      "source": "pixabay",
+      "query": "church dome",
+      "highlight_text": "LIGHTER AT THE TOP",
+      "narration": "Roman builders were clever about it. They used lighter stones in the concrete as the dome rose higher, up to an open hole at the top called the oculus, about 9 meters wide."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano ash",
+      "highlight_text": "VOLCANIC ASH",
+      "narration": "The basic recipe mixed lime with volcanic ash, famously from the area around Pozzuoli near Naples. The ash reacts chemically with lime and water, forming a tough binding material."
+    },
+    {
+      "source": "pixabay",
+      "query": "old wall texture",
+      "highlight_text": "MYSTERY WHITE LUMPS",
+      "narration": "But Roman concrete contains something odd: small white chunks of lime, a few millimeters across, called lime clasts. For a long time, experts assumed they were just a sign of sloppy mixing."
+    },
+    {
+      "source": "pixabay",
+      "query": "laboratory",
+      "highlight_text": "MIT STUDY, 2023",
+      "narration": "In 2023, a team led by researchers at MIT published a study suggesting those lumps were no mistake. They argued that Roman builders used a technique called hot mixing."
+    },
+    {
+      "source": "pixabay",
+      "query": "steam smoke",
+      "highlight_text": "HOT MIXING",
+      "narration": "Instead of first soaking lime in water, builders may have mixed quicklime directly with the other ingredients. That reaction releases intense heat, which speeds up setting and leaves behind brittle white clasts."
+    },
+    {
+      "source": "pixabay",
+      "query": "crack concrete",
+      "highlight_text": "SELF-HEALING CRACKS?",
+      "narration": "Here is the clever part. When a tiny crack forms, it tends to run through a lime clast. If water seeps in, the calcium dissolves and recrystallizes as calcium carbonate, sealing the gap."
+    },
+    {
+      "source": "pixabay",
+      "query": "concrete",
+      "highlight_text": "SEALED IN 2 WEEKS",
+      "narration": "To test the idea, the team made concrete with hot mixed lime, cracked it, and ran water through it. Within two weeks, the cracks had sealed. A sample made without quicklime never healed."
+    },
+    {
+      "source": "pixabay",
+      "query": "ancient ruins italy",
+      "highlight_text": "POMPEII EVIDENCE",
+      "narration": "In 2025, the same group reported more evidence from a Roman building site at Pompeii, preserved since the year 79. Piles of dry building material there contained intact chunks of quicklime."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea waves rocks",
+      "highlight_text": "STRONGER IN SEAWATER?",
+      "narration": "Modern concrete in the sea slowly breaks down, but Roman harbor walls seem to have benefited from it. The Roman writer Pliny the Elder described them as growing stronger every day."
+    },
+    {
+      "source": "pixabay",
+      "query": "harbor pier",
+      "highlight_text": "UTAH STUDY, 2017",
+      "narration": "In 2017, a team led by the University of Utah studied cores drilled from ancient Roman piers and breakwaters, looking at how seawater had changed the concrete over the centuries."
+    },
+    {
+      "source": "pixabay",
+      "query": "crystals macro",
+      "highlight_text": "NEW CRYSTALS GROW",
+      "narration": "They found that seawater seeping through the concrete had dissolved parts of the volcanic ash. New minerals then grew in the gaps, including a rare crystal called aluminous tobermorite, along with phillipsite."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean coast",
+      "highlight_text": "THE SEA KEPT BUILDING",
+      "narration": "These plate-like crystals appear to reinforce the material and help it resist cracking. In effect, the ocean may have kept strengthening the concrete long after the Romans were gone."
+    },
+    {
+      "source": "pixabay",
+      "query": "construction site",
+      "highlight_text": "NOT A MAGIC RECIPE",
+      "narration": "Still, these are research findings, not a finished recipe. Roman concrete sets slowly and is weaker under compression than modern cement, so engineers want to borrow its ideas, not copy it."
+    },
+    {
+      "source": "pixabay",
+      "query": "roman aqueduct",
+      "highlight_text": "WHY IT LASTED",
+      "narration": "So could Roman concrete heal itself? The evidence suggests its lime clasts could seal small cracks, and seawater may have strengthened its harbors. Two thousand years later, we are still learning from it."
+    }
+  ]
+}

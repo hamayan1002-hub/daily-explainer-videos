@@ -1,0 +1,129 @@
+{
+  "video_id": "saturn_rings_disappearing",
+  "title": "Saturn's Rings Are Disappearing. Here's What's Really Happening",
+  "description": "Every 13 to 15 years, Saturn's rings seem to vanish from Earth's view, and in March 2025 they did it again. But the rings are also slowly falling into the planet for real.\n\nIn this video we look at what the rings are made of, why Galileo lost sight of them, how ring plane crossings work, the ring rain discovered with help from NASA's Cassini spacecraft, how long scientists think the rings might last, and the open debate about how old they really are.\n\nFacts are based on publicly available information from NASA, Sky at Night Magazine, Space.com and peer-reviewed research.",
+  "tags": [
+    "saturn",
+    "saturn rings",
+    "ring rain",
+    "cassini",
+    "nasa",
+    "space",
+    "astronomy",
+    "solar system",
+    "planets",
+    "ring plane crossing",
+    "galileo",
+    "space facts"
+  ],
+  "sources": [
+    "https://science.nasa.gov/saturn/facts/",
+    "https://science.nasa.gov/missions/cassini/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/",
+    "https://www.skyatnightmagazine.com/space-science/saturn-ring-plane-crossing",
+    "https://www.space.com/stargazing/saturns-iconic-rings-will-disappear-this-weekend-heres-why",
+    "https://abramsplanetarium.natsci.msu.edu/_assets/files/Sky_Cal_PDFS/BobCorner/Appearance_of_Saturn_Rings_2025-2039.pdf",
+    "https://www.astronomy.com/today-in-the-history-of-astronomy/july-30-1610-galileo-sees-saturns-rings/",
+    "https://phys.org/news125069037.html",
+    "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Solving_the_puzzles_of_Saturn_and_Titan",
+    "https://www.pbs.org/newshour/world/study-suggests-saturns-rings-could-be-4-5-billion-years-old-just-like-the-planet",
+    "https://www.ipgp.fr/en/news-and-agenda/news/a-new-perspective-on-the-age-of-saturns-rings"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Saturn Cassini",
+      "highlight_text": "VANISHING RINGS?",
+      "narration": "Saturn's rings are the most famous jewelry in the solar system. But every so often, they seem to vanish from view. And in a slower way, they really are disappearing."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn rings",
+      "highlight_text": "MOSTLY WATER ICE",
+      "narration": "The rings are made of billions of pieces of ice and rock, mostly water ice. They range from dust-sized grains to chunks about the size of a house, and a few as big as mountains."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn ring plane",
+      "highlight_text": "~10 METERS THICK",
+      "narration": "They are astonishingly wide and thin. The ring system reaches up to about 282,000 kilometers from the planet, yet the main rings are typically only about ten meters thick."
+    },
+    {
+      "source": "pixabay",
+      "query": "telescope stars",
+      "highlight_text": "GALILEO, 1610",
+      "narration": "That thinness created a famous puzzle. In 1610, Galileo spotted strange bulges on either side of Saturn. About two years later, when he looked again, they had disappeared."
+    },
+    {
+      "source": "pixabay",
+      "query": "old telescope",
+      "highlight_text": "A THIN, FLAT RING",
+      "narration": "In the 1650s, Dutch astronomer Christiaan Huygens worked it out. Saturn is circled by a thin, flat ring, and when that ring turns edge-on to Earth, it almost vanishes."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn Hubble",
+      "highlight_text": "EVERY 13-15 YEARS",
+      "narration": "Saturn is tilted, and it takes about 29 years to orbit the Sun. As it moves, we see the rings from changing angles, and roughly every 13 to 15 years, Earth lines up with the ring plane."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn edge-on rings",
+      "highlight_text": "MARCH 23, 2025",
+      "narration": "The latest crossing happened on March 23, 2025. The rings shrank to a thin line, but Saturn sat so close to the Sun in our sky that it was very hard to observe."
+    },
+    {
+      "source": "pixabay",
+      "query": "starry sky timelapse",
+      "highlight_text": "NEXT: 2038-2039",
+      "narration": "Since then, the rings have been slowly tilting back into view. The next edge-on views from Earth are expected in late 2038 and 2039. That vanishing act is pure perspective."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn atmosphere",
+      "highlight_text": "RING RAIN",
+      "narration": "But the rings are also losing material for real. Tiny icy grains become electrically charged, and Saturn's gravity pulls them along its magnetic field lines into the upper atmosphere, where they vaporize."
+    },
+    {
+      "source": "pixabay",
+      "query": "swimming pool water",
+      "highlight_text": "1 OLYMPIC POOL / 30 MIN",
+      "narration": "Scientists call this ring rain. A NASA-supported study estimated that it drains enough water products from the rings to fill an Olympic-sized swimming pool in about half an hour."
+    },
+    {
+      "source": "nasa",
+      "query": "Cassini Grand Finale",
+      "highlight_text": "CASSINI'S FINAL DIVES",
+      "narration": "In 2017, during its final months, NASA's Cassini spacecraft dove through the gap between Saturn and its rings. It detected even more ring material falling straight into the planet's equator."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn north pole",
+      "highlight_text": "~300 MILLION YEARS?",
+      "narration": "From ring rain alone, the study's authors estimated the rings could be gone in about 300 million years. Adding the material Cassini saw falling in, they suggested less than 100 million years."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn Voyager",
+      "highlight_text": "STILL MID-LIFE",
+      "narration": "That sounds short, but only on a cosmic scale. Saturn itself is over four billion years old, and NASA notes the ring system appears to be in the middle of its lifetime."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn ring particles",
+      "highlight_text": "YOUNG OR OLD?",
+      "narration": "How old are the rings? Because they look so clean and bright, many scientists think they formed fairly recently, perhaps within the last few hundred million years."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn moons",
+      "highlight_text": "STILL DEBATED",
+      "narration": "Others disagree. A 2024 study argued that incoming space dust may not darken the rings as much as assumed, so they could be as old as Saturn itself. The question is still open."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn",
+      "highlight_text": "HERE FOR NOW",
+      "narration": "So, are Saturn's rings disappearing? From Earth, they briefly vanish every 13 to 15 years. In reality, they are slowly raining into Saturn, but they should last for many millions of years."
+    }
+  ]
+}

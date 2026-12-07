@@ -1,0 +1,125 @@
+{
+  "video_id": "immortal_jellyfish",
+  "title": "The Jellyfish That Can Turn Back Its Own Life Cycle",
+  "description": "Turritopsis dohrnii, often called the immortal jellyfish, can do something almost no other animal can: when injured or stressed, the adult can turn back into an earlier life stage and start over.\n\nIn this video we look at how this tiny jellyfish reverts to a polyp, the rare cell trick called transdifferentiation, what a 2022 genome study found, and why immortal does not mean it can never die.\n\nFacts are based on publicly available information from the Natural History Museum, London, and peer-reviewed research published in PNAS.",
+  "tags": [
+    "immortal jellyfish",
+    "turritopsis dohrnii",
+    "jellyfish",
+    "marine biology",
+    "ocean",
+    "animals",
+    "biology",
+    "aging",
+    "science facts",
+    "nature documentary",
+    "sea creatures",
+    "science explained"
+  ],
+  "sources": [
+    "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html",
+    "https://ui.adsabs.harvard.edu/abs/2022PNAS..11918763P",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311",
+    "https://phys.org/news/2022-08-genetic-immortal-jellyfish-longevity.html",
+    "https://www.smithsonianmag.com/smart-news/immortal-jellyfish-could-spur-discoveries-about-human-aging-180980702/",
+    "https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "jellyfish",
+      "highlight_text": "IMMORTAL?",
+      "narration": "What if, instead of growing old, you could turn back into a child and live your life all over again? One tiny jellyfish can do something remarkably close to that."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish aquarium",
+      "highlight_text": "TURRITOPSIS DOHRNII",
+      "narration": "Its name is Turritopsis dohrnii, often called the immortal jellyfish. According to London's Natural History Museum, it is only about four and a half millimeters wide, roughly the size of a little fingernail."
+    },
+    {
+      "source": "pixabay",
+      "query": "mediterranean sea",
+      "highlight_text": "FROM THE MEDITERRANEAN",
+      "narration": "The species was first described in 1883 and is thought to have come from the Mediterranean Sea. Today it turns up in oceans around the world, perhaps carried in ships' ballast water."
+    },
+    {
+      "source": "pixabay",
+      "query": "coral reef",
+      "highlight_text": "POLYP FIRST",
+      "narration": "To understand its trick, you need the normal jellyfish life cycle. Many jellyfish start as a polyp, a small stalk attached to the seafloor, which buds off tiny swimming jellyfish called medusae."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish swimming",
+      "highlight_text": "ONE-WAY STREET",
+      "narration": "The medusa grows up, reproduces, and for most species, eventually dies. Life only runs in one direction. For Turritopsis dohrnii, that direction can be reversed."
+    },
+    {
+      "source": "pixabay",
+      "query": "aquarium tank",
+      "highlight_text": "1980s DISCOVERY",
+      "narration": "In the 1980s, two students kept polyps of this species in a jar. Where they expected tiny larvae, they found brand new polyps instead. Adult jellyfish had somehow turned back into the earlier stage."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea floor",
+      "highlight_text": "REWIND",
+      "narration": "Here is how it works. When the medusa is damaged, starving or otherwise stressed, it shrinks, reabsorbs its tentacles, stops swimming, and sinks to the seafloor as a small blob-like cyst."
+    },
+    {
+      "source": "pixabay",
+      "query": "time lapse",
+      "highlight_text": "24-36 HOURS",
+      "narration": "Within about 24 to 36 hours, that cyst develops into a new polyp. The museum compares it to a butterfly turning back into a caterpillar. The polyp can then bud off fresh jellyfish."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope",
+      "highlight_text": "TRANSDIFFERENTIATION",
+      "narration": "The secret is a rare process called transdifferentiation. Specialized cells of the adult are reprogrammed into different kinds of cells, so the animal rebuilds itself with a completely new body plan."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish dark",
+      "highlight_text": "UP TO 10 TIMES",
+      "narration": "And it can repeat. One researcher in Japan reported captive colonies that rejuvenated themselves up to 10 times in two years. The new jellyfish are genetically identical to the original."
+    },
+    {
+      "source": "pixabay",
+      "query": "dna",
+      "highlight_text": "2022 GENOME STUDY",
+      "narration": "In 2022, scientists compared its genome with a close relative that cannot rejuvenate. They found extra copies and variants of genes linked to DNA repair, DNA copying and protecting the tips of chromosomes."
+    },
+    {
+      "source": "pixabay",
+      "query": "laboratory",
+      "highlight_text": "CLUES, NOT PROOF",
+      "narration": "These genes may help explain its ability, but they are clues, not a complete answer. Researchers hope the jellyfish can teach us more about aging and regeneration in general."
+    },
+    {
+      "source": "pixabay",
+      "query": "turtle underwater",
+      "highlight_text": "NOT INVINCIBLE",
+      "narration": "Now for the important catch. Biologically immortal does not mean it cannot die. Fish and turtles eat the jellyfish, while sea slugs and crustaceans eat the polyps."
+    },
+    {
+      "source": "pixabay",
+      "query": "fish school",
+      "highlight_text": "STILL MORTAL",
+      "narration": "Like any animal, it can also die from disease or from conditions it cannot survive. So immortal really means it may avoid dying of old age, and only when circumstances are right."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean deep",
+      "highlight_text": "HARD TO STUDY",
+      "narration": "It is also hard to study. The species is delicate and difficult to raise in a lab, and watching it for years in the open ocean is expensive, so much remains unknown."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish blue",
+      "highlight_text": "AGELESS, NOT DEATHLESS",
+      "narration": "So can this jellyfish turn back its life cycle? Yes. It can reverse from adult to polyp, again and again, possibly escaping death from old age. But predators and disease still catch up with it."
+    }
+  ]
+}

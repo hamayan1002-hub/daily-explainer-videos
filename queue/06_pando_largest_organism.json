@@ -1,0 +1,129 @@
+{
+  "video_id": "pando_largest_organism",
+  "title": "Pando: The 47,000-Trunk Forest That Is One Single Tree",
+  "description": "In central Utah there is a grove of quaking aspen that looks like a forest, but genetically it is one single organism. Its name is Pando, and it is one of the largest living things on Earth.\n\nIn this video we look at how one aspen can grow tens of thousands of trunks from a shared root system, how big and heavy Pando is estimated to be, why its age is still debated, and why hungry deer and elk are putting its future at risk.\n\nFacts are based on publicly available information from the USDA Forest Service, Utah State University and National Geographic.",
+  "tags": [
+    "pando",
+    "quaking aspen",
+    "largest organism",
+    "trees",
+    "utah",
+    "forest",
+    "nature",
+    "biology",
+    "ecology",
+    "clonal colony",
+    "science facts",
+    "plants"
+  ],
+  "sources": [
+    "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando",
+    "https://qanr.usu.edu/western-aspen-alliance/pando/sizing-up",
+    "https://qanr.usu.edu/western-aspen-alliance/pando/faq",
+    "https://www.nationalgeographic.com/environment/article/the-biggest-living-thing-on-earth-is-being-nibbled-to-death",
+    "https://www.usu.edu/today/?id=58035",
+    "https://bioone.org/journals/western-north-american-naturalist/volume-68/issue-4/1527-0904-68.4.493/Pando-Lives--Molecular-Genetic-Evidence-of-a-Giant-Aspen/10.3398/1527-0904-68.4.493.full",
+    "https://elifesciences.org/reviewed-preprints/110244",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526904.3",
+    "https://www.fs.usda.gov/wildflowers/beauty/aspen/grow.shtml",
+    "https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "aspen forest",
+      "highlight_text": "ONE TREE?",
+      "narration": "Imagine walking through a forest of tens of thousands of trees. Now imagine that every single trunk around you belongs to the same living organism. In Utah, that forest is real."
+    },
+    {
+      "source": "pixabay",
+      "query": "aspen trees autumn",
+      "highlight_text": "MEET PANDO",
+      "narration": "It is called Pando, a grove of quaking aspen in Fishlake National Forest, in central Utah. Its name comes from a Latin word that means I spread."
+    },
+    {
+      "source": "pixabay",
+      "query": "tree roots",
+      "highlight_text": "ONE ROOT SYSTEM",
+      "narration": "Quaking aspen can reproduce by sending up new shoots from their roots. Over time, a single parent tree can grow into a whole grove of trunks, all connected underground."
+    },
+    {
+      "source": "pixabay",
+      "query": "birch trees forest",
+      "highlight_text": "SAME DNA",
+      "narration": "Every trunk in Pando is a genetic copy of the others, which makes it a clone. Scientists first mapped it in the 1970s by its appearance, and DNA studies later confirmed it is one individual."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest drone",
+      "highlight_text": "106 ACRES",
+      "narration": "And it is huge. Pando covers about one hundred and six acres, or roughly forty-three hectares. That is about the size of eighty American football fields."
+    },
+    {
+      "source": "pixabay",
+      "query": "aspen grove",
+      "highlight_text": "~47,000 STEMS",
+      "narration": "Utah State University estimates it had around forty-seven thousand stems before recent die-offs. The Forest Service gives a more cautious figure of over forty thousand trees."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest hills drone",
+      "highlight_text": "~6,000 TONNES",
+      "narration": "Put together, Pando is estimated to weigh about thirteen million pounds, or nearly six thousand metric tons. That is why many people call it one of the heaviest living things on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "mushrooms forest floor",
+      "highlight_text": "LARGEST? IT DEPENDS",
+      "narration": "Is it the largest? That depends on how you measure. A honey fungus in Oregon spreads over a far bigger area, but by sheer weight, Pando is often considered the champion."
+    },
+    {
+      "source": "pixabay",
+      "query": "leaves wind",
+      "highlight_text": "WHY 'QUAKING'?",
+      "narration": "Aspen leaves sit on long, flattened stems turned at right angles to the leaf. Even a gentle breeze makes them tremble and flutter. That is where the name quaking aspen comes from."
+    },
+    {
+      "source": "pixabay",
+      "query": "old tree bark",
+      "highlight_text": "TRUNKS: ~150 YEARS",
+      "narration": "Individual trunks do not live very long. According to Utah State University, they usually die between eighty and one hundred and fifty years old, and new shoots replace them."
+    },
+    {
+      "source": "pixabay",
+      "query": "ancient forest",
+      "highlight_text": "AGE: UNKNOWN",
+      "narration": "So how old is the whole clone? Honestly, nobody knows for sure. Popular claims of eighty thousand years or more are considered very unlikely by some of the researchers who study it."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest sunlight",
+      "highlight_text": "THOUSANDS OF YEARS",
+      "narration": "A recent genetic study, still being debated, suggested Pando could be somewhere between about twelve thousand and thirty-seven thousand years old. Other scientists think it may be only several thousand years old."
+    },
+    {
+      "source": "pixabay",
+      "query": "mule deer",
+      "highlight_text": "HUNGRY DEER",
+      "narration": "Whatever its age, Pando is in trouble. Mule deer, elk, and cattle browse on the young shoots. When the new sprouts are eaten, old trunks die without being replaced."
+    },
+    {
+      "source": "pixabay",
+      "query": "elk herd",
+      "highlight_text": "AN AGING FOREST",
+      "narration": "A 2018 study of aerial photos spanning seventy-two years found that in many areas, fewer young trunks were growing than old ones were dying. Large parts of the clone are aging."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest fence",
+      "highlight_text": "FENCES HELP",
+      "narration": "Fences are one solution. In some fenced sections, young aspen have grown tall and dense. Researchers say fences can come down once the shoots reach about two meters, too tall to be eaten."
+    },
+    {
+      "source": "pixabay",
+      "query": "aspen leaves",
+      "highlight_text": "ONE GIANT LIFE",
+      "narration": "So Pando really is one single organism, tens of thousands of trunks sharing one root system. It may be thousands of years old, but its survival now depends on giving new shoots a chance to grow."
+    }
+  ]
+}

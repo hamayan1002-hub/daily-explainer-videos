@@ -1,0 +1,129 @@
+{
+  "video_id": "iceland_splitting_apart",
+  "title": "Iceland Is Slowly Splitting in Two. Here's Why It Keeps Growing",
+  "description": "Iceland sits right on top of the Mid-Atlantic Ridge, where two tectonic plates are pulling apart. You can walk through the rift, and even snorkel in a crack between the plates.\n\nIn this video we look at how fast the plates move, Thingvellir National Park and the Silfra fissure, the hotspot that helps lift Iceland above the ocean, and how Icelanders turned underground heat into energy for their homes.\n\nFacts are based on publicly available information from the USGS, UNESCO, Penn State University, the National Energy Authority of Iceland and the Government of Iceland.",
+  "tags": [
+    "iceland",
+    "plate tectonics",
+    "mid-atlantic ridge",
+    "thingvellir",
+    "silfra",
+    "geology",
+    "earth science",
+    "volcanoes",
+    "geothermal energy",
+    "hotspot",
+    "science facts",
+    "nature documentary"
+  ],
+  "sources": [
+    "https://www.e-education.psu.edu/rocco/print/book/export/html/1987",
+    "https://pubs.usgs.gov/gip/dynamic/Thingvellir.html",
+    "https://whc.unesco.org/en/list/1152",
+    "https://www.britannica.com/place/Thingvellir",
+    "https://www.smithsonianmag.com/travel/dive-between-two-continental-plates-iceland-180957983/",
+    "https://www.uni-muenster.de/news/view.php?cmdid=14233&lang=en",
+    "https://www.whoi.edu/oceanus/feature/hitting-the-hotspots/",
+    "https://orkustofnun.is/en/natural_resources/district_heating",
+    "https://government.is/topics/business-and-industry/energy",
+    "https://www.livescience.com/31566-iceland-tectonic-plates-meet.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "iceland landscape",
+      "highlight_text": "SPLITTING APART",
+      "narration": "There is a country where you can stand in a valley between two tectonic plates, on ground that is slowly pulling apart. That country is Iceland, and it is getting wider every year."
+    },
+    {
+      "source": "nasa",
+      "query": "Atlantic Ocean",
+      "highlight_text": "MID-ATLANTIC RIDGE",
+      "narration": "Running down the middle of the Atlantic Ocean is the Mid-Atlantic Ridge, a huge underwater mountain range. It marks the boundary where the North American and Eurasian plates are moving apart."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean waves",
+      "highlight_text": "HIDDEN UNDER THE SEA",
+      "narration": "Almost everywhere, this ridge is hidden deep beneath the waves. Iceland is one of the rare places where it rises above sea level, so you can walk across it on dry land."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceland aerial",
+      "highlight_text": "~2 CM PER YEAR",
+      "narration": "Here, the two plates drift apart by roughly two centimeters per year on average. The motion often comes in sudden jumps. But over seventy years, it adds up to more than a meter."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano iceland",
+      "highlight_text": "NEW LAND FROM BELOW",
+      "narration": "As the plates separate, molten rock rises from below to fill the gap. It cools into fresh crust, so the island is constantly being rebuilt from the inside."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceland cliffs",
+      "highlight_text": "THINGVELLIR",
+      "narration": "One of the best places to see this is Thingvellir National Park. Here, the rift appears as a wide valley lined with long cliffs and deep cracks in the rock, stretching across the landscape."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceland waterfall",
+      "highlight_text": "PARLIAMENT SINCE 930",
+      "narration": "Thingvellir is also historic. In the year 930, Icelanders founded an open-air assembly called the Althing here. Today the park is a UNESCO World Heritage Site."
+    },
+    {
+      "source": "pixabay",
+      "query": "diver underwater",
+      "highlight_text": "SILFRA FISSURE",
+      "narration": "Inside the park lies Silfra, a long crack filled with water in the rift between the two plates. Divers and snorkelers can float through it, surrounded by walls of dark volcanic rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "glacier ice",
+      "highlight_text": "2 TO 4°C WATER",
+      "narration": "The water comes from melted glacier ice, filtered through porous lava rock for decades. It stays around 2 to 4 degrees Celsius all year, and it is famously crystal clear."
+    },
+    {
+      "source": "pixabay",
+      "query": "lava",
+      "highlight_text": "A HOTSPOT BELOW?",
+      "narration": "But a spreading ridge alone does not explain Iceland. Many scientists think a hotspot, a plume of unusually hot rock rising from deep in the mantle, supplies extra magma here. Its exact depth is still debated."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceland mountains",
+      "highlight_text": "WHY AN ISLAND EXISTS",
+      "narration": "That extra magma has built up so much crust that the ridge pokes above the ocean. It also helps explain why Iceland has so many volcanoes and so much heat close to the surface."
+    },
+    {
+      "source": "pixabay",
+      "query": "hot spring",
+      "highlight_text": "HEAT UNDERGROUND",
+      "narration": "Icelanders have learned to put that heat to work. Wells tap hot water and steam underground, which is piped into towns to warm homes, swimming pools and greenhouses."
+    },
+    {
+      "source": "pixabay",
+      "query": "geothermal power plant",
+      "highlight_text": "~90% OF HOME HEATING",
+      "narration": "Today, about 90 percent of the energy used to heat homes in Iceland comes from geothermal sources. It is one of the best examples of a country running on the heat beneath its feet."
+    },
+    {
+      "source": "pixabay",
+      "query": "hydroelectric dam",
+      "highlight_text": "~100% RENEWABLE POWER",
+      "narration": "Its electricity is almost entirely renewable too. In 2015, about 73 percent came from hydropower, and about 27 percent came from geothermal power plants."
+    },
+    {
+      "source": "pixabay",
+      "query": "geyser",
+      "highlight_text": "A RESTLESS LAND",
+      "narration": "The same forces keep reshaping the land. Small earthquakes are common, hot springs and geysers bubble up, and from time to time fresh lava pours out, adding new rock to the island."
+    },
+    {
+      "source": "nasa",
+      "query": "Iceland",
+      "highlight_text": "GROWING, NOT BREAKING",
+      "narration": "So is Iceland splitting apart? Yes, slowly. Two plates pull it in opposite directions, while heat from below keeps filling the gap. The island is not breaking up. It is growing."
+    }
+  ]
+}

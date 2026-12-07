@@ -1,0 +1,128 @@
+{
+  "video_id": "bioluminescent_glowing_sea",
+  "title": "Why the Sea Glows: Three Quarters of Deep-Sea Animals Make Light",
+  "description": "On some nights, breaking waves glow electric blue. Far below, in the dark ocean, a huge share of animals make their own light. One major study found that about three quarters of the animals it observed could glow.\n\nIn this video we look at how bioluminescence works, why tiny dinoflagellates light up waves, what a large MBARI study found off California, and why deep-sea animals glow: to hide, to hunt, to scare off predators and to talk to each other.\n\nFacts are based on publicly available information from NOAA, the Monterey Bay Aquarium Research Institute, the Smithsonian and the University of Cambridge.",
+  "tags": [
+    "bioluminescence",
+    "glowing sea",
+    "deep sea",
+    "ocean",
+    "dinoflagellates",
+    "marine biology",
+    "anglerfish",
+    "jellyfish",
+    "sea creatures",
+    "nature",
+    "science facts",
+    "science explained"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379559/",
+    "https://www.eurekalert.org/news-releases/492909",
+    "https://oceanservice.noaa.gov/facts/biolum.html",
+    "https://oceanexplorer.noaa.gov/explorations/09bioluminescence/background/bioluminescence/bioluminescence.html",
+    "https://oceanexplorer.noaa.gov/explorations/15biolum/background/biolum/biolum.html",
+    "https://www.cam.ac.uk/research/news/flashes-bright-when-squeezed-tight-how-single-celled-organisms-light-up-the-oceans",
+    "https://ocean.si.edu/ocean-life/fish/bioluminescence",
+    "https://ocean.si.edu/ocean-life/fish/meet-tiny-bacteria-give-anglerfishes-their-spooky-glow",
+    "https://www-archiv.fdm.uni-hamburg.de/b-online/library/bioluminescence/Dino_bl.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "bioluminescence",
+      "highlight_text": "GLOWING WAVES",
+      "narration": "Imagine walking along a beach at night, and every breaking wave flashes electric blue. It is not a trick of the moonlight. The water is full of living things making their own light."
+    },
+    {
+      "source": "pixabay",
+      "query": "glowing plankton",
+      "highlight_text": "BIOLUMINESCENCE",
+      "narration": "This is called bioluminescence, the production of light by a living organism. On the ocean surface, the most famous glowing waves usually come from tiny single-celled plankton called dinoflagellates."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean waves night",
+      "highlight_text": "FLASH WHEN SQUEEZED",
+      "narration": "Each dinoflagellate flashes when its cell is pushed or bent, for example by a crashing wave, a boat, or a swimming fish. When dense blooms appear, whole coastlines can glow blue."
+    },
+    {
+      "source": "pixabay",
+      "query": "chemistry",
+      "highlight_text": "LUCIFERIN + OXYGEN",
+      "narration": "The light comes from chemistry. A molecule called luciferin reacts with oxygen, helped by an enzyme called luciferase. The reaction releases its energy as a flash of visible light."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater fish",
+      "highlight_text": "BURGLAR ALARM",
+      "narration": "Why would plankton glow? Researchers think the flash helps scare off predators. One idea is a kind of burglar alarm: the sudden light startles a grazing animal, so fewer cells get eaten."
+    },
+    {
+      "source": "pixabay",
+      "query": "deep sea",
+      "highlight_text": "INTO THE DARK",
+      "narration": "Now dive deeper. Below a few hundred meters, sunlight fades away and the ocean is almost completely dark. Down here, bioluminescence is not rare at all. It is everywhere."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater camera",
+      "highlight_text": "350,000 ANIMALS",
+      "narration": "Scientists at the Monterey Bay Aquarium Research Institute in California reviewed video from 240 robotic submarine dives. They classified more than 350,000 individual animals."
+    },
+    {
+      "source": "pixabay",
+      "query": "glowing jellyfish",
+      "highlight_text": "76% CAN GLOW",
+      "narration": "Their 2017 study found that 76 percent of the observed animals could produce light. That share stayed remarkably similar from the surface all the way down to about 3,900 meters."
+    },
+    {
+      "source": "pixabay",
+      "query": "jellyfish tentacles",
+      "highlight_text": "97% OF JELLIES",
+      "narration": "Some groups were almost all glowers. More than 97 percent of the cnidarians they observed, the group that includes jellyfish, were bioluminescent."
+    },
+    {
+      "source": "pixabay",
+      "query": "deep sea fish",
+      "highlight_text": "HIDING WITH LIGHT",
+      "narration": "So why glow in the deep? One clever reason is camouflage. Some animals light up their bellies to match the faint light from above, hiding their shadow from predators below. This is called counterillumination."
+    },
+    {
+      "source": "pixabay",
+      "query": "fish dark",
+      "highlight_text": "A GLOWING LURE",
+      "narration": "Others use light to hunt. The deep-sea anglerfish dangles a glowing lure in front of its mouth. That light is made by bacteria living inside the lure, and curious prey swim right up to it."
+    },
+    {
+      "source": "pixabay",
+      "query": "squid underwater",
+      "highlight_text": "FLASH AND ESCAPE",
+      "narration": "Light can also be a defense. NOAA says animals use it to warn or evade predators. Some squid, for example, flash their light organs to startle attackers before darting away."
+    },
+    {
+      "source": "pixabay",
+      "query": "fireflies night",
+      "highlight_text": "SIGNALS IN THE DARK",
+      "narration": "Some animals probably use light to talk to each other, finding mates or members of their own species. But NOAA notes that scientists are only certain of this in a very small number of deep-sea species."
+    },
+    {
+      "source": "pixabay",
+      "query": "blue ocean water",
+      "highlight_text": "MOSTLY BLUE LIGHT",
+      "narration": "Most ocean bioluminescence is blue or blue green. That is no accident. Blue light travels farthest through seawater, so it is the most useful color for sending signals in the deep."
+    },
+    {
+      "source": "pixabay",
+      "query": "lake forest",
+      "highlight_text": "RARE ON LAND",
+      "narration": "Strangely, glowing life is common in the ocean but rare in freshwater and on land, where fireflies are the famous exception. NOAA says scientists still do not fully understand why."
+    },
+    {
+      "source": "pixabay",
+      "query": "night beach",
+      "highlight_text": "A GLOWING PLANET",
+      "narration": "So why does the sea glow? Because light is one of the ocean's most useful tools, for hiding, hunting, warning and signaling. In one major study, about three quarters of observed animals could make it."
+    }
+  ]
+}

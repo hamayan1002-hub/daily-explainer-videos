@@ -1,0 +1,124 @@
+{
+  "video_id": "iss_sixteen_sunrises",
+  "title": "Astronauts See 16 Sunrises a Day. Here's Why",
+  "description": "On Earth you get one sunrise a day. On the International Space Station, astronauts get about sixteen. How is that possible, and how do they ever sleep?\n\nIn this video we look at how fast the station really moves, how high it flies, why one lap of the planet takes only about 90 minutes, how big it is compared with a football field, which clock the crew lives by, and how people have lived aboard without a break since November 2000.\n\nFacts are based on publicly available information from NASA.",
+  "tags": [
+    "international space station",
+    "iss",
+    "space",
+    "nasa",
+    "astronauts",
+    "sunrise",
+    "orbit",
+    "space facts",
+    "science facts",
+    "earth from space",
+    "space station",
+    "astronomy",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.nasa.gov/international-space-station/",
+    "https://www.nasa.gov/international-space-station/the-international-space-station-is-a-unique-place",
+    "https://www.esa.int/esaKIDSen/SEMZXJWJD1E_LifeinSpace_0.html"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "ISS sunrise",
+      "highlight_text": "16 SUNRISES A DAY",
+      "narration": "Imagine watching the Sun rise, and then, about an hour and a half later, watching it rise again. For the astronauts on the International Space Station, that happens around sixteen times every single day."
+    },
+    {
+      "source": "nasa",
+      "query": "International Space Station",
+      "highlight_text": "~400 KM UP",
+      "narration": "The station flies in low Earth orbit, roughly 400 kilometers above the ground. That is high above the clouds and the airliners, yet still very close compared with the Moon."
+    },
+    {
+      "source": "nasa",
+      "query": "ISS orbit Earth",
+      "highlight_text": "~28,000 KM/H",
+      "narration": "To stay up there, it has to move incredibly fast. NASA says the station travels at about eight kilometers every second. That is roughly 28,000 kilometers per hour."
+    },
+    {
+      "source": "nasa",
+      "query": "ISS over Earth",
+      "highlight_text": "ALWAYS FALLING",
+      "narration": "At that speed, the station is not really floating. It is constantly falling toward Earth, but moving sideways so fast that the ground keeps curving away beneath it."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth limb",
+      "highlight_text": "1 LAP = ~90 MIN",
+      "narration": "The result is one full lap around the planet in about 90 minutes. A full day has 24 hours, so the station completes about sixteen orbits between one midnight and the next."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth day night",
+      "highlight_text": "45 MIN DAY, 45 MIN NIGHT",
+      "narration": "On each lap, the station spends part of the time in sunlight and part in Earth's shadow. Roughly every three quarters of an hour, the crew passes from day into night, or night into day."
+    },
+    {
+      "source": "nasa",
+      "query": "ISS sunset",
+      "highlight_text": "16 SUNSETS TOO",
+      "narration": "So every orbit brings one sunrise and one sunset. Sixteen orbits mean about sixteen sunrises and sixteen sunsets in a single Earth day, each one racing across the horizon in seconds."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth at night",
+      "highlight_text": "NIGHT EVERY 90 MIN",
+      "narration": "From the station's windows, astronauts can watch city lights glowing on the night side, lightning flickering inside storms, and then a thin blue line of sunrise sweeping over the edge of the planet."
+    },
+    {
+      "source": "pixabay",
+      "query": "clock time",
+      "highlight_text": "LIVING ON GMT",
+      "narration": "So how do astronauts keep any normal routine? They ignore the Sun outside. The crew follows a fixed schedule based on Greenwich Mean Time, with set hours for work, exercise, meals and sleep."
+    },
+    {
+      "source": "nasa",
+      "query": "astronaut sleeping station",
+      "highlight_text": "SLEEP IN THE DARK",
+      "narration": "At bedtime, they zip into sleeping bags inside small crew cabins, shielded from the constant flashes of sunrise and sunset. In weightlessness, they can sleep in any direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "football stadium",
+      "highlight_text": "~109 METERS LONG",
+      "narration": "The station itself is enormous. NASA says it measures about 109 meters from end to end, just one yard short of an American football field, including the end zones."
+    },
+    {
+      "source": "nasa",
+      "query": "ISS solar arrays",
+      "highlight_text": "~420,000 KG",
+      "narration": "It also has huge solar arrays and weighs around 420,000 kilograms. Inside, the pressurized living and working space is comparable to the cabin of a Boeing 747 jumbo jet."
+    },
+    {
+      "source": "nasa",
+      "query": "Zarya module",
+      "highlight_text": "BUILT IN SPACE",
+      "narration": "No rocket could launch something that big in one piece. The first module went up in 1998, and astronauts and cosmonauts assembled the rest in orbit, piece by piece, over many years and many spacewalks."
+    },
+    {
+      "source": "nasa",
+      "query": "Expedition 1 crew",
+      "highlight_text": "CREWED SINCE 2000",
+      "narration": "Since November 2000, the station has been continuously occupied. That means for more than twenty five years, there has always been at least one person living in space, usually a crew of about seven."
+    },
+    {
+      "source": "nasa",
+      "query": "astronauts Cupola",
+      "highlight_text": "280+ VISITORS",
+      "narration": "According to NASA, more than 280 people from 26 countries have visited the station. Every one of them has seen those rapid sunrises firsthand."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from ISS",
+      "highlight_text": "SPEED = 16 SUNRISES",
+      "narration": "So why do astronauts see about sixteen sunrises a day? Because their home races around Earth roughly every 90 minutes, turning one ordinary day into sixteen tiny days and nights."
+    }
+  ]
+}

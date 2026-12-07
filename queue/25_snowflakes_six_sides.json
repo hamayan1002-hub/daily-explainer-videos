@@ -1,0 +1,130 @@
+{
+  "video_id": "snowflakes_six_sides",
+  "title": "Why Every Snowflake Has Six Sides (And Are No Two Really Alike?)",
+  "description": "Look closely at a snowflake and you will almost always count six arms or six sides. Why six, and never five or eight?\n\nIn this video we zoom into the hexagonal ice lattice, see how temperature and humidity decide whether a crystal becomes a flat star or a tiny column, meet the Nakaya diagram and Caltech physicist Ken Libbrecht's snow crystal research, revisit Wilson Bentley's first snowflake photographs, and ask whether it is really true that no two snowflakes are alike.\n\nFacts are based on publicly available information from Caltech, the Smithsonian Institution, the Library of Congress and Physics World.",
+  "tags": [
+    "snowflakes",
+    "snow crystals",
+    "ice",
+    "winter",
+    "science facts",
+    "physics",
+    "chemistry",
+    "weather",
+    "wilson bentley",
+    "nakaya diagram",
+    "ken libbrecht",
+    "hexagon",
+    "nature science",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.its.caltech.edu/~atomic/snowcrystals/primer/primer-old.htm",
+    "https://www.its.caltech.edu/~atomic/snowcrystals/alike/alike.htm",
+    "https://caltech.edu/news/snowflake-science-2023",
+    "https://physicsworld.com/a/the-enigmatic-snowflake/",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+    "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/is-it-true-that-no-two-snow-crystals-are-alike",
+    "https://siarchives.si.edu/node/34179",
+    "https://www.si.edu/stories/how-do-you-photograph-single-snowflake",
+    "https://bigthink.com/starts-with-a-bang/ask-ethan-could-you-have-two-perfectly-identical-snowflakes/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "snowflake",
+      "highlight_text": "ALWAYS SIX?",
+      "narration": "Catch a snowflake on your sleeve and count its arms. Six. Try another one. Six again. Snowflakes are never five sided or eight sided. So why does nature keep choosing six?"
+    },
+    {
+      "source": "pixabay",
+      "query": "snowfall forest",
+      "highlight_text": "NOT FROZEN RAIN",
+      "narration": "First, a snowflake is not a frozen raindrop. It grows inside a cloud, where water vapor freezes directly onto a tiny speck of dust, building a crystal of ice."
+    },
+    {
+      "source": "pixabay",
+      "query": "water drop",
+      "highlight_text": "H2O",
+      "narration": "The secret is the water molecule itself. Each one has one oxygen atom and two hydrogen atoms in a bent shape. When water freezes, those molecules lock together in a very specific pattern."
+    },
+    {
+      "source": "pixabay",
+      "query": "ice crystals",
+      "highlight_text": "HEXAGONAL LATTICE",
+      "narration": "In ordinary ice, the molecules link up into a lattice of six sided rings. That hidden hexagon at the molecular scale is why the simplest snow crystal is a tiny six sided prism."
+    },
+    {
+      "source": "pixabay",
+      "query": "frost window",
+      "highlight_text": "CORNERS GROW FASTER",
+      "narration": "Then the prism starts to branch. Its six corners stick out a little further into the moist air, so they collect water vapor faster than the flat sides. Each corner sprouts an arm."
+    },
+    {
+      "source": "pixabay",
+      "query": "snow falling night",
+      "highlight_text": "SAME JOURNEY",
+      "narration": "Why do the six arms look so similar? They grow at the same moment, in the same tiny pocket of air, so all six respond to the same changes in temperature and humidity."
+    },
+    {
+      "source": "pixabay",
+      "query": "laboratory microscope",
+      "highlight_text": "NAKAYA, 1930s",
+      "narration": "In the 1930s, the Japanese physicist Ukichiro Nakaya became the first scientist to grow snow crystals in a laboratory, recording how their shapes changed with temperature and humidity."
+    },
+    {
+      "source": "pixabay",
+      "query": "hoarfrost",
+      "highlight_text": "THE NAKAYA DIAGRAM",
+      "narration": "His results became the Nakaya diagram, a map of snow crystal shapes. As the air gets colder, crystals switch from flat plates to columns, then back to plates again."
+    },
+    {
+      "source": "pixabay",
+      "query": "icicles winter",
+      "highlight_text": "-5°C NEEDLES",
+      "narration": "Near minus two degrees Celsius, crystals tend to form thin plates. Around minus five degrees, they grow into slender columns and needles. Around minus fifteen degrees, the classic flat stars appear."
+    },
+    {
+      "source": "pixabay",
+      "query": "winter fog",
+      "highlight_text": "HUMID AIR = MORE ARMS",
+      "narration": "Humidity matters too. In drier air, crystals stay simple, like plain hexagons and short prisms. In very humid air, they branch again and again into lacy, fern like stars."
+    },
+    {
+      "source": "pixabay",
+      "query": "snowy mountains",
+      "highlight_text": "DECADES-OLD PUZZLE",
+      "narration": "Why ice prefers plates at some temperatures and columns at others puzzled scientists for decades. Caltech physicist Kenneth Libbrecht has spent years growing snow crystals in the lab to help explain it."
+    },
+    {
+      "source": "pixabay",
+      "query": "old camera",
+      "highlight_text": "FIRST PHOTO: 1885",
+      "narration": "Long before that, a Vermont farmer named Wilson Bentley attached a microscope to a bellows camera. In 1885, he became the first person known to photograph a single snow crystal."
+    },
+    {
+      "source": "pixabay",
+      "query": "snowflake closeup",
+      "highlight_text": "5,000+ PHOTOS",
+      "narration": "Bentley photographed more than five thousand snow crystals over his lifetime, and he never found two that looked the same. His images helped make snowflakes a symbol of uniqueness."
+    },
+    {
+      "source": "pixabay",
+      "query": "blizzard",
+      "highlight_text": "NO TWO ALIKE?",
+      "narration": "So is it true that no two snowflakes are alike? For large, complex crystals, scientists say an exact match is so unlikely that it is effectively impossible. Each one takes its own path through the cloud."
+    },
+    {
+      "source": "pixabay",
+      "query": "frozen leaves frost",
+      "highlight_text": "IT DEPENDS",
+      "narration": "Very small, simple crystals are a different story. In 1988, a researcher reported two hollow column crystals that looked identical under a microscope. Even then, they almost certainly differed at the level of molecules."
+    },
+    {
+      "source": "pixabay",
+      "query": "winter landscape snow",
+      "highlight_text": "WHY SIX: ICE ITSELF",
+      "narration": "So why six sides? Because water molecules freeze into six sided rings. Temperature and humidity then decide whether that hexagon becomes a plate, a needle or a star."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "video_id": "is_glass_a_liquid",
+  "title": "Is Glass Secretly a Liquid? The Old Window Myth, Explained",
+  "description": "You may have heard that glass is really a very slow liquid, and that old church windows are thicker at the bottom because the glass has been flowing down for centuries. It is a great story. It is also wrong.\n\nIn this video we look at what glass actually is, why scientists call it an amorphous solid, how old windows were really made by spinning and flattening hot glass, why ancient glass objects have not sagged, and what calculations on medieval cathedral glass say about how long it would take to flow.\n\nFacts are based on publicly available information from Scientific American, Penn State University, the American Ceramic Society, the University of Cambridge and the American Journal of Physics.",
+  "tags": [
+    "glass",
+    "is glass a liquid",
+    "myth busting",
+    "science myths",
+    "physics",
+    "chemistry",
+    "materials science",
+    "amorphous solid",
+    "cathedral windows",
+    "stained glass",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/",
+    "https://www.doitpoms.ac.uk/tlplib/glass-transition/myth.php",
+    "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth",
+    "https://ceramics.org/news/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/",
+    "https://pure.psu.edu/en/publications/viscous-flow-of-medieval-cathedral-glass/",
+    "https://www.pilkington.com/en/gbl/about-us/pilkington-history/crown-process",
+    "https://libanswers.cmog.org/faq/144378",
+    "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "stained glass window",
+      "highlight_text": "IS GLASS A LIQUID?",
+      "narration": "Here is a famous piece of trivia. Glass is not really a solid, it is a liquid that flows incredibly slowly. The proof? Old church windows are thicker at the bottom."
+    },
+    {
+      "source": "pixabay",
+      "query": "old window",
+      "highlight_text": "THICKER AT THE BOTTOM",
+      "narration": "The story goes that over hundreds of years, gravity has slowly pulled the glass downward, like very cold honey. It sounds convincing. But scientists say it is a myth."
+    },
+    {
+      "source": "pixabay",
+      "query": "sand grains",
+      "highlight_text": "MELT, THEN COOL FAST",
+      "narration": "Let's start with what glass is. Ordinary window glass is made mostly from sand, plus soda and lime. These are melted together at very high temperatures and then cooled."
+    },
+    {
+      "source": "pixabay",
+      "query": "quartz crystal",
+      "highlight_text": "NO TIME TO LINE UP",
+      "narration": "When many materials cool, their atoms line up into a neat, repeating crystal. In glass, the melt stiffens before the atoms can organize, so they get frozen in a jumbled arrangement."
+    },
+    {
+      "source": "pixabay",
+      "query": "glass pane",
+      "highlight_text": "AMORPHOUS SOLID",
+      "narration": "That is why scientists call glass an amorphous solid. Its atoms are arranged randomly, a bit like a liquid, but they are locked in place. At room temperature, it holds its shape like any other solid."
+    },
+    {
+      "source": "pixabay",
+      "query": "church window",
+      "highlight_text": "SO WHY THE THICK EDGE?",
+      "narration": "So why are some old windows thicker at the bottom? The answer is how they were made. Before modern factories, window glass was shaped by hand, and it was rarely perfectly even."
+    },
+    {
+      "source": "pixabay",
+      "query": "molten glass",
+      "highlight_text": "CROWN GLASS",
+      "narration": "One method was crown glass. A glassmaker blew a bubble of hot glass, then spun it until it flattened into a wide disk. The disk ended up thin near the edge and thicker toward the center."
+    },
+    {
+      "source": "pixabay",
+      "query": "glass art",
+      "highlight_text": "CYLINDER GLASS",
+      "narration": "Another method was cylinder glass. Glassmakers blew a long tube, split it open and flattened it into a sheet. This also left panes with uneven thickness from one side to the other."
+    },
+    {
+      "source": "pixabay",
+      "query": "cathedral interior",
+      "highlight_text": "HEAVY SIDE DOWN",
+      "narration": "When builders set these uneven panes into windows, it made sense to put the thicker, heavier edge at the bottom. So many panes were thick at the bottom from day one."
+    },
+    {
+      "source": "pixabay",
+      "query": "egypt museum",
+      "highlight_text": "ANCIENT GLASS: NO SAG",
+      "narration": "There is another clue. Glass objects far older than any cathedral, like vessels from ancient Egypt, have not sagged out of shape. If glass flowed noticeably, they should have."
+    },
+    {
+      "source": "pixabay",
+      "query": "laboratory glassware",
+      "highlight_text": "DOING THE MATH",
+      "narration": "Scientists have also done the math. In 1998, Brazilian materials scientist Edgar Zanotto estimated how fast cathedral glass could flow under its own weight at room temperature."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble deep field",
+      "highlight_text": "LONGER THAN THE UNIVERSE",
+      "narration": "His answer was astonishing. Noticeable flow would take far longer than the age of the universe, about 13.8 billion years. Later work with a colleague reached the same conclusion."
+    },
+    {
+      "source": "pixabay",
+      "query": "gothic cathedral",
+      "highlight_text": "WESTMINSTER ABBEY",
+      "narration": "In 2018, a team including John Mauro, now at Penn State, used the real chemistry of medieval glass from Westminster Abbey. They found it flows faster than earlier estimates, but still incredibly slowly."
+    },
+    {
+      "source": "pixabay",
+      "query": "magnifying glass",
+      "highlight_text": "~1 NM PER BILLION YEARS",
+      "narration": "How slowly? Their calculation suggests a maximum flow of about one nanometer over one billion years. That is far too small to ever notice in a window."
+    },
+    {
+      "source": "pixabay",
+      "query": "modern glass building",
+      "highlight_text": "STILL DEBATED, BUT...",
+      "narration": "Physicists still debate the deeper nature of glass and how best to classify it. But on one point they agree. Your windows are not dripping, and they will not sag in your lifetime."
+    },
+    {
+      "source": "pixabay",
+      "query": "old house window",
+      "highlight_text": "A SOLID, NOT A LIQUID",
+      "narration": "So is glass a liquid? No. It is an amorphous solid. Old windows are thicker at the bottom because of how they were made and installed, not because the glass flowed."
+    }
+  ]
+}

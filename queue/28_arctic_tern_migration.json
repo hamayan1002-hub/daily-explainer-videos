@@ -1,0 +1,125 @@
+{
+  "video_id": "arctic_tern_migration",
+  "title": "The Bird That Flies the Distance to the Moon and Back 3 Times",
+  "description": "A small seabird weighing roughly 100 grams flies from the Arctic to Antarctica and back every year. Over its life, scientists estimate it covers a distance similar to three round trips to the Moon.\n\nIn this video we follow the Arctic tern's record-breaking migration, the 2010 study that tracked it with tiny light-sensing tags, its surprising stopover in the middle of the North Atlantic, its S-shaped route home, and why this bird may see more daylight than almost any other animal.\n\nFacts are based on publicly available information from the Proceedings of the National Academy of Sciences, the British Antarctic Survey and National Geographic.",
+  "tags": [
+    "arctic tern",
+    "bird migration",
+    "longest migration",
+    "birds",
+    "animals",
+    "wildlife",
+    "nature",
+    "antarctica",
+    "arctic",
+    "science facts",
+    "animal facts",
+    "seabirds",
+    "explainer"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+    "https://phys.org/news182453067.html",
+    "https://www.nationalgeographic.com/science/article/chasing-daylight-tiny-trackers-reveal-the-incredible-flight-plans-of-the-arctic-tern",
+    "https://nora.nerc.ac.uk/id/eprint/14091/",
+    "https://livescience.com/6022-record-migration-small-birds-travel-50-000-miles.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "tern bird",
+      "highlight_text": "TO THE MOON x3?",
+      "narration": "Some birds fly a distance similar to three round trips to the Moon in their lifetime. They do it without a rocket, just a pair of narrow wings and a body weighing roughly 100 grams."
+    },
+    {
+      "source": "pixabay",
+      "query": "tern flying",
+      "highlight_text": "THE ARCTIC TERN",
+      "narration": "This is the Arctic tern, a slender white seabird with a black cap and a sharp red beak. It holds the record for the longest known migration of any animal."
+    },
+    {
+      "source": "pixabay",
+      "query": "greenland ice",
+      "highlight_text": "ARCTIC SUMMER",
+      "narration": "Arctic terns breed in the far north, in places like Greenland and Iceland. When the northern summer ends, they do not just fly south. They fly almost as far south as possible."
+    },
+    {
+      "source": "nasa",
+      "query": "Antarctica",
+      "highlight_text": "POLE TO POLE",
+      "narration": "They spend the northern winter in the waters around Antarctica, where it is summer. Then, months later, they turn around and fly all the way back north to breed again."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird wings",
+      "highlight_text": "1.4 GRAM TAGS",
+      "narration": "For a long time, nobody knew the exact route. In a 2010 study, scientists fitted terns with tiny geolocators weighing about one point four grams, which recorded daylight to estimate the birds' positions."
+    },
+    {
+      "source": "pixabay",
+      "query": "seabird ocean",
+      "highlight_text": "~70,900 KM A YEAR",
+      "narration": "The results were stunning. The tracked birds flew an average of about 70,900 kilometers in a single year. That is far more than earlier estimates, and nearly twice the distance around the Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "north atlantic ocean",
+      "highlight_text": "A MID-OCEAN PIT STOP",
+      "narration": "The trackers also revealed a surprise. On the way south, the terns stopped for almost a month in the middle of the North Atlantic, apparently feeding before the long journey ahead."
+    },
+    {
+      "source": "pixabay",
+      "query": "africa coast",
+      "highlight_text": "TWO ROUTES SOUTH",
+      "narration": "Near the Cape Verde Islands off West Africa, the birds split up. About half followed the coast of Africa, while the others crossed the Atlantic and flew down the coast of South America."
+    },
+    {
+      "source": "pixabay",
+      "query": "antarctic ice",
+      "highlight_text": "WEDDELL SEA",
+      "narration": "Both groups ended up in the icy waters near the Weddell Sea in Antarctica. There, they spent the southern summer feeding in seas rich with small fish and krill."
+    },
+    {
+      "source": "pixabay",
+      "query": "wind ocean waves",
+      "highlight_text": "AN S-SHAPED RETURN",
+      "narration": "The trip home was not a straight line either. The terns flew north in a giant S shape across the Atlantic, a detour of several thousand kilometers that likely uses favorable winds."
+    },
+    {
+      "source": "pixabay",
+      "query": "sun horizon arctic",
+      "highlight_text": "ENDLESS DAYLIGHT",
+      "narration": "By flying between the Arctic summer and the Antarctic summer, the tern lives in long days for much of the year. It may see more daylight than almost any other animal on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "tern diving fish",
+      "highlight_text": "FISHING BY SIGHT",
+      "narration": "That daylight matters. Terns hunt by sight, hovering over the water and plunging down to catch small fish. Long days give them more time to feed."
+    },
+    {
+      "source": "pixabay",
+      "query": "seagull flight",
+      "highlight_text": "~30 YEAR LIFESPAN",
+      "narration": "Arctic terns are also surprisingly long lived. They can survive for around 30 years, which means a single bird may repeat this enormous round trip again and again."
+    },
+    {
+      "source": "nasa",
+      "query": "Moon full",
+      "highlight_text": "2.4 MILLION KM",
+      "narration": "Add it all up, and scientists estimate a tern can fly more than two point four million kilometers in its life. That is roughly the distance of three round trips between Earth and the Moon."
+    },
+    {
+      "source": "pixabay",
+      "query": "seagull nest",
+      "highlight_text": "BACK TO THE SAME COAST",
+      "narration": "After all that, the birds return to the far north to nest on rocky shores, raise their chicks, and begin the cycle again the following year."
+    },
+    {
+      "source": "pixabay",
+      "query": "birds flying sunset",
+      "highlight_text": "THE LONGEST COMMUTE",
+      "narration": "So how does a small bird fly to the Moon and back three times? By chasing summer from pole to pole every year, for decades, in the longest migration known on our planet."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "video_id": "your_eyes_blind_spot",
+  "title": "There's a Hole in Your Vision Right Now. Why Can't You See It?",
+  "description": "Each of your eyes has a patch where it detects no light at all. So why does the world never look like it has a hole in it?\n\nIn this video we look at how the retina works, rods versus cones, the three types of cones behind color vision, the optic disc that creates the blind spot, how your brain fills in the gap, and a simple paper test you can try yourself. We also meet an animal whose eyes have no blind spot at all.\n\nFacts are based on publicly available information from the American Academy of Ophthalmology, the U.S. National Library of Medicine, Scientific American and peer-reviewed vision research.",
+  "tags": [
+    "blind spot",
+    "human eye",
+    "vision",
+    "optic disc",
+    "retina",
+    "rods and cones",
+    "color vision",
+    "brain",
+    "perception",
+    "optical illusion",
+    "science facts",
+    "biology"
+  ],
+  "sources": [
+    "https://aao.org/eye-health/anatomy/cones",
+    "https://www.lancaster.ac.uk/fas/psych/glossary/cones_and_rods/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK11556/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK585112/",
+    "https://eyerounds.org/tutorials/VF-testing/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954096",
+    "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+    "https://dx.doi.org/10.1038/s41598-018-25920-9",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971404",
+    "https://www.discovermagazine.com/living-optic-fibres-bypass-the-retinas-incompetent-design-8855"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "eye blinking",
+      "highlight_text": "A HOLE IN YOUR VISION",
+      "narration": "Right now, there is a hole in your vision. Each of your eyes has a spot that detects no light at all, and you have probably never noticed it. So where is it hiding?"
+    },
+    {
+      "source": "pixabay",
+      "query": "eye anatomy",
+      "highlight_text": "THE RETINA",
+      "narration": "Light enters through the pupil, passes through the lens, and lands on the retina, a thin layer of tissue lining the back of the eye. That is where seeing begins."
+    },
+    {
+      "source": "pixabay",
+      "query": "light rays",
+      "highlight_text": "120 MILLION RODS",
+      "narration": "The retina is packed with light-sensitive cells. Each eye has roughly 120 million rods and about 6 million cones, and the two types do very different jobs."
+    },
+    {
+      "source": "pixabay",
+      "query": "city street night",
+      "highlight_text": "RODS: NIGHT VISION",
+      "narration": "Rods are the low-light specialists. They pick up shapes and movement in dim light, but they cannot tell colors apart. That is a big reason the world looks grey at night."
+    },
+    {
+      "source": "pixabay",
+      "query": "colorful flowers",
+      "highlight_text": "CONES: COLOR + DETAIL",
+      "narration": "Cones need brighter light, but they give you color and sharp detail. They are packed most tightly in a tiny central pit called the fovea, which you use for reading."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow",
+      "highlight_text": "3 TYPES OF CONES",
+      "narration": "There are three types of cones, tuned roughly to short, medium and long wavelengths, often called blue, green and red. Your brain compares their signals to build every color you see."
+    },
+    {
+      "source": "pixabay",
+      "query": "cables wires",
+      "highlight_text": "WIRED BACKWARDS",
+      "narration": "Now the twist. In the human eye, the nerve fibers carrying those signals run across the front of the retina. And all those fibers have to leave the eye somewhere."
+    },
+    {
+      "source": "pixabay",
+      "query": "fiber optic",
+      "highlight_text": "~1 MILLION FIBERS",
+      "narration": "They exit through the optic disc, a spot about two millimeters across where roughly a million fibers bundle into the optic nerve. There is no room there for rods or cones."
+    },
+    {
+      "source": "pixabay",
+      "query": "black hole abstract",
+      "highlight_text": "THE BLIND SPOT",
+      "narration": "So that patch of retina is blind. In your field of view, it sits about fifteen degrees to the outer side of whatever you are looking at."
+    },
+    {
+      "source": "nasa",
+      "query": "full Moon",
+      "highlight_text": "~10 FULL MOONS WIDE",
+      "narration": "And it is not tiny. The blind spot spans roughly five to seven degrees, while the full Moon covers only about half a degree. You could line up around ten Moons inside it."
+    },
+    {
+      "source": "pixabay",
+      "query": "eyes looking",
+      "highlight_text": "TWO EYES COVER IT",
+      "narration": "Why don't you notice it? First, you have two eyes. The blind spot of one eye falls on a part of the scene the other eye can still see."
+    },
+    {
+      "source": "pixabay",
+      "query": "brain neurons",
+      "highlight_text": "THE BRAIN FILLS IN",
+      "narration": "Even with one eye closed, you see no hole. Your brain fills in the missing patch using the colors and patterns around it. Scientists call this perceptual filling-in."
+    },
+    {
+      "source": "pixabay",
+      "query": "paper pencil drawing",
+      "highlight_text": "TRY THIS TEST",
+      "narration": "You can find yours. On a sheet of paper, draw a small cross, and about eight to ten centimeters to its right, a dot. Hold the paper at arm's length."
+    },
+    {
+      "source": "pixabay",
+      "query": "white paper",
+      "highlight_text": "THE DOT VANISHES",
+      "narration": "Close your left eye and stare at the cross with your right eye. Slowly bring the paper closer. At some point, the dot simply disappears, replaced by plain white page."
+    },
+    {
+      "source": "pixabay",
+      "query": "octopus",
+      "highlight_text": "OCTOPUS: NO BLIND SPOT",
+      "narration": "Not every eye has this quirk. Octopus eyes evolved separately, with the nerve fibers behind the light sensors. Their optic nerve never punches through the retina, so they have no blind spot."
+    },
+    {
+      "source": "pixabay",
+      "query": "eye iris macro",
+      "highlight_text": "PAINTED OVER",
+      "narration": "So yes, each of your eyes has a real blind spot where the optic nerve leaves. You never see the hole because your brain quietly paints over it, every moment of every day."
+    }
+  ]
+}

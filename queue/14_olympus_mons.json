@@ -1,0 +1,128 @@
+{
+  "video_id": "olympus_mons",
+  "title": "Olympus Mons: Why Mars Has a Volcano 2.5x Taller Than Everest",
+  "description": "Mount Everest is the highest mountain on Earth, but on Mars there is a volcano that would make it look small. Olympus Mons is the largest known volcano in the solar system.\n\nIn this video we look at how tall and wide Olympus Mons really is, why measurements differ, what a shield volcano is, how it compares with Hawaii's Mauna Loa, and the two main reasons Mars could build something so huge: no moving tectonic plates and low gravity.\n\nFacts are based on publicly available information from NASA, ESA and the USGS.",
+  "tags": [
+    "olympus mons",
+    "mars",
+    "volcano",
+    "largest volcano",
+    "solar system",
+    "space",
+    "astronomy",
+    "nasa",
+    "planets",
+    "shield volcano",
+    "mount everest",
+    "space facts",
+    "geology"
+  ],
+  "sources": [
+    "https://science.nasa.gov/?p=1253041",
+    "https://www.jpl.nasa.gov/videos/mars-in-a-minute-how-did-mars-get-such-enormous-mountains/",
+    "https://www.usgs.gov/news/volcano-watch-volcanism-other-planets",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Olympus_Mons_-_the_caldera_in_close-up",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Olympus_Mons_caldera_in_perspective",
+    "https://space.com/20133-olympus-mons-giant-mountain-of-mars.html",
+    "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/olympus-mons",
+    "https://www.iflscience.com/olympus-mons-the-biggest-volcano-in-the-solar-system-makes-mount-everest-look-like-a-hillock-79600"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Olympus Mons",
+      "highlight_text": "THE BIGGEST VOLCANO",
+      "narration": "Mount Everest is the highest mountain on Earth. But on Mars there is a volcano so enormous that Everest would look small beside it. It is called Olympus Mons."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars Viking",
+      "highlight_text": "ABOUT 22 KM HIGH",
+      "narration": "Olympus Mons rises roughly 22 kilometers above the average level of the Martian surface. That is about two and a half times the height of Mount Everest, which stands just under 9 kilometers above sea level."
+    },
+    {
+      "source": "pixabay",
+      "query": "Mount Everest",
+      "highlight_text": "2.5x EVEREST",
+      "narration": "Measured from the plains around its base, some NASA figures put it even higher, at up to 26 kilometers. Either way, it is the largest known volcano in the solar system."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars globe",
+      "highlight_text": "THE SIZE OF ARIZONA",
+      "narration": "It is also incredibly wide. Its base stretches roughly 550 to 600 kilometers across, about the size of the US state of Arizona. Much of its outer edge is ringed by steep cliffs."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano eruption",
+      "highlight_text": "SHIELD VOLCANO",
+      "narration": "Olympus Mons is a shield volcano, the same type as the volcanoes of Hawaii. Instead of exploding violently, it was built by runny lava flowing out again and again, spreading into a broad dome."
+    },
+    {
+      "source": "pixabay",
+      "query": "volcano lava",
+      "highlight_text": "LAYER UPON LAYER",
+      "narration": "Each eruption added another thin layer of cooled lava on top of the last. Over time, those layers piled up into the giant we see today."
+    },
+    {
+      "source": "pixabay",
+      "query": "Hawaii volcano",
+      "highlight_text": "MAUNA LOA: ABOUT 9 KM",
+      "narration": "Compare that with Mauna Loa in Hawaii, one of the largest volcanoes on Earth. Measured from the sea floor, it rises about 9 kilometers and spans about 120 kilometers. Olympus Mons dwarfs it."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars surface",
+      "highlight_text": "NO MOVING PLATES",
+      "narration": "So why did Mars build something so huge? The first reason is plate tectonics, or rather the lack of it. Mars is not thought to have moving plates like Earth's."
+    },
+    {
+      "source": "pixabay",
+      "query": "Hawaii island aerial",
+      "highlight_text": "A CHAIN OF ISLANDS",
+      "narration": "On Earth, the Pacific plate slowly slides over the hotspot beneath Hawaii. As the crust moves, older volcanoes are carried away and new ones form, creating a whole chain of islands."
+    },
+    {
+      "source": "pixabay",
+      "query": "magma",
+      "highlight_text": "ONE SPOT, ONE GIANT",
+      "narration": "On Mars, the crust stayed put over its source of hot rock. Instead of a chain of smaller volcanoes, lava kept pouring out in the same place, building one mountain ever higher."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars rover",
+      "highlight_text": "38% OF EARTH'S GRAVITY",
+      "narration": "The second reason is gravity. Mars has only about 38 percent of Earth's gravity. That lets a volcano grow much taller before its own weight makes it sag or collapse."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars caldera",
+      "highlight_text": "3 KM-DEEP CALDERA",
+      "narration": "At the summit sits a huge collapsed crater called a caldera, about 3 kilometers deep. It formed when underground magma chambers emptied and the ground above them sank."
+    },
+    {
+      "source": "nasa",
+      "query": "Tharsis",
+      "highlight_text": "THARSIS GIANTS",
+      "narration": "Olympus Mons is not alone. It sits at the edge of the Tharsis region, a vast volcanic plateau that is home to three more giant volcanoes lined up in a row."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars Express",
+      "highlight_text": "MAPPED FROM ORBIT",
+      "narration": "We know all this thanks to orbiting spacecraft. NASA's Mars Global Surveyor measured the planet's heights with a laser, and Europe's Mars Express has captured detailed images of the summit."
+    },
+    {
+      "source": "nasa",
+      "query": "Mars interior InSight",
+      "highlight_text": "A WINDOW INSIDE MARS",
+      "narration": "Scientists think Mars was most volcanically active early in its history, fed by hot rock rising from deep inside. Studying Olympus Mons helps reveal how the planet's interior has changed."
+    },
+    {
+      "source": "pixabay",
+      "query": "red planet",
+      "highlight_text": "WHY SO BIG?",
+      "narration": "So why is Olympus Mons so big? Mars kept its crust still over one source of heat, and its weaker gravity let the mountain keep rising. The result is the largest volcano we know."
+    }
+  ]
+}

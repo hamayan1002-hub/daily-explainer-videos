@@ -1,0 +1,130 @@
+{
+  "video_id": "why_ice_floats",
+  "title": "Why Does Ice Float? Water's Weird Trick That Keeps Lakes Alive",
+  "description": "Most substances get denser when they freeze, so the solid sinks. Water does the opposite, and that strange behavior shapes everything from icebergs to life in frozen lakes.\n\nIn this video we look at hydrogen bonds, the open hexagonal lattice of ice, why ice is about nine percent less dense than liquid water, why water is densest at about four degrees Celsius, why lakes freeze from the top down, and how fish survive the winter underneath.\n\nFacts are based on publicly available information from the USGS, NOAA, university chemistry courses and state natural resource agencies.",
+  "tags": [
+    "why ice floats",
+    "water",
+    "ice",
+    "density",
+    "hydrogen bonds",
+    "chemistry",
+    "physics",
+    "frozen lake",
+    "icebergs",
+    "science facts",
+    "snowflakes",
+    "nature"
+  ],
+  "sources": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/water-density",
+    "https://usgs.gov/media/images/ninety-percent-iceberg-below-waterline",
+    "https://ocean.si.edu/holding-tank/ice/blue-green-antarctic-glacier",
+    "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice",
+    "https://courses.lumenlearning.com/umes-cheminter/chapter/the-structure-of-ice/",
+    "https://courses.ems.psu.edu/matse81/node/2119",
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/floating-ice/",
+    "https://www1.maine.gov/dep/water/lakes/lessons/seasonalmagic.pdf",
+    "https://www.iowadnr.gov/news-release/2014-12-05/why-dont-fish-freeze-winter",
+    "https://oceanservice.noaa.gov/facts/fish-freeze.html",
+    "https://www.livescience.com/chemistry/why-does-ice-float"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "iceberg",
+      "highlight_text": "WATER BREAKS THE RULE",
+      "narration": "Most substances get denser when they freeze, so the solid sinks in its own liquid. Water breaks that rule. Ice floats, and life on Earth depends on it more than you might think."
+    },
+    {
+      "source": "pixabay",
+      "query": "ice cubes glass",
+      "highlight_text": "~9% LESS DENSE",
+      "narration": "Drop an ice cube into a drink and it bobs at the top. That is because ice is roughly nine percent less dense than liquid water. Frozen water simply takes up more space."
+    },
+    {
+      "source": "pixabay",
+      "query": "water droplet",
+      "highlight_text": "H2O: A BENT MOLECULE",
+      "narration": "The reason hides inside the molecule. Each water molecule is one oxygen atom and two hydrogen atoms, bent into a V shape, with a slightly negative end and slightly positive ends."
+    },
+    {
+      "source": "pixabay",
+      "query": "molecules",
+      "highlight_text": "HYDROGEN BONDS",
+      "narration": "The positive hydrogen side of one molecule is attracted to the negative oxygen side of its neighbor. These weak attractions are called hydrogen bonds, and water is full of them."
+    },
+    {
+      "source": "pixabay",
+      "query": "stream water",
+      "highlight_text": "LIQUID: ALWAYS MOVING",
+      "narration": "In liquid water, those hydrogen bonds keep breaking and re-forming in tiny fractions of a second. The molecules tumble past each other and can pack fairly close together."
+    },
+    {
+      "source": "pixabay",
+      "query": "honeycomb",
+      "highlight_text": "A HEXAGONAL LATTICE",
+      "narration": "When water freezes, each molecule locks onto four neighbors in a rigid, hexagonal pattern. That honeycomb-like lattice holds the molecules farther apart, leaving open space. That is why ice is lighter."
+    },
+    {
+      "source": "pixabay",
+      "query": "snowflakes",
+      "highlight_text": "SIX-SIDED SNOWFLAKES",
+      "narration": "You can actually see a hint of that structure in snowflakes. Their six-sided shapes reflect the hexagonal way water molecules arrange themselves when they freeze."
+    },
+    {
+      "source": "pixabay",
+      "query": "cold water ice",
+      "highlight_text": "DENSEST AT ~4°C",
+      "narration": "Here is an even stranger twist. Liquid water is densest at about four degrees Celsius. Cool it further, and it starts to expand again as ice-like, open clusters begin to form."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceberg ocean",
+      "highlight_text": "~90% UNDERWATER",
+      "narration": "That density gap explains icebergs. Roughly ninety percent of an iceberg's volume sits below the waterline, with only about a tenth showing above the surface."
+    },
+    {
+      "source": "pixabay",
+      "query": "autumn lake",
+      "highlight_text": "LAKES MIX IN AUTUMN",
+      "narration": "Now picture a lake in autumn. As the surface cools, the colder, denser water sinks, and the lake mixes until the whole water column reaches about four degrees Celsius."
+    },
+    {
+      "source": "pixabay",
+      "query": "frozen lake",
+      "highlight_text": "FREEZING FROM THE TOP",
+      "narration": "Then things flip. Water colder than four degrees is lighter, so it stays on top. The surface keeps cooling until it reaches zero degrees Celsius, and a skin of ice forms."
+    },
+    {
+      "source": "pixabay",
+      "query": "ice skating",
+      "highlight_text": "AN ICE LID",
+      "narration": "That floating ice acts like a lid. It insulates the water below from the freezing air, so in deeper lakes, the bottom water can stay near four degrees all winter."
+    },
+    {
+      "source": "pixabay",
+      "query": "trout underwater",
+      "highlight_text": "LIFE BELOW",
+      "narration": "That is where fish wait out the cold. Many slow their metabolism and spend the winter in the deeper, slightly warmer water near the bottom, under a roof of ice."
+    },
+    {
+      "source": "pixabay",
+      "query": "ice block",
+      "highlight_text": "WHAT IF ICE SANK?",
+      "narration": "If ice sank instead, lakes could freeze from the bottom up, layer after layer, and many might turn into solid blocks each winter. Much of the life inside them could not survive."
+    },
+    {
+      "source": "pixabay",
+      "query": "rocky mountain cliff",
+      "highlight_text": "IT BREAKS ROCKS",
+      "narration": "That expansion has another effect. When water freezes inside cracks in rock, it pushes them apart, slowly splitting cliffs into boulders. The same force can burst frozen water pipes."
+    },
+    {
+      "source": "pixabay",
+      "query": "frozen river",
+      "highlight_text": "A TINY QUIRK",
+      "narration": "So why does ice float? Because hydrogen bonds lock frozen water into an open lattice that is less dense than the liquid. A tiny molecular quirk helps keep Earth's lakes alive."
+    }
+  ]
+}

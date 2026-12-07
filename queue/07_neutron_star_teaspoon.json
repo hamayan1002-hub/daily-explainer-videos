@@ -1,0 +1,126 @@
+{
+  "video_id": "neutron_star_teaspoon",
+  "title": "Why a Sugar Cube of Neutron Star Weighs a Billion Tons",
+  "description": "A neutron star is only about the size of a city, yet it can hold up to about twice the mass of our Sun. NASA says a sugar cube of its material would weigh about one billion tons on Earth. You may have heard the same idea told with a teaspoon.\n\nIn this video we look at how neutron stars form in supernova explosions, why they spin so fast, how pulsars work like cosmic lighthouses, what makes magnetars the most extreme magnets known, and how colliding neutron stars help forge gold.\n\nFacts are based on publicly available information from NASA and peer-reviewed research.",
+  "tags": [
+    "neutron star",
+    "pulsar",
+    "magnetar",
+    "space",
+    "astronomy",
+    "supernova",
+    "nasa",
+    "space facts",
+    "universe",
+    "science explained",
+    "density",
+    "gravitational waves"
+  ],
+  "sources": [
+    "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/",
+    "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "https://imagine.gsfc.nasa.gov/science/objects/pulsars1.html",
+    "https://science.nasa.gov/universe/nasa-missions-catch-first-light-from-a-gravitational-wave-event/",
+    "https://heasarc.gsfc.nasa.gov/docs/nicer/",
+    "https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/nicer.html",
+    "https://www.astronomy.com/astronomy-for-beginners/astronomy-101-neutron-stars/"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "neutron star",
+      "highlight_text": "SUGAR CUBE = MOUNTAIN",
+      "narration": "Imagine a single sugar cube that weighs as much as a mountain. According to NASA, that is roughly what a sugar cube of neutron star material would weigh on Earth."
+    },
+    {
+      "source": "nasa",
+      "query": "supernova remnant",
+      "highlight_text": "BORN IN A SUPERNOVA",
+      "narration": "Neutron stars are born in violence. When a massive star runs out of fuel, its core collapses, and the outer layers blast away in a supernova, one of the biggest explosions in the universe."
+    },
+    {
+      "source": "nasa",
+      "query": "Crab Nebula",
+      "highlight_text": "7-19x THE SUN",
+      "narration": "NASA says stars roughly 7 to 19 times the mass of our Sun tend to leave a neutron star behind. Even heavier stars usually collapse all the way into black holes."
+    },
+    {
+      "source": "pixabay",
+      "query": "atom",
+      "highlight_text": "CRUSHED INTO NEUTRONS",
+      "narration": "During the collapse, gravity becomes so strong that it squeezes protons and electrons together. They merge into neutrons, and that is exactly where the name neutron star comes from."
+    },
+    {
+      "source": "pixabay",
+      "query": "city aerial night",
+      "highlight_text": "ABOUT 20 KM WIDE",
+      "narration": "The result is astonishingly small. A typical neutron star is only about 20 kilometers across, roughly the size of a city. Yet it can pack in up to about twice the mass of our Sun."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountain peak",
+      "highlight_text": "1 BILLION TONS",
+      "narration": "That is why its matter is so dense. NASA estimates a sugar cube of it would weigh about one billion tons on Earth. You may also hear this told with a teaspoon."
+    },
+    {
+      "source": "pixabay",
+      "query": "vortex",
+      "highlight_text": "SPINNING FASTER",
+      "narration": "Neutron stars also spin incredibly fast. Like a figure skater pulling in their arms, the collapsing core speeds up as it shrinks. Some even spin hundreds of times per second."
+    },
+    {
+      "source": "nasa",
+      "query": "pulsar",
+      "highlight_text": "COSMIC LIGHTHOUSE",
+      "narration": "Some of them are pulsars. They send out beams of radiation from their magnetic poles, and as the star spins, those beams sweep across space like a lighthouse. From Earth, we see regular pulses."
+    },
+    {
+      "source": "pixabay",
+      "query": "lighthouse night",
+      "highlight_text": "1967: A STRANGE SIGNAL",
+      "narration": "The first pulsar was discovered in 1967. Its radio pulses were so regular that it was jokingly nicknamed LGM one, short for little green men. It turned out to be a spinning neutron star."
+    },
+    {
+      "source": "pixabay",
+      "query": "kitchen blender",
+      "highlight_text": "43,000 SPINS A MINUTE",
+      "narration": "The fastest known pulsar spins about 43,000 times every minute. NASA notes that is roughly twice as fast as a household blender, for an object as wide as a city."
+    },
+    {
+      "source": "pixabay",
+      "query": "aurora",
+      "highlight_text": "TRILLIONS x EARTH",
+      "narration": "Their magnetic fields are just as extreme. NASA says a typical neutron star has a magnetic field billions to trillions of times stronger than Earth's."
+    },
+    {
+      "source": "nasa",
+      "query": "magnetar",
+      "highlight_text": "MAGNETARS",
+      "narration": "Then there are magnetars. Their magnetic fields are roughly a thousand times stronger still, making them the most powerful magnets scientists have ever found."
+    },
+    {
+      "source": "nasa",
+      "query": "gamma ray burst",
+      "highlight_text": "STARQUAKES",
+      "narration": "Magnetars can suffer starquakes when their crust suddenly shifts. One magnetar burst seen in 2004 released more energy in a tenth of a second than the Sun gives off in 100,000 years."
+    },
+    {
+      "source": "nasa",
+      "query": "neutron star merger",
+      "highlight_text": "COSMIC GOLD FACTORY",
+      "narration": "Neutron stars can also collide. In 2017, scientists detected gravitational waves from two merging neutron stars, and telescopes saw the blast. NASA says such crashes may be a major source of gold and platinum."
+    },
+    {
+      "source": "nasa",
+      "query": "NICER space station",
+      "highlight_text": "NICER ON THE ISS",
+      "narration": "To study them, NASA placed an X-ray telescope called NICER on the International Space Station in 2017. It timed pulsars to help reveal how big neutron stars really are."
+    },
+    {
+      "source": "nasa",
+      "query": "Milky Way",
+      "highlight_text": "CITY-SIZED GIANTS",
+      "narration": "So why does a sugar cube of neutron star weigh a billion tons? Because a dying star crushed more than our Sun's mass into a ball the size of a city, spinning fast and fiercely magnetic."
+    }
+  ]
+}

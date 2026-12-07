@@ -1,0 +1,125 @@
+{
+  "video_id": "gps_needs_einstein",
+  "title": "Your Phone's GPS Needs Einstein's Relativity to Work",
+  "description": "Every time your phone finds your location, it relies on atomic clocks flying about 20,000 kilometers above Earth. And those clocks only stay useful because engineers account for Einstein's theories of relativity.\n\nIn this video we look at how GPS uses the timing of signals to find your position, why speed makes satellite clocks run slow, why weaker gravity makes them run fast, how the two effects add up to about 38 microseconds a day, and how engineers correct for it before launch.\n\nFacts are based on publicly available information from GPS.gov, NASA, the European Space Agency and Ohio State University.",
+  "tags": [
+    "gps",
+    "einstein",
+    "relativity",
+    "general relativity",
+    "special relativity",
+    "physics",
+    "satellites",
+    "atomic clock",
+    "time dilation",
+    "science facts",
+    "space",
+    "technology"
+  ],
+  "sources": [
+    "https://www.gps.gov/systems/gps/space",
+    "https://www.nasa.gov/specials/what-is-gps",
+    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+    "https://gssc.esa.int/navipedia/index.php/Relativistic_Clock_Correction",
+    "https://courses.ems.psu.edu/geog862/node/1714",
+    "https://arxiv.org/abs/gr-qc/0507121"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "smartphone map navigation",
+      "highlight_text": "EINSTEIN IN YOUR PHONE",
+      "narration": "Every time your phone shows the blue dot on a map, it quietly depends on Albert Einstein. Without his theories of relativity, the satellite navigation we use every day would drift off course."
+    },
+    {
+      "source": "nasa",
+      "query": "GPS satellite",
+      "highlight_text": "20,200 KM UP",
+      "narration": "The Global Positioning System uses about thirty satellites flying roughly twenty thousand two hundred kilometers above Earth. Each one circles the planet twice a day."
+    },
+    {
+      "source": "pixabay",
+      "query": "atomic clock",
+      "highlight_text": "ATOMIC CLOCKS",
+      "narration": "Every GPS satellite carries extremely precise atomic clocks. Over and over, each satellite broadcasts a signal that says, in effect, this is exactly where I am, and this is exactly what time it is."
+    },
+    {
+      "source": "pixabay",
+      "query": "satellite dish",
+      "highlight_text": "TIMING = DISTANCE",
+      "narration": "Your phone listens to signals from several satellites at once. By comparing when each signal was sent with when it arrived, it works out how far away each satellite is, and then pinpoints your location."
+    },
+    {
+      "source": "pixabay",
+      "query": "light speed tunnel",
+      "highlight_text": "30 CM PER NANOSECOND",
+      "narration": "Here is the problem. Radio signals travel at the speed of light, about thirty centimeters every billionth of a second. So even a tiny timing error turns into a big error in distance."
+    },
+    {
+      "source": "pixabay",
+      "query": "stopwatch",
+      "highlight_text": "20-30 NANOSECONDS",
+      "narration": "For accurate positioning, the system needs its timing to be correct to within roughly twenty to thirty billionths of a second. And that is where Einstein comes in."
+    },
+    {
+      "source": "pixabay",
+      "query": "high speed train",
+      "highlight_text": "SPECIAL RELATIVITY",
+      "narration": "In 1905, Einstein's special theory of relativity showed that moving clocks tick more slowly than clocks at rest. The faster you move, the bigger the effect, though at everyday speeds it is tiny."
+    },
+    {
+      "source": "nasa",
+      "query": "satellite orbit Earth",
+      "highlight_text": "-7 MICROSECONDS/DAY",
+      "narration": "GPS satellites move at roughly fourteen thousand kilometers per hour. At that speed, their clocks fall behind clocks on the ground by about seven microseconds every day."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth gravity field",
+      "highlight_text": "GENERAL RELATIVITY",
+      "narration": "Then, in 1915, came general relativity. It showed that gravity also affects time. Clocks deeper in a gravitational field tick more slowly than clocks farther away from the mass."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from orbit",
+      "highlight_text": "+45 MICROSECONDS/DAY",
+      "narration": "Up in orbit, gravity is weaker than on the ground. Because of this, satellite clocks run faster, gaining about forty-five microseconds every day compared with clocks on Earth's surface."
+    },
+    {
+      "source": "pixabay",
+      "query": "clock gears",
+      "highlight_text": "NET: +38 µs/DAY",
+      "narration": "Put the two effects together. Forty-five microseconds gained minus seven lost leaves the satellite clocks running about thirty-eight microseconds fast every single day."
+    },
+    {
+      "source": "pixabay",
+      "query": "hourglass",
+      "highlight_text": "SOUNDS TINY?",
+      "narration": "Thirty-eight millionths of a second sounds like nothing. But in that time, light travels more than eleven kilometers. Remember, the system needs accuracy measured in billionths of a second."
+    },
+    {
+      "source": "pixabay",
+      "query": "city traffic aerial",
+      "highlight_text": "~10 KM OFF PER DAY",
+      "narration": "A widely cited estimate from Ohio State University says that if relativity were ignored, position errors would build up by roughly ten kilometers each day, making GPS useless for navigation within a day."
+    },
+    {
+      "source": "nasa",
+      "query": "Atlas V launch",
+      "highlight_text": "FIXED BEFORE LAUNCH",
+      "narration": "So engineers correct for it before launch. The satellite clocks are set to tick very slightly slower than they would on the ground, so that once in orbit they match clocks on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "circuit board",
+      "highlight_text": "TUNED IN ADVANCE",
+      "narration": "The standard clock frequency of 10.23 megahertz is lowered by less than half a part per billion. Receivers then apply one more small relativity correction, because the orbits are not perfect circles."
+    },
+    {
+      "source": "pixabay",
+      "query": "driving highway night",
+      "highlight_text": "THANK YOU, EINSTEIN",
+      "narration": "So GPS really does need Einstein. Speed slows the satellite clocks, weaker gravity speeds them up, and engineers cancel out the difference. Relativity is not just theory. It is in your pocket."
+    }
+  ]
+}

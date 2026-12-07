@@ -1,0 +1,127 @@
+{
+  "video_id": "honeybee_waggle_dance",
+  "title": "The Waggle Dance: How Bees Share a Map Without Words",
+  "description": "A honeybee finds flowers a kilometer from home, flies back, and tells her sisters exactly where they are. She does it by dancing in the dark.\n\nIn this video we look at how the waggle dance encodes direction using the Sun and distance using time, the simpler round dance for food close to the hive, Karl von Frisch's Nobel Prize-winning work, how scout bees dance to choose a new home, and a 2023 study showing that young bees learn to dance better from experienced dancers.\n\nFacts are based on publicly available information from NobelPrize.org, NC State University Extension, Cornell University and peer-reviewed research.",
+  "tags": [
+    "honeybee",
+    "bees",
+    "waggle dance",
+    "bee dance",
+    "animal behavior",
+    "animal communication",
+    "karl von frisch",
+    "insects",
+    "biology",
+    "nature",
+    "science facts",
+    "nature documentary"
+  ],
+  "sources": [
+    "https://content.ces.ncsu.edu/honey-bee-dance-language",
+    "https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/",
+    "https://www.nobelprize.org/prizes/medicine/1973/press-release/",
+    "https://www.sussex.ac.uk/lasi/documents/pamphlet-dancelanguage-a4-1page-2011.pdf",
+    "https://www.pbs.org/wgbh/nova/bees/hivecomm.html",
+    "https://news.cornell.edu/stories/2006/04/honeybee-decision-making-ability-rivals-any-department-committee",
+    "https://today.ucsd.edu/story/complex-learned-social-behavior-discovered-in-bees-waggle-dance",
+    "https://www.sciencenews.org/article/bee-honeybees-waggle-dance-communicate-lessons-learn-hive"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "honeybee flower",
+      "highlight_text": "A DANCE THAT'S A MAP",
+      "narration": "A honeybee finds a rich patch of flowers a kilometer from home. She flies back and tells her sisters exactly where it is. She cannot speak, so she dances."
+    },
+    {
+      "source": "pixabay",
+      "query": "beehive",
+      "highlight_text": "DANCING IN THE DARK",
+      "narration": "Inside the hive it is dark, and the dance happens on the vertical surface of the honeycomb. Other bees crowd around the dancer, following her movements closely."
+    },
+    {
+      "source": "pixabay",
+      "query": "bees honeycomb",
+      "highlight_text": "THE WAGGLE RUN",
+      "narration": "It is called the waggle dance. The bee runs in a straight line while rapidly shaking her body from side to side. Then she loops back and repeats, tracing a figure eight."
+    },
+    {
+      "source": "pixabay",
+      "query": "sun sky",
+      "highlight_text": "STRAIGHT UP = THE SUN",
+      "narration": "Now for the clever part. On the comb, straight up stands for the direction of the Sun. The angle of the run from vertical matches the angle of the food from the Sun."
+    },
+    {
+      "source": "pixabay",
+      "query": "flower field",
+      "highlight_text": "ANGLE = DIRECTION",
+      "narration": "So if the flowers are 60 degrees to the left of the Sun, she waggles 60 degrees to the left of straight up. If she waggles straight down, the food lies directly away from the Sun."
+    },
+    {
+      "source": "pixabay",
+      "query": "sun timelapse",
+      "highlight_text": "TRACKING THE SUN",
+      "narration": "Because the Sun moves across the sky, the same flower patch is danced at different angles throughout the day. Bees adjust their dance so the directions stay accurate."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee flying",
+      "highlight_text": "TIME = DISTANCE",
+      "narration": "Distance is encoded in time. The longer the waggle run lasts, the farther away the food is. As a rough guide, about one second of waggling points to food around one kilometer away."
+    },
+    {
+      "source": "pixabay",
+      "query": "meadow flowers",
+      "highlight_text": "NOT PERFECTLY PRECISE",
+      "narration": "The exact scale varies between colonies, and each individual waggle run is a little imprecise. That may be one reason a dancer usually repeats her run many times in a row."
+    },
+    {
+      "source": "pixabay",
+      "query": "bees hive entrance",
+      "highlight_text": "THE ROUND DANCE",
+      "narration": "When food is very close to the hive, often within about 50 meters, bees perform a simpler round dance instead. It says food is nearby, but gives no direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee pollen",
+      "highlight_text": "SCENT SEALS THE DEAL",
+      "narration": "Followers also pick up the scent of the flowers from the dancer. Once they fly out to the right area, that smell helps them home in on the exact blossoms."
+    },
+    {
+      "source": "pixabay",
+      "query": "beekeeper",
+      "highlight_text": "KARL VON FRISCH",
+      "narration": "The dance was decoded by the Austrian scientist Karl von Frisch. Over decades of patient experiments, he trained marked bees to visit feeding dishes at known distances and watched how they danced."
+    },
+    {
+      "source": "pixabay",
+      "query": "honey bees",
+      "highlight_text": "NOBEL PRIZE 1973",
+      "narration": "In 1973, he shared the Nobel Prize in Physiology or Medicine with Konrad Lorenz and Nikolaas Tinbergen, for pioneering discoveries about animal behavior. Their field is called ethology."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee swarm",
+      "highlight_text": "HOUSE HUNTING",
+      "narration": "Bees also dance about real estate. When a swarm leaves to find a new home, scout bees inspect possible nest sites, then come back and dance for the ones they like."
+    },
+    {
+      "source": "pixabay",
+      "query": "swarm of bees",
+      "highlight_text": "THE BEST SITE WINS",
+      "narration": "Better sites get longer, more enthusiastic dances, so more scouts go to check them out. Once enough scouts gather at one site, the whole swarm takes off for its new home."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee macro",
+      "highlight_text": "PARTLY LEARNED",
+      "narration": "And the dance is partly learned. A 2023 study found that young bees raised without experienced dancers to follow made bigger errors, especially in signaling distance, and many of those errors lasted for life."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee lavender",
+      "highlight_text": "A MAP IN MOTION",
+      "narration": "So how does the waggle dance work? The angle points the way relative to the Sun, the duration tells the distance, and the scent helps finish the search. It is a map, written in motion."
+    }
+  ]
+}

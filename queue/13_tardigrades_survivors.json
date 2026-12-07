@@ -1,0 +1,127 @@
+{
+  "video_id": "tardigrades_survivors",
+  "title": "Tardigrades Survived Open Space. Here's What Really Happened",
+  "description": "In 2007, scientists strapped dried-out tardigrades to the outside of a spacecraft and exposed them to the vacuum of space. Some came back alive. But what exactly did they survive, and where are their limits?\n\nIn this video we look at the tun state, the FOTON-M3 space experiment and its real results, extreme cold and heat tests, radiation tolerance, and a 2020 study showing tardigrades are not truly indestructible.\n\nFacts are based on publicly available information from ESA, National Geographic, Current Biology and peer-reviewed research.",
+  "tags": [
+    "tardigrades",
+    "water bears",
+    "tardigrade",
+    "extremophiles",
+    "space experiment",
+    "foton-m3",
+    "biology",
+    "animals",
+    "science facts",
+    "microscopic animals",
+    "astrobiology",
+    "nature documentary"
+  ],
+  "sources": [
+    "https://www.nationalgeographic.com/science/phenomena/2008/09/08/tardigrades-become-first-animals-to-survive-vacuum-of-space/",
+    "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+    "https://www.sciencedaily.com/releases/2008/09/080908135906.htm",
+    "https://kids.nationalgeographic.com/animals/invertebrates/facts/tardigrade",
+    "https://pubmed.ncbi.nlm.nih.gov/17178624/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952461",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7518453/",
+    "https://www.livescience.com/57985-tardigrade-facts.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "moss macro",
+      "highlight_text": "TINY BUT TOUGH",
+      "narration": "Somewhere in the moss near your home lives an animal so tough that scientists once sent thousands of them into open space, unprotected from the vacuum and the Sun. Some came back alive."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope",
+      "highlight_text": "WATER BEARS",
+      "narration": "These are tardigrades, also called water bears. Most are only about half a millimeter long, smaller than a poppy seed. They have eight legs, and roughly 1,300 species have been described."
+    },
+    {
+      "source": "pixabay",
+      "query": "tree bark moss",
+      "highlight_text": "THEY LIVE EVERYWHERE",
+      "narration": "They live almost anywhere there is a little water, from damp moss and lichen to the deep ocean floor, and from Antarctica to hot springs."
+    },
+    {
+      "source": "pixabay",
+      "query": "dry cracked earth",
+      "highlight_text": "THE TUN STATE",
+      "narration": "Their secret is a trick called the tun state. When their home dries out, a tardigrade pulls in its legs, curls into a tiny dry ball, and loses almost all of the water in its body."
+    },
+    {
+      "source": "pixabay",
+      "query": "water droplet",
+      "highlight_text": "METABOLISM NEAR ZERO",
+      "narration": "In this state its metabolism slows to almost nothing. It can stay like this for years, and when water returns, it can wake up and start walking again within a few hours."
+    },
+    {
+      "source": "pixabay",
+      "query": "rocket launch",
+      "highlight_text": "SEPTEMBER 2007",
+      "narration": "To find out just how tough they are, a team of Swedish and German scientists sent dried tardigrades into orbit in September 2007, aboard the European Space Agency's FOTON-M3 mission."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from orbit",
+      "highlight_text": "10 DAYS IN SPACE",
+      "narration": "For about ten days, the tiny animals rode outside the capsule, roughly 270 kilometers above Earth. They faced the vacuum of space, freezing cold, and cosmic radiation."
+    },
+    {
+      "source": "pixabay",
+      "query": "outer space stars",
+      "highlight_text": "VACUUM: NO PROBLEM",
+      "narration": "The result surprised everyone. Animals exposed to the vacuum alone survived about as well as those that stayed on the ground. They became the first animals known to survive exposure to open space."
+    },
+    {
+      "source": "nasa",
+      "query": "solar flare",
+      "highlight_text": "THE SUN WAS THE LIMIT",
+      "narration": "But the Sun was a different story. Some groups also faced the Sun's raw ultraviolet light, hundreds of times stronger than what reaches Earth's surface. Most of those animals died."
+    },
+    {
+      "source": "pixabay",
+      "query": "test tubes",
+      "highlight_text": "A FEW SURVIVED",
+      "narration": "Still, a small number survived even that, and some survivors later laid eggs that hatched normally. The results were published in 2008 in the journal Current Biology."
+    },
+    {
+      "source": "pixabay",
+      "query": "frozen ice",
+      "highlight_text": "ABOUT -272°C",
+      "narration": "On the ground, lab tests have pushed dried tardigrades even further. They have been reported to survive cooling to about minus 272 degrees Celsius, just above absolute zero, the coldest temperature possible."
+    },
+    {
+      "source": "pixabay",
+      "query": "boiling water",
+      "highlight_text": "ABOUT 150°C, BRIEFLY",
+      "narration": "They have also survived short bursts of heat at around 150 degrees Celsius, far hotter than boiling water. The key word is short. Longer heating is a very different story."
+    },
+    {
+      "source": "pixabay",
+      "query": "radiation",
+      "highlight_text": "~1,000x HUMAN DOSE",
+      "narration": "Radiation is another strength. In lab tests, half of one tardigrade species survived a dose of about 5,000 grays of gamma rays. That is roughly a thousand times what would kill a human."
+    },
+    {
+      "source": "pixabay",
+      "query": "desert sun heat",
+      "highlight_text": "NOT INVINCIBLE",
+      "narration": "But tardigrades are not truly indestructible. A 2020 study found that a full day at about 63 degrees Celsius killed half of the dried animals tested. Given enough time, heat wins."
+    },
+    {
+      "source": "pixabay",
+      "query": "dna",
+      "highlight_text": "A GLASS-LIKE SHIELD",
+      "narration": "Scientists are still working out how they do it. Special sugars and proteins seem to turn their cells into a glass-like state that protects delicate molecules, and they appear to be good at repairing damaged DNA."
+    },
+    {
+      "source": "pixabay",
+      "query": "moss forest",
+      "highlight_text": "THE ULTIMATE SURVIVOR",
+      "narration": "So can tardigrades survive space? The vacuum, yes, remarkably well. The Sun's raw ultraviolet light, only barely. For an animal smaller than a poppy seed, that is an astonishing record."
+    }
+  ]
+}
