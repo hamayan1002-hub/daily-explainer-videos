@@ -1,8 +1,11 @@
 name: Render video
 
-# Runs when a script JSON is pushed into input/ (the daily Claude task does this),
-# or manually from the Actions tab / phone (workflow_dispatch).
+# Daily at 06:00 JST (21:00 UTC): take the next script from queue/ and render it.
+# Also runs when a script JSON is pushed into input/, or manually (workflow_dispatch,
+# e.g. from the GitHub mobile app) to render the next queued script right away.
 on:
+  schedule:
+    - cron: "0 21 * * *"
   push:
     branches: [main, "claude/**"]
     paths: ["input/*.json"]
@@ -38,6 +41,23 @@ jobs:
             git push -q origin HEAD:main
           fi
           git push -q origin --delete "${{ github.ref_name }}" || true
+
+      - name: Take today's script from queue/
+        if: github.event_name != 'push'
+        run: |
+          shopt -s nullglob
+          pending=(input/*.json)
+          if [ ${#pending[@]} -gt 0 ]; then
+            echo "input/ already has ${#pending[@]} script(s) (e.g. a retry) - not taking from queue"
+            exit 0
+          fi
+          queued=(queue/[0-9][0-9]_*.json)
+          if [ ${#queued[@]} -eq 0 ]; then
+            echo "queue is empty"
+            exit 0
+          fi
+          echo "taking ${queued[0]}"
+          git mv "${queued[0]}" input/
 
       - name: Any scripts in input/?
         id: find
@@ -82,7 +102,24 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add -A input processed assets/media_cache.json
+          git add -A input processed queue assets/media_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "render: move processed scripts [skip ci]"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+
+      - name: Queue reminder (Discord)
+        if: always() && github.event_name != 'push'
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          n=$(ls queue/[0-9][0-9]_*.json 2>/dev/null | wc -l)
+          echo "scripts left in queue: $n"
+          [ -z "$DISCORD_WEBHOOK_URL" ] && exit 0
+          if [ "$n" -eq 0 ]; then
+            msg="📭 台本の作り置きがなくなりました（今日以降の動画は作られません）。PCの Claude に「台本を補充して」と頼んでください。"
+          elif [ "$n" -le 5 ]; then
+            msg="📝 台本の作り置きが残り ${n} 本です。近いうちにPCの Claude に「台本を補充して」と頼んでください。"
+          else
+            exit 0
+          fi
+          jq -n --arg c "$msg" '{content: $c}' | curl -sS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"

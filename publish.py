@@ -90,16 +90,16 @@ def publish(mp4: Path) -> None:
         "description": (desc[:600] + ("…" if len(desc) > 600 else "")),
         "color": 0x00E5FF,
         "fields": [
-            {"name": "Download MP4", "value": f"[{mp4.name}]({url})", "inline": False},
-            {"name": "Length", "value": f"{int(dur // 60)}:{int(dur % 60):02d}", "inline": True},
-            {"name": "Size", "value": f"{size_mb:.0f} MB", "inline": True},
+            {"name": "MP4 をダウンロード", "value": f"[{mp4.name}]({url})", "inline": False},
+            {"name": "長さ", "value": f"{int(dur // 60)}:{int(dur % 60):02d}", "inline": True},
+            {"name": "サイズ", "value": f"{size_mb:.0f} MB", "inline": True},
         ],
     }
     files = [p for p in (thumb, meta) if p.exists()]
     if thumb.exists():
         embed["image"] = {"url": f"attachment://{thumb.name}"}
-    discord({"content": "🎬 New video ready - check it, then post it with the YouTube app. "
-                        "Title / description / tags are in the attached meta.txt.",
+    discord({"content": "🎬 今日の動画ができました。リンクからMP4をダウンロードして内容を確認し、"
+                        "YouTube アプリから投稿してください。タイトル・概要欄・タグは添付の meta.txt にあります。",
              "embeds": [embed]}, files)
 
 
@@ -114,7 +114,8 @@ def main() -> int:
             failed.append(mp4)
     if failed:
         names = "\n".join(f"- {p.name}" for p in failed)
-        discord({"content": f"⚠️ Video generation failed:\n{names}\nLog: {RUN_URL}"})
+        discord({"content": f"⚠️ 動画の作成に失敗しました:\n{names}\n"
+                            f"台本は input/ に残っているので、翌朝の実行で自動的にやり直します。ログ: {RUN_URL}"})
     if not videos and not failed:
         print("nothing to publish")
     return 1 if failed else 0
