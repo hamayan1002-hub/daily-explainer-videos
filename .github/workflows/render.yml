@@ -4,7 +4,7 @@ name: Render video
 # or manually from the Actions tab / phone (workflow_dispatch).
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/**"]
     paths: ["input/*.json"]
   workflow_dispatch:
 
@@ -21,6 +21,23 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+
+      # The daily Claude task may push to a claude/* branch instead of main.
+      # Move its new scripts onto main, delete the branch, and render from main.
+      - name: Bring scripts from a claude/* branch onto main
+        if: github.ref_name != 'main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin main
+          git checkout -q -B main origin/main
+          git checkout -q ${{ github.sha }} -- input/
+          git add input
+          if ! git diff --cached --quiet; then
+            git commit -q -m "script: from ${{ github.ref_name }} [skip ci]"
+            git push -q origin HEAD:main
+          fi
+          git push -q origin --delete "${{ github.ref_name }}" || true
 
       - name: Any scripts in input/?
         id: find
@@ -68,4 +85,4 @@ jobs:
           git add -A input processed assets/media_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "render: move processed scripts [skip ci]"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
