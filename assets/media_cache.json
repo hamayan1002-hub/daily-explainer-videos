@@ -40,7 +40,23 @@
   "pixabay:53358": "assets/media/pixabay/pixabay_53358.mp4",
   "pixabay:3": "assets/media/pixabay/pixabay_3.mp4",
   "pixabay:283533": "assets/media/pixabay/pixabay_283533.mp4",
-  "nasa:0301101": "assets/media/nasa/nasa_0301101.jpg"
+  "nasa:0301101": "assets/media/nasa/nasa_0301101.jpg",
+  "nasa:KSC-20240819-PH-JBS01_0022": "assets/media/nasa/nasa_KSC-20240819-PH-JBS01_0022.jpg",
+  "nasa:PIA26569": "assets/media/nasa/nasa_PIA26569.jpg",
+  "nasa:as11-37-5551": "assets/media/nasa/nasa_as11-37-5551.jpg",
+  "nasa:as14-67-09386": "assets/media/nasa/nasa_as14-67-09386.jpg",
+  "pixabay:313001": "assets/media/pixabay/pixabay_313001.mp4",
+  "pixabay:84893": "assets/media/pixabay/pixabay_84893.mp4",
+  "nasa:as11-37-5545": "assets/media/nasa/nasa_as11-37-5545.jpg",
+  "pixabay:71122": "assets/media/pixabay/pixabay_71122.mp4",
+  "nasa:PIA18033": "assets/media/nasa/nasa_PIA18033.jpg",
+  "pixabay:218828": "assets/media/pixabay/pixabay_218828.mp4",
+  "pixabay:55443": "assets/media/pixabay/pixabay_55443.mp4",
+  "pixabay:170074": "assets/media/pixabay/pixabay_170074.mp4",
+  "nasa:art002e012273": "assets/media/nasa/nasa_art002e012273.jpg",
+  "nasa:NHQ201708210100": "assets/media/nasa/nasa_NHQ201708210100.jpg",
+  "nasa:art002e009302": "assets/media/nasa/nasa_art002e009302.jpg",
+  "nasa:STS102-324-028": "assets/media/nasa/nasa_STS102-324-028.jpg"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -63,7 +79,23 @@
   "nasa:GSFC_20171208_Archive_e001386": 1,
   "pixabay:283533": 1,
   "nasa:0301101": 1,
-  "pixabay:253436": 1
+  "pixabay:253436": 1,
+  "nasa:KSC-20240819-PH-JBS01_0022": 1,
+  "nasa:PIA26569": 1,
+  "nasa:as11-37-5551": 1,
+  "nasa:as14-67-09386": 1,
+  "pixabay:313001": 1,
+  "pixabay:84893": 1,
+  "nasa:as11-37-5545": 1,
+  "pixabay:71122": 1,
+  "nasa:PIA18033": 1,
+  "pixabay:218828": 1,
+  "pixabay:55443": 1,
+  "pixabay:170074": 1,
+  "nasa:art002e012273": 1,
+  "nasa:NHQ201708210100": 1,
+  "nasa:art002e009302": 1,
+  "nasa:STS102-324-028": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -94,6 +126,24 @@
   "cloud_test_001": [
    "nasa:0301101",
    "pixabay:253436"
+  ],
+  "moon_drifting_away": [
+   "nasa:KSC-20240819-PH-JBS01_0022",
+   "nasa:PIA26569",
+   "nasa:as11-37-5551",
+   "nasa:as14-67-09386",
+   "pixabay:313001",
+   "pixabay:84893",
+   "nasa:as11-37-5545",
+   "pixabay:71122",
+   "nasa:PIA18033",
+   "pixabay:218828",
+   "pixabay:55443",
+   "pixabay:170074",
+   "nasa:art002e012273",
+   "nasa:NHQ201708210100",
+   "nasa:art002e009302",
+   "nasa:STS102-324-028"
   ]
  },
  "rejected": [
@@ -130,6 +180,12 @@
   "nasa:PIA00342",
   "nasa:PIA00123",
   "nasa:PIA00124",
-  "nasa:PIA09378"
+  "nasa:PIA09378",
+  "nasa:PIA10569",
+  "nasa:PIA13227",
+  "nasa:PIA21260",
+  "nasa:PIA14667",
+  "nasa:ARC-1965-A-33996",
+  "nasa:PIA03712"
  ]
 }
