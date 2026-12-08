@@ -56,7 +56,23 @@
   "nasa:art002e012273": "assets/media/nasa/nasa_art002e012273.jpg",
   "nasa:NHQ201708210100": "assets/media/nasa/nasa_NHQ201708210100.jpg",
   "nasa:art002e009302": "assets/media/nasa/nasa_art002e009302.jpg",
-  "nasa:STS102-324-028": "assets/media/nasa/nasa_STS102-324-028.jpg"
+  "nasa:STS102-324-028": "assets/media/nasa/nasa_STS102-324-028.jpg",
+  "pixabay:130588": "assets/media/pixabay/pixabay_130588.mp4",
+  "pixabay:12526": "assets/media/pixabay/pixabay_12526.mp4",
+  "pixabay:1198": "assets/media/pixabay/pixabay_1198.mp4",
+  "pixabay:311062": "assets/media/pixabay/pixabay_311062.mp4",
+  "pixabay:345470": "assets/media/pixabay/pixabay_345470.mp4",
+  "pixabay:26799": "assets/media/pixabay/pixabay_26799.mp4",
+  "pixabay:27915": "assets/media/pixabay/pixabay_27915.mp4",
+  "pixabay:152482": "assets/media/pixabay/pixabay_152482.mp4",
+  "pixabay:97981": "assets/media/pixabay/pixabay_97981.mp4",
+  "pixabay:31722": "assets/media/pixabay/pixabay_31722.mp4",
+  "pixabay:348396": "assets/media/pixabay/pixabay_348396.mp4",
+  "pixabay:345469": "assets/media/pixabay/pixabay_345469.mp4",
+  "pixabay:23780": "assets/media/pixabay/pixabay_23780.mp4",
+  "pixabay:1080": "assets/media/pixabay/pixabay_1080.mp4",
+  "pixabay:7262": "assets/media/pixabay/pixabay_7262.mp4",
+  "pixabay:35427": "assets/media/pixabay/pixabay_35427.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -95,7 +111,23 @@
   "nasa:art002e012273": 1,
   "nasa:NHQ201708210100": 1,
   "nasa:art002e009302": 1,
-  "nasa:STS102-324-028": 1
+  "nasa:STS102-324-028": 1,
+  "pixabay:130588": 1,
+  "pixabay:12526": 1,
+  "pixabay:1198": 1,
+  "pixabay:311062": 1,
+  "pixabay:345470": 1,
+  "pixabay:26799": 1,
+  "pixabay:27915": 1,
+  "pixabay:152482": 1,
+  "pixabay:97981": 1,
+  "pixabay:31722": 1,
+  "pixabay:348396": 1,
+  "pixabay:345469": 1,
+  "pixabay:23780": 1,
+  "pixabay:1080": 1,
+  "pixabay:7262": 1,
+  "pixabay:35427": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -144,6 +176,24 @@
    "nasa:NHQ201708210100",
    "nasa:art002e009302",
    "nasa:STS102-324-028"
+  ],
+  "octopus_three_hearts": [
+   "pixabay:130588",
+   "pixabay:12526",
+   "pixabay:1198",
+   "pixabay:311062",
+   "pixabay:345470",
+   "pixabay:26799",
+   "pixabay:27915",
+   "pixabay:152482",
+   "pixabay:97981",
+   "pixabay:31722",
+   "pixabay:348396",
+   "pixabay:345469",
+   "pixabay:23780",
+   "pixabay:1080",
+   "pixabay:7262",
+   "pixabay:35427"
   ]
  },
  "rejected": [
