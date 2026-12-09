@@ -72,7 +72,23 @@
   "pixabay:23780": "assets/media/pixabay/pixabay_23780.mp4",
   "pixabay:1080": "assets/media/pixabay/pixabay_1080.mp4",
   "pixabay:7262": "assets/media/pixabay/pixabay_7262.mp4",
-  "pixabay:35427": "assets/media/pixabay/pixabay_35427.mp4"
+  "pixabay:35427": "assets/media/pixabay/pixabay_35427.mp4",
+  "pixabay:16160": "assets/media/pixabay/pixabay_16160.mp4",
+  "pixabay:28067": "assets/media/pixabay/pixabay_28067.mp4",
+  "nasa:GSFC_20171208_Archive_e000790": "assets/media/nasa/nasa_GSFC_20171208_Archive_e000790.jpg",
+  "nasa:as11-42-6179": "assets/media/nasa/nasa_as11-42-6179.jpg",
+  "pixabay:30586": "assets/media/pixabay/pixabay_30586.mp4",
+  "pixabay:2142": "assets/media/pixabay/pixabay_2142.mp4",
+  "pixabay:304": "assets/media/pixabay/pixabay_304.mp4",
+  "pixabay:88491": "assets/media/pixabay/pixabay_88491.mp4",
+  "pixabay:6847": "assets/media/pixabay/pixabay_6847.mp4",
+  "pixabay:49184": "assets/media/pixabay/pixabay_49184.mp4",
+  "pixabay:125627": "assets/media/pixabay/pixabay_125627.mp4",
+  "nasa:KSC-2009-3127": "assets/media/nasa/nasa_KSC-2009-3127.jpg",
+  "nasa:iss007e14296": "assets/media/nasa/nasa_iss007e14296.jpg",
+  "pixabay:134941": "assets/media/pixabay/pixabay_134941.mp4",
+  "pixabay:45245": "assets/media/pixabay/pixabay_45245.mp4",
+  "pixabay:283426": "assets/media/pixabay/pixabay_283426.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -127,7 +143,23 @@
   "pixabay:23780": 1,
   "pixabay:1080": 1,
   "pixabay:7262": 1,
-  "pixabay:35427": 1
+  "pixabay:35427": 1,
+  "pixabay:16160": 1,
+  "pixabay:28067": 1,
+  "nasa:GSFC_20171208_Archive_e000790": 1,
+  "nasa:as11-42-6179": 1,
+  "pixabay:30586": 1,
+  "pixabay:2142": 1,
+  "pixabay:304": 1,
+  "pixabay:88491": 1,
+  "pixabay:6847": 1,
+  "pixabay:49184": 1,
+  "pixabay:125627": 1,
+  "nasa:KSC-2009-3127": 1,
+  "nasa:iss007e14296": 1,
+  "pixabay:134941": 1,
+  "pixabay:45245": 1,
+  "pixabay:283426": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -194,6 +226,24 @@
    "pixabay:1080",
    "pixabay:7262",
    "pixabay:35427"
+  ],
+  "lightning_hotter_than_sun": [
+   "pixabay:16160",
+   "pixabay:28067",
+   "nasa:GSFC_20171208_Archive_e000790",
+   "nasa:as11-42-6179",
+   "pixabay:30586",
+   "pixabay:2142",
+   "pixabay:304",
+   "pixabay:88491",
+   "pixabay:6847",
+   "pixabay:49184",
+   "pixabay:125627",
+   "nasa:KSC-2009-3127",
+   "nasa:iss007e14296",
+   "pixabay:134941",
+   "pixabay:45245",
+   "pixabay:283426"
   ]
  },
  "rejected": [
