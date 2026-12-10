@@ -88,7 +88,23 @@
   "nasa:iss007e14296": "assets/media/nasa/nasa_iss007e14296.jpg",
   "pixabay:134941": "assets/media/pixabay/pixabay_134941.mp4",
   "pixabay:45245": "assets/media/pixabay/pixabay_45245.mp4",
-  "pixabay:283426": "assets/media/pixabay/pixabay_283426.mp4"
+  "pixabay:283426": "assets/media/pixabay/pixabay_283426.mp4",
+  "pixabay:24216": "assets/media/pixabay/pixabay_24216.mp4",
+  "nasa:s49-71-042": "assets/media/nasa/nasa_s49-71-042.jpg",
+  "pixabay:51237": "assets/media/pixabay/pixabay_51237.mp4",
+  "pixabay:108292": "assets/media/pixabay/pixabay_108292.mp4",
+  "pixabay:239610": "assets/media/pixabay/pixabay_239610.mp4",
+  "pixabay:14205": "assets/media/pixabay/pixabay_14205.mp4",
+  "pixabay:72300": "assets/media/pixabay/pixabay_72300.mp4",
+  "pixabay:65093": "assets/media/pixabay/pixabay_65093.mp4",
+  "pixabay:161071": "assets/media/pixabay/pixabay_161071.mp4",
+  "pixabay:341704": "assets/media/pixabay/pixabay_341704.mp4",
+  "pixabay:4434": "assets/media/pixabay/pixabay_4434.mp4",
+  "pixabay:382760": "assets/media/pixabay/pixabay_382760.mp4",
+  "pixabay:79896": "assets/media/pixabay/pixabay_79896.mp4",
+  "pixabay:26241": "assets/media/pixabay/pixabay_26241.mp4",
+  "pixabay:286278": "assets/media/pixabay/pixabay_286278.mp4",
+  "pixabay:4006": "assets/media/pixabay/pixabay_4006.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -159,7 +175,23 @@
   "nasa:iss007e14296": 1,
   "pixabay:134941": 1,
   "pixabay:45245": 1,
-  "pixabay:283426": 1
+  "pixabay:283426": 1,
+  "pixabay:24216": 1,
+  "nasa:s49-71-042": 1,
+  "pixabay:51237": 1,
+  "pixabay:108292": 1,
+  "pixabay:239610": 1,
+  "pixabay:14205": 1,
+  "pixabay:72300": 1,
+  "pixabay:65093": 1,
+  "pixabay:161071": 1,
+  "pixabay:341704": 1,
+  "pixabay:4434": 1,
+  "pixabay:382760": 1,
+  "pixabay:79896": 1,
+  "pixabay:26241": 1,
+  "pixabay:286278": 1,
+  "pixabay:4006": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -244,6 +276,24 @@
    "pixabay:134941",
    "pixabay:45245",
    "pixabay:283426"
+  ],
+  "why_ocean_is_salty": [
+   "pixabay:24216",
+   "nasa:s49-71-042",
+   "pixabay:51237",
+   "pixabay:108292",
+   "pixabay:239610",
+   "pixabay:14205",
+   "pixabay:72300",
+   "pixabay:65093",
+   "pixabay:161071",
+   "pixabay:341704",
+   "pixabay:4434",
+   "pixabay:382760",
+   "pixabay:79896",
+   "pixabay:26241",
+   "pixabay:286278",
+   "pixabay:4006"
   ]
  },
  "rejected": [
