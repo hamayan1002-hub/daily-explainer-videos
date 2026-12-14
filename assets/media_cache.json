@@ -152,7 +152,23 @@
   "nasa:KSC-04pd1612": "assets/media/nasa/nasa_KSC-04pd1612.jpg",
   "nasa:GSFC_20171208_Archive_e001099": "assets/media/nasa/nasa_GSFC_20171208_Archive_e001099.jpg",
   "nasa:KSC-20170406-PH_FWM01_0115": "assets/media/nasa/nasa_KSC-20170406-PH_FWM01_0115.jpg",
-  "nasa:PIA18913": "assets/media/nasa/nasa_PIA18913.jpg"
+  "nasa:PIA18913": "assets/media/nasa/nasa_PIA18913.jpg",
+  "pixabay:213616": "assets/media/pixabay/pixabay_213616.mp4",
+  "pixabay:26818": "assets/media/pixabay/pixabay_26818.mp4",
+  "pixabay:367098": "assets/media/pixabay/pixabay_367098.mp4",
+  "pixabay:259359": "assets/media/pixabay/pixabay_259359.mp4",
+  "pixabay:110877": "assets/media/pixabay/pixabay_110877.mp4",
+  "pixabay:207990": "assets/media/pixabay/pixabay_207990.mp4",
+  "pixabay:128014": "assets/media/pixabay/pixabay_128014.mp4",
+  "pixabay:337459": "assets/media/pixabay/pixabay_337459.mp4",
+  "pixabay:262188": "assets/media/pixabay/pixabay_262188.mp4",
+  "pixabay:236706": "assets/media/pixabay/pixabay_236706.mp4",
+  "pixabay:6973": "assets/media/pixabay/pixabay_6973.mp4",
+  "pixabay:76395": "assets/media/pixabay/pixabay_76395.mp4",
+  "pixabay:797": "assets/media/pixabay/pixabay_797.mp4",
+  "pixabay:16166": "assets/media/pixabay/pixabay_16166.mp4",
+  "pixabay:13823": "assets/media/pixabay/pixabay_13823.mp4",
+  "pixabay:268215": "assets/media/pixabay/pixabay_268215.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -287,7 +303,23 @@
   "nasa:KSC-04pd1612": 1,
   "nasa:GSFC_20171208_Archive_e001099": 1,
   "nasa:KSC-20170406-PH_FWM01_0115": 1,
-  "nasa:PIA18913": 1
+  "nasa:PIA18913": 1,
+  "pixabay:213616": 1,
+  "pixabay:26818": 1,
+  "pixabay:367098": 1,
+  "pixabay:259359": 1,
+  "pixabay:110877": 1,
+  "pixabay:207990": 1,
+  "pixabay:128014": 1,
+  "pixabay:337459": 1,
+  "pixabay:262188": 1,
+  "pixabay:236706": 1,
+  "pixabay:6973": 1,
+  "pixabay:76395": 1,
+  "pixabay:797": 1,
+  "pixabay:16166": 1,
+  "pixabay:13823": 1,
+  "pixabay:268215": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -444,6 +476,24 @@
    "nasa:GSFC_20171208_Archive_e001099",
    "nasa:KSC-20170406-PH_FWM01_0115",
    "nasa:PIA18913"
+  ],
+  "immortal_jellyfish": [
+   "pixabay:213616",
+   "pixabay:26818",
+   "pixabay:367098",
+   "pixabay:259359",
+   "pixabay:110877",
+   "pixabay:207990",
+   "pixabay:128014",
+   "pixabay:337459",
+   "pixabay:262188",
+   "pixabay:236706",
+   "pixabay:6973",
+   "pixabay:76395",
+   "pixabay:797",
+   "pixabay:16166",
+   "pixabay:13823",
+   "pixabay:268215"
   ]
  },
  "rejected": [
