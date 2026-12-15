@@ -168,7 +168,23 @@
   "pixabay:797": "assets/media/pixabay/pixabay_797.mp4",
   "pixabay:16166": "assets/media/pixabay/pixabay_16166.mp4",
   "pixabay:13823": "assets/media/pixabay/pixabay_13823.mp4",
-  "pixabay:268215": "assets/media/pixabay/pixabay_268215.mp4"
+  "pixabay:268215": "assets/media/pixabay/pixabay_268215.mp4",
+  "pixabay:89091": "assets/media/pixabay/pixabay_89091.mp4",
+  "pixabay:48188": "assets/media/pixabay/pixabay_48188.mp4",
+  "nasa:PIA12927": "assets/media/nasa/nasa_PIA12927.jpg",
+  "pixabay:52890": "assets/media/pixabay/pixabay_52890.mp4",
+  "pixabay:149810": "assets/media/pixabay/pixabay_149810.mp4",
+  "nasa:GSFC_20171208_Archive_e002131": "assets/media/nasa/nasa_GSFC_20171208_Archive_e002131.jpg",
+  "pixabay:132759": "assets/media/pixabay/pixabay_132759.mp4",
+  "pixabay:1439": "assets/media/pixabay/pixabay_1439.mp4",
+  "pixabay:120306": "assets/media/pixabay/pixabay_120306.mp4",
+  "pixabay:7105": "assets/media/pixabay/pixabay_7105.mp4",
+  "pixabay:5456": "assets/media/pixabay/pixabay_5456.mp4",
+  "pixabay:152174": "assets/media/pixabay/pixabay_152174.mp4",
+  "pixabay:188932": "assets/media/pixabay/pixabay_188932.mp4",
+  "pixabay:202332": "assets/media/pixabay/pixabay_202332.mp4",
+  "pixabay:11945": "assets/media/pixabay/pixabay_11945.mp4",
+  "pixabay:1917": "assets/media/pixabay/pixabay_1917.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -319,7 +335,23 @@
   "pixabay:797": 1,
   "pixabay:16166": 1,
   "pixabay:13823": 1,
-  "pixabay:268215": 1
+  "pixabay:268215": 1,
+  "pixabay:89091": 1,
+  "pixabay:48188": 1,
+  "nasa:PIA12927": 1,
+  "pixabay:52890": 1,
+  "pixabay:149810": 1,
+  "nasa:GSFC_20171208_Archive_e002131": 1,
+  "pixabay:132759": 1,
+  "pixabay:1439": 1,
+  "pixabay:120306": 1,
+  "pixabay:7105": 1,
+  "pixabay:5456": 1,
+  "pixabay:152174": 1,
+  "pixabay:188932": 1,
+  "pixabay:202332": 1,
+  "pixabay:11945": 1,
+  "pixabay:1917": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -494,6 +526,24 @@
    "pixabay:16166",
    "pixabay:13823",
    "pixabay:268215"
+  ],
+  "kola_superdeep_borehole": [
+   "pixabay:89091",
+   "pixabay:48188",
+   "nasa:PIA12927",
+   "pixabay:52890",
+   "pixabay:149810",
+   "nasa:GSFC_20171208_Archive_e002131",
+   "pixabay:132759",
+   "pixabay:1439",
+   "pixabay:120306",
+   "pixabay:7105",
+   "pixabay:5456",
+   "pixabay:152174",
+   "pixabay:188932",
+   "pixabay:202332",
+   "pixabay:11945",
+   "pixabay:1917"
   ]
  },
  "rejected": [
