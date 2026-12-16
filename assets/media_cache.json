@@ -216,7 +216,23 @@
   "nasa:iss006e48523": "assets/media/nasa/nasa_iss006e48523.jpg",
   "pixabay:363946": "assets/media/pixabay/pixabay_363946.mp4",
   "pixabay:2265": "assets/media/pixabay/pixabay_2265.mp4",
-  "nasa:PIA14102": "assets/media/nasa/nasa_PIA14102.jpg"
+  "nasa:PIA14102": "assets/media/nasa/nasa_PIA14102.jpg",
+  "pixabay:42197": "assets/media/pixabay/pixabay_42197.mp4",
+  "pixabay:213511": "assets/media/pixabay/pixabay_213511.mp4",
+  "pixabay:6435": "assets/media/pixabay/pixabay_6435.mp4",
+  "pixabay:197483": "assets/media/pixabay/pixabay_197483.mp4",
+  "pixabay:13704": "assets/media/pixabay/pixabay_13704.mp4",
+  "pixabay:364463": "assets/media/pixabay/pixabay_364463.mp4",
+  "pixabay:225908": "assets/media/pixabay/pixabay_225908.mp4",
+  "pixabay:16126": "assets/media/pixabay/pixabay_16126.mp4",
+  "pixabay:85686": "assets/media/pixabay/pixabay_85686.mp4",
+  "pixabay:218364": "assets/media/pixabay/pixabay_218364.mp4",
+  "pixabay:32778": "assets/media/pixabay/pixabay_32778.mp4",
+  "pixabay:352877": "assets/media/pixabay/pixabay_352877.mp4",
+  "pixabay:144651": "assets/media/pixabay/pixabay_144651.mp4",
+  "pixabay:65562": "assets/media/pixabay/pixabay_65562.mp4",
+  "pixabay:292827": "assets/media/pixabay/pixabay_292827.mp4",
+  "pixabay:111416": "assets/media/pixabay/pixabay_111416.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -415,7 +431,23 @@
   "nasa:iss006e48523": 1,
   "pixabay:363946": 1,
   "pixabay:2265": 1,
-  "nasa:PIA14102": 1
+  "nasa:PIA14102": 1,
+  "pixabay:42197": 1,
+  "pixabay:213511": 1,
+  "pixabay:6435": 1,
+  "pixabay:197483": 1,
+  "pixabay:13704": 1,
+  "pixabay:364463": 1,
+  "pixabay:225908": 1,
+  "pixabay:16126": 1,
+  "pixabay:85686": 1,
+  "pixabay:218364": 1,
+  "pixabay:32778": 1,
+  "pixabay:352877": 1,
+  "pixabay:144651": 1,
+  "pixabay:65562": 1,
+  "pixabay:292827": 1,
+  "pixabay:111416": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -644,6 +676,24 @@
    "pixabay:363946",
    "pixabay:2265",
    "nasa:PIA14102"
+  ],
+  "bioluminescent_glowing_sea": [
+   "pixabay:42197",
+   "pixabay:213511",
+   "pixabay:6435",
+   "pixabay:197483",
+   "pixabay:13704",
+   "pixabay:364463",
+   "pixabay:225908",
+   "pixabay:16126",
+   "pixabay:85686",
+   "pixabay:218364",
+   "pixabay:32778",
+   "pixabay:352877",
+   "pixabay:144651",
+   "pixabay:65562",
+   "pixabay:292827",
+   "pixabay:111416"
   ]
  },
  "rejected": [
