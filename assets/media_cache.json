@@ -232,7 +232,23 @@
   "pixabay:144651": "assets/media/pixabay/pixabay_144651.mp4",
   "pixabay:65562": "assets/media/pixabay/pixabay_65562.mp4",
   "pixabay:292827": "assets/media/pixabay/pixabay_292827.mp4",
-  "pixabay:111416": "assets/media/pixabay/pixabay_111416.mp4"
+  "pixabay:111416": "assets/media/pixabay/pixabay_111416.mp4",
+  "pixabay:53310": "assets/media/pixabay/pixabay_53310.mp4",
+  "pixabay:197486": "assets/media/pixabay/pixabay_197486.mp4",
+  "pixabay:12687": "assets/media/pixabay/pixabay_12687.mp4",
+  "pixabay:190466": "assets/media/pixabay/pixabay_190466.mp4",
+  "pixabay:181916": "assets/media/pixabay/pixabay_181916.mp4",
+  "pixabay:235": "assets/media/pixabay/pixabay_235.mp4",
+  "nasa:sl4-143-4706": "assets/media/nasa/nasa_sl4-143-4706.jpg",
+  "pixabay:535": "assets/media/pixabay/pixabay_535.mp4",
+  "nasa:PIA21958": "assets/media/nasa/nasa_PIA21958.jpg",
+  "pixabay:5451": "assets/media/pixabay/pixabay_5451.mp4",
+  "pixabay:21": "assets/media/pixabay/pixabay_21.mp4",
+  "pixabay:4433": "assets/media/pixabay/pixabay_4433.mp4",
+  "pixabay:5108": "assets/media/pixabay/pixabay_5108.mp4",
+  "pixabay:7386": "assets/media/pixabay/pixabay_7386.mp4",
+  "pixabay:6213": "assets/media/pixabay/pixabay_6213.mp4",
+  "pixabay:203449": "assets/media/pixabay/pixabay_203449.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -447,7 +463,23 @@
   "pixabay:144651": 1,
   "pixabay:65562": 1,
   "pixabay:292827": 1,
-  "pixabay:111416": 1
+  "pixabay:111416": 1,
+  "pixabay:53310": 1,
+  "pixabay:197486": 1,
+  "pixabay:12687": 1,
+  "pixabay:190466": 1,
+  "pixabay:181916": 1,
+  "pixabay:235": 1,
+  "nasa:sl4-143-4706": 1,
+  "pixabay:535": 1,
+  "nasa:PIA21958": 1,
+  "pixabay:5451": 1,
+  "pixabay:21": 1,
+  "pixabay:4433": 1,
+  "pixabay:5108": 1,
+  "pixabay:7386": 1,
+  "pixabay:6213": 1,
+  "pixabay:203449": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -694,6 +726,24 @@
    "pixabay:65562",
    "pixabay:292827",
    "pixabay:111416"
+  ],
+  "tardigrades_survivors": [
+   "pixabay:53310",
+   "pixabay:197486",
+   "pixabay:12687",
+   "pixabay:190466",
+   "pixabay:181916",
+   "pixabay:235",
+   "nasa:sl4-143-4706",
+   "pixabay:535",
+   "nasa:PIA21958",
+   "pixabay:5451",
+   "pixabay:21",
+   "pixabay:4433",
+   "pixabay:5108",
+   "pixabay:7386",
+   "pixabay:6213",
+   "pixabay:203449"
   ]
  },
  "rejected": [
