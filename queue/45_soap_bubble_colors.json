@@ -1,0 +1,126 @@
+{
+  "video_id": "soap_bubble_colors",
+  "title": "Why Are Soap Bubbles Rainbow Colored? The Physics of a Thin Film",
+  "description": "Soap and water are both colorless. So where do the swirling rainbow colors on a bubble come from, and why does a bubble turn dark just before it pops?\n\nIn this video we look at thin-film interference, how the thickness of a bubble's wall decides which colors you see, why the colors swirl and form bands, the black spots that warn a bubble is about to burst, and why free-floating bubbles are almost perfect spheres.\n\nFacts are based on publicly available information from the Exploratorium, WebExhibits Causes of Color, the University of New South Wales, Florida State University and the University of Illinois.",
+  "tags": [
+    "soap bubbles",
+    "bubble colors",
+    "thin film interference",
+    "light waves",
+    "physics",
+    "optics",
+    "surface tension",
+    "why bubbles are round",
+    "science facts",
+    "everyday science",
+    "colors",
+    "explainer"
+  ],
+  "sources": [
+    "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+    "https://annex.exploratorium.edu/ronh/bubbles/shape_of_bubbles.html",
+    "https://webexhibits.org/causesofcolor/15E.html",
+    "https://www.animations.physics.unsw.edu.au/jw/light/soap-bubbles.htm",
+    "https://micro.magnet.fsu.edu/primer/java/interference/soapbubbles/index.html",
+    "https://van.physics.illinois.edu/ask/listing/2222",
+    "https://phys.org/news/2016-09-soap-swirling.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "soap bubbles",
+      "highlight_text": "WHERE'S THE RAINBOW?",
+      "narration": "Soap is colorless, and so is water. Yet blow a bubble and it shimmers with swirling purples, blues, greens and golds. Where do those colors come from?"
+    },
+    {
+      "source": "pixabay",
+      "query": "bubble close up",
+      "highlight_text": "A WATER SANDWICH",
+      "narration": "A bubble's wall is a very thin sheet of water sandwiched between two layers of soap molecules. It is so thin that it can play tricks with light itself."
+    },
+    {
+      "source": "pixabay",
+      "query": "light rays",
+      "highlight_text": "TWO REFLECTIONS",
+      "narration": "When light hits a bubble, some reflects off the outer surface of the film. Some goes in and reflects off the inner surface. So your eye receives two reflections at once."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean waves",
+      "highlight_text": "IN STEP OR OUT",
+      "narration": "Light travels as waves. The reflection from the inner surface travels a little farther, so it can come back in step with the first wave, or out of step."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow colors",
+      "highlight_text": "INTERFERENCE",
+      "narration": "Where the waves line up, that color gets stronger. Where they fall out of step, that color is cancelled. Physicists call this thin film interference, and it is the source of the rainbow."
+    },
+    {
+      "source": "pixabay",
+      "query": "colorful bubble",
+      "highlight_text": "THICKNESS = COLOR",
+      "narration": "Which colors survive depends on how thick the film is. Red light has longer waves, so it needs a thicker wall to fall out of step than violet light does."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubble macro",
+      "highlight_text": "A COLOR MAP",
+      "narration": "A bubble's wall is never the same thickness everywhere. Each patch shows the color that matches its own thickness, so the swirls you see are really a map of how thick the film is."
+    },
+    {
+      "source": "pixabay",
+      "query": "soap film",
+      "highlight_text": "GRAVITY DRAINS IT",
+      "narration": "Gravity constantly pulls liquid down the film, so a bubble is usually thicker at the bottom and thinner at the top. On a bubble that hangs still, the colors can settle into horizontal bands."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubbles slow motion",
+      "highlight_text": "ALWAYS MOVING",
+      "narration": "But the liquid never sits still. Flowing currents inside the film churn regions of different thickness around, which is why the colors swirl and dance across the surface."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubbles sunlight",
+      "highlight_text": "EVAPORATION",
+      "narration": "Meanwhile, water slowly evaporates, so the film keeps getting thinner. As it thins, the colors shift in sequence, with different wavelengths being cancelled one after another."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubble burst",
+      "highlight_text": "BLACK = DANGER",
+      "narration": "Eventually, dark spots may appear near the top. The film there is incredibly thin, about one millionth of an inch, and a bubble showing this black is usually close to popping."
+    },
+    {
+      "source": "pixabay",
+      "query": "soap bubble dark",
+      "highlight_text": "TOTAL CANCELLATION",
+      "narration": "Why black? Light reflecting off the outer surface gets flipped, while light from the inner surface does not. When the film is that thin, the two reflections cancel almost completely, for every color."
+    },
+    {
+      "source": "pixabay",
+      "query": "giant bubble",
+      "highlight_text": "WHY A SPHERE?",
+      "narration": "Then there is the shape. The soap film is always under tension, like a stretched skin, constantly trying to shrink to the smallest surface area it can."
+    },
+    {
+      "source": "pixabay",
+      "query": "bubble floating",
+      "highlight_text": "LEAST SURFACE AREA",
+      "narration": "For any amount of trapped air, the shape with the least surface is a sphere. To hold one cubic inch of air, a sphere needs about 4.8 square inches of film, while a cube would need six."
+    },
+    {
+      "source": "pixabay",
+      "query": "foam bubbles",
+      "highlight_text": "120° CORNERS",
+      "narration": "When bubbles touch, they compromise. Two joined bubbles share a wall, and where soap films meet in foam they tend to form angles of about 120 degrees."
+    },
+    {
+      "source": "pixabay",
+      "query": "child blowing bubbles",
+      "highlight_text": "A MAP OF THICKNESS",
+      "narration": "So why are bubbles rainbow colored? Light bouncing off both sides of an ultra thin film interferes, and the film's changing thickness paints the swirls. Surface tension pulls it all into a sphere."
+    }
+  ]
+}

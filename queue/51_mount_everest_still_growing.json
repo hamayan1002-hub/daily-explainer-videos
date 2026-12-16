@@ -1,0 +1,127 @@
+{
+  "video_id": "mount_everest_still_growing",
+  "title": "Mount Everest Is Still Growing? Why the Peak Keeps Rising",
+  "description": "Mount Everest is the highest mountain on Earth, but its height is not fixed. Measurements show the summit area is still slowly rising, and a 2024 study suggests a nearby river may be giving it an extra push.\n\nIn this video we look at how the collision between India and Eurasia built the Himalaya, the joint China and Nepal survey that set the official height at 8,848.86 meters, what GPS stations reveal about the mountain's slow rise, and the 2024 study on the Arun river and isostatic rebound. That river idea comes from one study, and scientists will keep testing it.\n\nFacts are based on publicly available information from the USGS, University College London, Nature Geoscience, National Geographic and official survey announcements.",
+  "tags": [
+    "mount everest",
+    "himalaya",
+    "plate tectonics",
+    "geology",
+    "earth science",
+    "mountains",
+    "isostatic rebound",
+    "nepal",
+    "everest height",
+    "science facts",
+    "explainer",
+    "tallest mountain"
+  ],
+  "sources": [
+    "https://pubs.usgs.gov/gip/dynamic/himalaya.html",
+    "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres",
+    "https://amp.cnn.com/cnn/travel/article/mount-everest-height-intl-hnk-scli",
+    "https://www.ucl.ac.uk/mathematical-physical-sciences/news/2024/sep/river-pushing-mount-everests-peak",
+    "https://www.eurekalert.org/news-releases/1059365",
+    "https://eos.org/articles/a-pirate-river-may-be-giving-mount-everest-a-boost",
+    "https://www.nationalgeographic.com/science/article/why-mount-everest-can-grow-and-shrink-plate-tectonics/",
+    "https://geolsoc.org.uk/Plate-Tectonics/Chap3-Plate-Margins/Convergent/Continental-Collision"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "mount everest",
+      "highlight_text": "STILL GROWING?",
+      "narration": "Mount Everest is the tallest mountain on Earth. But here is the surprising part. It is not finished. Measurements show the highest peak on the planet is still slowly rising."
+    },
+    {
+      "source": "pixabay",
+      "query": "himalaya mountains",
+      "highlight_text": "CONTINENTS COLLIDE",
+      "narration": "To understand why, we need to go back tens of millions of years. The Himalaya exists because two huge pieces of Earth's crust, the Indian plate and the Eurasian plate, crashed into each other."
+    },
+    {
+      "source": "nasa",
+      "query": "Himalaya from space",
+      "highlight_text": "40-50 MILLION YEARS",
+      "narration": "According to the United States Geological Survey, India began colliding with Asia roughly forty to fifty million years ago. Neither landmass would sink easily, so the crust crumpled and was pushed upward."
+    },
+    {
+      "source": "pixabay",
+      "query": "rock layers cliff",
+      "highlight_text": "CRUMPLED CRUST",
+      "narration": "Think of two rugs being pushed together across a floor. The edges fold and pile up. Over millions of years, that slow squeeze stacked rock into the highest mountains on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "snowy peaks",
+      "highlight_text": "STILL PUSHING",
+      "narration": "And the collision has never stopped. India is still moving north into Asia, only a few centimeters a year, and that steady push keeps forcing the Himalaya upward."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountain summit snow",
+      "highlight_text": "8,848.86 METERS",
+      "narration": "So how tall is Everest today? In December twenty twenty, China and Nepal jointly announced a new official height of eight thousand eight hundred forty eight point eight six meters, including the snow cap."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountaineers climbing",
+      "highlight_text": "SURVEYORS ON TOP",
+      "narration": "Getting that number was not easy. Survey teams from both countries climbed to the summit, in twenty nineteen and twenty twenty, carrying satellite navigation receivers and other instruments."
+    },
+    {
+      "source": "pixabay",
+      "query": "snowy mountain ridge",
+      "highlight_text": "ABOUT 2 MM A YEAR",
+      "narration": "Long term measurements from GPS stations in the region show that Everest and its neighbors are rising by roughly two millimeters a year. That is slow, but over thousands of years it adds up."
+    },
+    {
+      "source": "pixabay",
+      "query": "landslide rocks",
+      "highlight_text": "EROSION FIGHTS BACK",
+      "narration": "At the same time, wind, ice, rain and rivers are wearing the mountains down. The height we measure is the result of a constant battle between uplift and erosion."
+    },
+    {
+      "source": "pixabay",
+      "query": "river gorge",
+      "highlight_text": "A RIVER CLUE",
+      "narration": "In twenty twenty four, a study led by researchers in China and at University College London suggested a surprising helper. A river system about seventy five kilometers from Everest may be lifting it."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountain river valley",
+      "highlight_text": "RIVER PIRACY",
+      "narration": "The team proposes that around eighty nine thousand years ago, the Arun river was captured by another river network, the Kosi. Geologists call this kind of event river piracy."
+    },
+    {
+      "source": "pixabay",
+      "query": "canyon river aerial",
+      "highlight_text": "A DEEP GORGE",
+      "narration": "After that merger, the combined river gained more erosive power. It began carving out a large gorge, washing away enormous amounts of rock and soil from the region near Everest."
+    },
+    {
+      "source": "pixabay",
+      "query": "boat floating water",
+      "highlight_text": "ISOSTATIC REBOUND",
+      "narration": "Here is the key idea. Earth's crust floats on the hotter, softer mantle below. When a lot of weight is removed, the crust slowly rises, a bit like a boat bobbing up when cargo is unloaded."
+    },
+    {
+      "source": "pixabay",
+      "query": "himalayan peaks clouds",
+      "highlight_text": "15-50 METERS EXTRA",
+      "narration": "The researchers estimate this isostatic rebound has added roughly fifteen to fifty meters to Everest's height. Neighboring Lhotse and Makalu are likely lifted too."
+    },
+    {
+      "source": "pixabay",
+      "query": "mountain landscape sunrise",
+      "highlight_text": "ONE STUDY",
+      "narration": "It is important to remember this comes from one study using computer models of river erosion. It is a promising explanation, and other scientists will keep testing it with new data."
+    },
+    {
+      "source": "pixabay",
+      "query": "prayer flags mountains",
+      "highlight_text": "STILL RISING",
+      "narration": "So is Mount Everest still growing? Yes. The slow collision of India and Asia keeps pushing it up, erosion keeps wearing it down, and a distant river may be giving it a little extra lift."
+    }
+  ]
+}

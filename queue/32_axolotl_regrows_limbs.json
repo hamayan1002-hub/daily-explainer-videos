@@ -1,0 +1,127 @@
+{
+  "video_id": "axolotl_regrows_limbs",
+  "title": "The Axolotl Can Regrow Its Legs, Spinal Cord and Even Heart Tissue",
+  "description": "Lose a leg, grow a new one. For the axolotl, a smiling salamander from Mexico, that is just normal life. How does it rebuild body parts without scars, and why is it vanishing from the wild?\n\nIn this video we look at the axolotl's astonishing regeneration of limbs, spinal cord, heart tissue and even parts of the brain, the blastema of cells that makes it possible, why axolotls stay young looking for life, their giant genome, and the canals of Mexico City where the last wild ones live.\n\nFacts are based on publicly available information from National Geographic, the Marine Biological Laboratory, the IUCN Red List and peer-reviewed research.",
+  "tags": [
+    "axolotl",
+    "regeneration",
+    "salamander",
+    "amphibians",
+    "neoteny",
+    "xochimilco",
+    "mexico city",
+    "endangered species",
+    "animal facts",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl",
+    "https://www.mbl.edu/news/axolotl-can-regrow-lost-leg-piece-its-heart-parts-its-spinal-cord-and-even-sections-its-brain-no-scarring-space-daily",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895312/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279788/",
+    "https://pubmed.ncbi.nlm.nih.gov/29777689/",
+    "https://frontiersin.org/articles/10.3389/fendo.2023.1208182/full",
+    "https://daily.jstor.org/the-race-to-save-the-axolotl/",
+    "https://www.livescience.com/axolotl-facts.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "axolotl",
+      "highlight_text": "REGROWS ITS LEGS",
+      "narration": "Imagine losing a leg, and some time later a brand new one has grown back, complete with bones, muscles and nerves. For one small salamander from Mexico, that is real life."
+    },
+    {
+      "source": "pixabay",
+      "query": "salamander",
+      "highlight_text": "MEET THE AXOLOTL",
+      "narration": "Meet the axolotl. It grows up to about thirty centimeters long, has a wide, smiling face and a crown of feathery gills, and in the wild it can live ten to fifteen years."
+    },
+    {
+      "source": "pixabay",
+      "query": "aquarium fish tank",
+      "highlight_text": "LIMBS, SPINE, HEART",
+      "narration": "Its real superpower is regeneration. An axolotl can regrow lost limbs, its spinal cord, parts of its heart and even parts of its brain, usually without leaving a permanent scar."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope laboratory",
+      "highlight_text": "THE BLASTEMA",
+      "narration": "After an injury, cells near the wound gather into a bud of tissue called a blastema. These cells multiply and then turn into all the different tissues the missing part needs."
+    },
+    {
+      "source": "pixabay",
+      "query": "cells microscope",
+      "highlight_text": "REBUILT, NOT PATCHED",
+      "narration": "Step by step, the blastema rebuilds the limb from the shoulder side outward to the fingertips. The result is not a lumpy patch, but a working copy of the original."
+    },
+    {
+      "source": "pixabay",
+      "query": "doctor hospital",
+      "highlight_text": "HUMANS JUST SCAR",
+      "narration": "Humans can heal skin and even regrow parts of the liver, but a lost arm stays lost. That is why medical researchers study axolotls so closely."
+    },
+    {
+      "source": "pixabay",
+      "query": "dna",
+      "highlight_text": "10x HUMAN GENOME",
+      "narration": "Their genetic code is enormous. The axolotl genome holds about thirty two billion base pairs, roughly ten times as many as ours, which made it a huge challenge to read."
+    },
+    {
+      "source": "pixabay",
+      "query": "tadpole",
+      "highlight_text": "FOREVER YOUNG",
+      "narration": "Axolotls are also strange in another way. Most salamanders start life in water and later change into land animals. Axolotls usually never make that change."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater plants",
+      "highlight_text": "NEOTENY",
+      "narration": "Scientists call this neoteny. Axolotls keep juvenile features like their external gills and tail fins their whole lives, yet they become adults and can breed at about one year old."
+    },
+    {
+      "source": "pixabay",
+      "query": "pond water",
+      "highlight_text": "HORMONE SWITCH",
+      "narration": "The reason seems to be a hormone signal that never fully switches on. In the lab, giving axolotls thyroid hormone can trigger the change, and they lose their gills."
+    },
+    {
+      "source": "pixabay",
+      "query": "mexico city",
+      "highlight_text": "ONLY IN MEXICO CITY",
+      "narration": "Axolotls once lived in several high altitude lakes around what is now Mexico City. Today, wild ones survive only in the remaining canals and wetlands of Xochimilco and Chalco, on the city's southern edge."
+    },
+    {
+      "source": "pixabay",
+      "query": "canal boats",
+      "highlight_text": "CRITICALLY ENDANGERED",
+      "narration": "And they are in serious trouble. The IUCN lists the axolotl as critically endangered, with an estimated fifty to one thousand adults left in the wild, and the number is still falling."
+    },
+    {
+      "source": "pixabay",
+      "query": "polluted water",
+      "highlight_text": "POLLUTION + INVADERS",
+      "narration": "Growing cities, pollution from farms and industry, and introduced fish like tilapia, which eat young axolotls and compete for food, have all pushed the species toward the edge."
+    },
+    {
+      "source": "pixabay",
+      "query": "wetland",
+      "highlight_text": "SAVING THE CANALS",
+      "narration": "Conservation groups and local farmers are working to protect clean water refuges in the canals, but so far they have not been able to reverse the decline."
+    },
+    {
+      "source": "pixabay",
+      "query": "aquarium",
+      "highlight_text": "COMMON IN AQUARIUMS",
+      "narration": "Ironically, axolotls are common in laboratories and home aquariums around the world. The species is safe in glass tanks, while its only natural home slowly disappears."
+    },
+    {
+      "source": "pixabay",
+      "query": "lake reflection",
+      "highlight_text": "A LIVING MIRACLE",
+      "narration": "So yes, the axolotl really can regrow legs, spinal cord and heart tissue. Learning its secrets could one day help medicine, if we can keep it alive in the wild."
+    }
+  ]
+}

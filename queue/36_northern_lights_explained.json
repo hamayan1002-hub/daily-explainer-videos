@@ -1,0 +1,126 @@
+{
+  "video_id": "northern_lights_explained",
+  "title": "What Causes the Northern Lights? Solar Wind Meets Glowing Air",
+  "description": "Curtains of green and red light rippling across a polar sky look almost magical. But the northern lights are physics: a stream of particles from the Sun, Earth's magnetic shield, and air that glows when it is hit.\n\nIn this video we follow the solar wind to Earth, see how the magnetosphere funnels particles into rings around the poles, learn why oxygen glows green or red and nitrogen adds blue and purple, find out why big solar storms push auroras toward the equator, and visit auroras on other worlds.\n\nFacts are based on publicly available information from NASA and the NOAA Space Weather Prediction Center.",
+  "tags": [
+    "northern lights",
+    "aurora borealis",
+    "aurora australis",
+    "aurora",
+    "solar wind",
+    "magnetosphere",
+    "space weather",
+    "the sun",
+    "astronomy",
+    "earth science",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/sun/auroras",
+    "https://www.spaceweather.gov/content/aurora-tutorial",
+    "https://science.nasa.gov/sun/what-is-the-solar-wind/",
+    "https://solarscience.msfc.nasa.gov/SolarWind.shtml",
+    "https://www.jpl.nasa.gov/nmp/st5/SCIENCE/solarwind.html",
+    "https://www.nesdis.noaa.gov/news/auroras-natures-light-show-captured-low-earth-orbit",
+    "https://www.nps.gov/articles/aurora.htm"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "northern lights",
+      "highlight_text": "WHAT IS THIS LIGHT?",
+      "narration": "On dark nights near the poles, the sky can suddenly fill with rippling curtains of green, red and purple light. For centuries people wondered what they were. The answer begins ninety three million miles away."
+    },
+    {
+      "source": "nasa",
+      "query": "solar flare",
+      "highlight_text": "THE SOLAR WIND",
+      "narration": "The Sun constantly blows out a stream of charged particles called the solar wind. It typically rushes through space at around four hundred kilometers per second, roughly one million miles per hour."
+    },
+    {
+      "source": "nasa",
+      "query": "coronal mass ejection",
+      "highlight_text": "AS FAST AS 15 HOURS",
+      "narration": "Sometimes the Sun also hurls out huge clouds of plasma called coronal mass ejections. The fastest ones can cross the gap to Earth in as little as about fifteen hours."
+    },
+    {
+      "source": "nasa",
+      "query": "magnetosphere",
+      "highlight_text": "EARTH'S SHIELD",
+      "narration": "Luckily, Earth has a shield. Its magnetic field creates a protective bubble called the magnetosphere, which deflects most of the solar wind around our planet."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth magnetic field",
+      "highlight_text": "FUNNELED TO THE POLES",
+      "narration": "But some energy gets in. Charged particles, mostly electrons, are accelerated along magnetic field lines that curve down toward the north and south magnetic poles."
+    },
+    {
+      "source": "nasa",
+      "query": "aurora from space",
+      "highlight_text": "THE AURORAL OVALS",
+      "narration": "That is why auroras appear in rings centered on each magnetic pole, called the auroral ovals. The southern lights, the aurora australis, are a mirror image of the northern lights, active at the same time."
+    },
+    {
+      "source": "pixabay",
+      "query": "aurora borealis",
+      "highlight_text": "AIR THAT GLOWS",
+      "narration": "Racing in at around one tenth the speed of light, the electrons slam into oxygen and nitrogen in the upper atmosphere, usually starting about one hundred kilometers up. The energized gases then release light."
+    },
+    {
+      "source": "pixabay",
+      "query": "green aurora",
+      "highlight_text": "GREEN = OXYGEN",
+      "narration": "The most common color, pale green, comes from oxygen at roughly one hundred to two hundred kilometers above the ground. It is the classic glow seen in most aurora photos."
+    },
+    {
+      "source": "pixabay",
+      "query": "red aurora",
+      "highlight_text": "RED = HIGH OXYGEN",
+      "narration": "Higher up, oxygen can also glow red. Red light takes oxygen more than two minutes to emit, so it only appears where the air is thin enough that collisions do not interrupt it."
+    },
+    {
+      "source": "pixabay",
+      "query": "purple night sky",
+      "highlight_text": "BLUE & PURPLE = N2",
+      "narration": "Nitrogen adds the other shades. It produces blues and purples, and the pinkish or purplish fringe sometimes seen along the bottom edge of a glowing curtain."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceland night",
+      "highlight_text": "SOLAR STORMS",
+      "narration": "During strong geomagnetic storms, the auroral ovals grow and slide toward the equator. Then auroras can be seen far from the Arctic, from places like the northern United States and Europe."
+    },
+    {
+      "source": "nasa",
+      "query": "sun solar cycle",
+      "highlight_text": "11-YEAR CYCLE",
+      "narration": "Solar activity rises and falls in a cycle of about eleven years. The few years near solar maximum usually bring the most frequent and powerful aurora displays."
+    },
+    {
+      "source": "pixabay",
+      "query": "snow mountains night",
+      "highlight_text": "BEST NEAR MIDNIGHT",
+      "narration": "If you want to see one, go somewhere dark at high latitude. According to American space weather forecasters, auroras are often most active and brightest around midnight, though big storms can light up the whole night."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter aurora",
+      "highlight_text": "JUPITER'S AURORAS",
+      "narration": "Auroras are not just an Earth thing. Jupiter has auroras far brighter and more intense than ours, first captured by Voyager 1 in 1979 and later studied by Hubble and Juno."
+    },
+    {
+      "source": "nasa",
+      "query": "Saturn aurora",
+      "highlight_text": "SATURN, MARS & MORE",
+      "narration": "Saturn has them too, and NASA's Maven spacecraft has spotted auroras on Mars. Auroras have also been found on Venus and even on Jupiter's moon Ganymede."
+    },
+    {
+      "source": "pixabay",
+      "query": "aurora timelapse",
+      "highlight_text": "SUN + SHIELD + AIR",
+      "narration": "So what causes the northern lights? Particles from the Sun, steered by Earth's magnetic field into our upper atmosphere, where oxygen and nitrogen glow green, red and purple. A light show powered by a star."
+    }
+  ]
+}

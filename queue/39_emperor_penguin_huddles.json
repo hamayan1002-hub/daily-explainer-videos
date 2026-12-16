@@ -1,0 +1,128 @@
+{
+  "video_id": "emperor_penguin_huddles",
+  "title": "How Emperor Penguins Survive Antarctic Winter: The Huddle",
+  "description": "In the middle of the Antarctic winter, in darkness, blizzards and temperatures below minus forty, thousands of emperor penguin fathers stand on the sea ice balancing an egg on their feet. How do they survive months without eating?\n\nIn this video we look at the emperor penguin's upside down breeding season, the two month incubation on the males' feet, the four month fast that can cost them nearly half their body weight, and the huddle: a crowd that keeps warm by moving in slow, coordinated waves so every bird gets a turn in the middle.\n\nFacts are based on publicly available information from the Australian Antarctic Division, National Geographic, PLoS ONE, the Journal of Experimental Biology and other peer-reviewed research.",
+  "tags": [
+    "emperor penguin",
+    "penguins",
+    "antarctica",
+    "huddle",
+    "animal behavior",
+    "winter survival",
+    "birds",
+    "wildlife",
+    "animal facts",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+    "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+    "https://www.antarctica.gov.au/news/2011/penguin-huddle-makes-waves/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106014",
+    "https://www.nationalgeographic.com/animals/article/110615-antarctica-emperor-penguins-huddle-vin-video",
+    "https://www.uwa.edu.au/study/-/media/faculties/science/docs/emperor-penguin.pdf",
+    "https://arxiv.org/abs/q-bio/0701051",
+    "https://www.sciencenews.org/blog/wild-things/single-penguin-can-break-huddle",
+    "https://www.nationalgeographic.com/magazine/article/as-ice-melts-emperor-penguins-march-toward-extinction-feature"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "emperor penguin",
+      "highlight_text": "WINTER PARENTS",
+      "narration": "Most animals raise their young when the weather is kind. Emperor penguins do the opposite. They breed in the depths of the Antarctic winter, in darkness, blizzards and brutal cold."
+    },
+    {
+      "source": "pixabay",
+      "query": "antarctica",
+      "highlight_text": "ONLY WINTER BREEDERS",
+      "narration": "According to the Australian Antarctic Division, emperors are the only animals that breed during the Antarctic winter. They are also the largest of the world's eighteen penguin species."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea ice",
+      "highlight_text": "UP TO 40 KG",
+      "narration": "Around April, as the sea ice thickens, adults gather at their colonies on the ice. At the start of the breeding season, a well fed adult can weigh up to about forty kilograms."
+    },
+    {
+      "source": "pixabay",
+      "query": "penguin egg",
+      "highlight_text": "ONE EGG",
+      "narration": "Each female lays a single egg. Then comes a delicate handover. She passes the egg to her partner, and in late May or early June she heads out to sea to feed."
+    },
+    {
+      "source": "pixabay",
+      "query": "penguin colony",
+      "highlight_text": "EGG ON HIS FEET",
+      "narration": "The male balances the egg on top of his feet, tucked under a warm fold of skin called the brood pouch. If the egg touches the ice for long, the chick inside will die."
+    },
+    {
+      "source": "pixabay",
+      "query": "blizzard",
+      "highlight_text": "38°C VS BELOW -35°C",
+      "narration": "Inside the pouch, the egg is kept at about thirty eight degrees Celsius, while the air outside can drop below minus thirty five degrees, and blizzards can reach two hundred kilometers per hour."
+    },
+    {
+      "source": "pixabay",
+      "query": "polar night",
+      "highlight_text": "65-75 DAYS",
+      "narration": "He keeps this up for roughly two months. Incubation lasts about sixty five to seventy five days, and through all of it the male does not eat a single meal."
+    },
+    {
+      "source": "pixabay",
+      "query": "snow storm",
+      "highlight_text": "4-MONTH FAST",
+      "narration": "Counting the courtship weeks before, males fast for about four months. By the time the females return, they have lost nearly half their body weight, living on stored fat."
+    },
+    {
+      "source": "pixabay",
+      "query": "penguins group",
+      "highlight_text": "THE HUDDLE",
+      "narration": "Their secret weapon is the huddle. Thousands of males press tightly together, backs to the wind, sometimes packing about twenty penguins into a single square meter."
+    },
+    {
+      "source": "pixabay",
+      "query": "penguins walking",
+      "highlight_text": "UP TO 50% LESS HEAT LOSS",
+      "narration": "Huddling can cut each bird's heat loss by as much as half. Deep inside a tight huddle, the temperature can climb above twenty degrees Celsius, even when it is far below zero outside."
+    },
+    {
+      "source": "pixabay",
+      "query": "ice landscape",
+      "highlight_text": "WHO GETS THE MIDDLE?",
+      "narration": "But that creates a problem. The birds in the center are cozy, while those on the edge take the full force of the wind. So how do they share the warmth?"
+    },
+    {
+      "source": "pixabay",
+      "query": "penguin",
+      "highlight_text": "WAVES EVERY 30-60 SEC",
+      "narration": "In 2011, scientists filmed a huddle with time lapse cameras. Every thirty to sixty seconds, the penguins took tiny steps of just five to ten centimeters together, sending a wave through the crowd."
+    },
+    {
+      "source": "pixabay",
+      "query": "glacier",
+      "highlight_text": "SLOW ROTATION",
+      "narration": "Over time, these small coordinated moves reshape the whole huddle, so birds slowly shift between the cold edge and the warm center. Huddles also break up and reform within hours."
+    },
+    {
+      "source": "pixabay",
+      "query": "iceberg",
+      "highlight_text": "A MOVING CROWD",
+      "narration": "The whole group can drift too. During a two day blizzard, a huddle can creep as much as two hundred meters across the ice while the males keep their eggs safe."
+    },
+    {
+      "source": "pixabay",
+      "query": "penguin chick",
+      "highlight_text": "JULY: MOM RETURNS",
+      "narration": "Around July, the females come back from the sea full of food, around the time the chicks hatch. The exhausted fathers can finally hand over and head to the ocean to eat."
+    },
+    {
+      "source": "pixabay",
+      "query": "snow penguins",
+      "highlight_text": "TEAMWORK VS WINTER",
+      "narration": "So how do emperor penguins survive the Antarctic winter? Thick fat, a warm brood pouch and months of patience, plus a slow moving huddle that shares the warmth, one tiny step at a time."
+    }
+  ]
+}

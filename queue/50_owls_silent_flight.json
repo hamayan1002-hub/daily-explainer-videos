@@ -1,0 +1,120 @@
+{
+  "video_id": "owls_silent_flight",
+  "title": "How Do Owls Fly in Silence? The Secrets of a Stealth Wing",
+  "description": "Most birds make a whooshing sound when they flap. An owl can glide right past you and you may never hear it. How do its wings stay so quiet?\n\nIn this video we look at the comb-like serrations on an owl's leading edge, the soft fringes and velvety surface of its feathers, why big wings and slow flight help, how barn owls use lopsided ears and a dish-shaped face to hunt by sound in total darkness, and how owl feathers inspired quieter bullet trains in Japan.\n\nFacts are based on publicly available information from the National Audubon Society, Stanford University, peer-reviewed research in hearing science and Japan for Sustainability.",
+  "tags": [
+    "owls",
+    "silent flight",
+    "barn owl",
+    "owl feathers",
+    "biomimicry",
+    "owl hearing",
+    "birds of prey",
+    "animal facts",
+    "birds",
+    "nature",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.audubon.org/magazine/silent-flight-of-owls-explained",
+    "https://web.stanford.edu/group/stanfordbirds/text/essays/How_Owls_Hunt.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948474",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4774958",
+    "https://www.americanscientist.org/node/2084",
+    "https://www.japanfs.org/en/news/archives/news_id027795.html",
+    "https://trellis.net/article/how-one-engineers-birdwatching-made-japans-bullet-train-better"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "owl flying",
+      "highlight_text": "SILENT WINGS",
+      "narration": "Most birds make a whooshing sound when they flap their wings. But an owl can swoop right past you, and you may not hear a thing. How does a bird fly in near silence?"
+    },
+    {
+      "source": "pixabay",
+      "query": "pigeons flying",
+      "highlight_text": "WHERE NOISE COMES FROM",
+      "narration": "Much of the noise of flight comes from turbulence, messy swirls of air that form as a wing slices through the air and as air spills off its edges."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl wings",
+      "highlight_text": "3 FEATHER SECRETS",
+      "narration": "Owls tackle that noise with three special feather features, first described by researchers in the twentieth century. Each one deals with the air in a different way."
+    },
+    {
+      "source": "pixabay",
+      "query": "feather macro",
+      "highlight_text": "1: A COMB EDGE",
+      "narration": "First, the front edge of the outer wing feathers is lined with tiny comb like serrations. They break up the turbulent air that would normally create a swooshing sound."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl feathers",
+      "highlight_text": "2: VELVET SURFACE",
+      "narration": "Second, the feathers have a soft, velvety texture on top. It helps dampen the smaller streams of air that are still left after the serrations have done their work."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl wing",
+      "highlight_text": "3: SOFT FRINGES",
+      "narration": "Third, the back edge of the wing ends in a soft, ragged fringe. Instead of a sharp edge where air crashes together, the fringe lets the airflow blend more gently, cutting noise further."
+    },
+    {
+      "source": "pixabay",
+      "query": "barn owl",
+      "highlight_text": "ABOUT 2 MPH",
+      "narration": "Big wings help too. Owls have large wings for their body weight, so they can glide with little flapping and fly very slowly. A barn owl can fly at about two miles per hour."
+    },
+    {
+      "source": "pixabay",
+      "query": "mouse grass",
+      "highlight_text": "STEALTH ATTACK",
+      "narration": "Why be silent? One idea is stealth. A mouse or vole has sharp hearing, and a quiet approach gives it less warning before the owl's talons strike."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl night",
+      "highlight_text": "HEARING WHILE FLYING",
+      "narration": "Another idea is that silence lets the owl hear its prey. A noisy wing would drown out the tiny rustle of a mouse. Research suggests both reasons matter, depending on the owl."
+    },
+    {
+      "source": "pixabay",
+      "query": "eagle owl",
+      "highlight_text": "NOT ALL OWLS",
+      "narration": "In fact, not every owl is equally quiet. A study comparing about seventy species found that some, such as the tawny fish owl, have little or no comb on their feathers at all."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl face",
+      "highlight_text": "A SATELLITE DISH FACE",
+      "narration": "Barn owls take hearing to the extreme. Their flat, heart shaped face, called a facial disc, works like a satellite dish, channeling sounds toward the ears hidden beneath the feathers."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl portrait",
+      "highlight_text": "LOPSIDED EARS",
+      "narration": "Even stranger, a barn owl's ear openings are not level. One sits higher than the other. Sounds from above seem slightly louder in the higher ear, helping the owl judge height as well as direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "dark forest",
+      "highlight_text": "HUNTING IN TOTAL DARK",
+      "narration": "Experiments with barn owls in completely dark rooms showed they could locate and catch mice using hearing alone. Barn owls share these lopsided ears with owls from at least eight other groups."
+    },
+    {
+      "source": "pixabay",
+      "query": "bullet train",
+      "highlight_text": "OWL INSPIRED TRAINS",
+      "narration": "Engineers have borrowed the trick. In Japan, a bird watching engineer studied owl feathers and helped add serrations to the overhead power collector of the five hundred series bullet train to reduce noise."
+    },
+    {
+      "source": "pixabay",
+      "query": "owl tree",
+      "highlight_text": "BUILT FOR STEALTH",
+      "narration": "So how do owls fly in silence? Comb edged feathers, velvety surfaces and soft fringes calm the air, while big wings allow slow, quiet flight. The result is a hunter you hear only when it is too late."
+    }
+  ]
+}

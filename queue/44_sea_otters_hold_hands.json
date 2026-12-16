@@ -1,0 +1,131 @@
+{
+  "video_id": "sea_otters_hold_hands",
+  "title": "Do Sea Otters Really Hold Hands? The Truth About Otter Rafts",
+  "description": "Videos of sea otters floating paw in paw have made them internet stars. But how do wild otters really stay together and stay warm in cold ocean water?\n\nIn this video we look at otter rafts and kelp anchors, the densest fur of any animal, why sea otters have no blubber, their huge appetites, the loose skin pockets where they keep a favorite rock, how they use stones as tools, and why these small predators are a keystone species that helps protect kelp forests.\n\nFacts are based on publicly available information from NOAA, the U.S. Geological Survey, the U.S. National Park Service, the Alaska Department of Fish and Game, the Seattle Aquarium, Aquarium of the Pacific and National Geographic.",
+  "tags": [
+    "sea otters",
+    "otters holding hands",
+    "otter raft",
+    "densest fur",
+    "kelp forest",
+    "keystone species",
+    "animal tool use",
+    "marine mammals",
+    "animal facts",
+    "ocean",
+    "wildlife",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.adfg.alaska.gov/index.cfm?adfg=viewing.marinemammals&species=seaotter",
+    "https://www.nps.gov/olym/learn/nature/sea-otter.htm",
+    "https://www.usgs.gov/news/featured-story/slowly-swimming-towards-recovery-californias-sea-otter-numbers-holding-steady",
+    "https://montereybay.noaa.gov/sitechar/mamm4.html",
+    "https://oceantoday.noaa.gov/seaotteranatomy",
+    "https://www.seattleaquarium.org/stories/the-densest-fur-of-any-animal-on-earth-all-about-sea-otters/",
+    "https://www.guinnessworldrecords.com/world-records/77983-densest-fur",
+    "https://home.nps.gov/subjects/islandofthebluedolphins/sea-otter.htm",
+    "https://www.kqed.org/science/25908/the-fantastic-fur-of-sea-otters",
+    "https://aquariumofpacific.org/reportcard/info/southern_sea_otter",
+    "https://www.nationalgeographic.com/animals/article/sea-otters-archaeology-tool-use-california"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "sea otter",
+      "highlight_text": "HOLDING HANDS?",
+      "narration": "Sea otters are famous online for floating on their backs, sometimes paw in paw, so they do not drift apart while they nap. It is adorable. But is that really how wild otters stay together?"
+    },
+    {
+      "source": "pixabay",
+      "query": "otters floating",
+      "highlight_text": "A RAFT OF OTTERS",
+      "narration": "Resting sea otters gather in groups called rafts. A raft can hold anywhere from about ten to a hundred animals, often floating side by side on their backs."
+    },
+    {
+      "source": "pixabay",
+      "query": "kelp",
+      "highlight_text": "KELP ANCHORS",
+      "narration": "Paw holding does happen, but wild otters have a more common trick. They wrap strands of kelp around their bodies, anchoring themselves so they stay put on the waves while they sleep."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter pup",
+      "highlight_text": "PUP IN A KELP WRAP",
+      "narration": "Mothers do the same for their babies. A sea otter mom may wrap her pup in kelp at the surface, so it does not float away while she dives for food."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter fur",
+      "highlight_text": "UP TO 1M HAIRS/INCH²",
+      "narration": "Staying warm is the bigger challenge. Sea otters have the densest fur of any animal, somewhere between half a million and a million hairs in every square inch of skin."
+    },
+    {
+      "source": "pixabay",
+      "query": "cold ocean waves",
+      "highlight_text": "ZERO BLUBBER",
+      "narration": "That fur matters because sea otters are the only marine mammal with no blubber. Whales and seals rely on thick layers of fat, but otters rely on fur and a high metabolism."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter swimming",
+      "highlight_text": "A BUBBLE BLANKET",
+      "narration": "Their fur has two layers. Long guard hairs protect a dense underfur that traps a layer of air, so the skin underneath stays dry even in cold ocean water."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter water",
+      "highlight_text": "ENDLESS GROOMING",
+      "narration": "Keeping that air layer working takes effort. Otters spend hours each day grooming, rubbing air bubbles and natural oils into their fur. If oil from a spill coats the fur, it stops insulating."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea otter crab",
+      "highlight_text": "25% OF BODY WEIGHT",
+      "narration": "Burning that much energy makes them hungry. A sea otter eats about a quarter of its body weight every day, diving for crabs, clams, mussels and sea urchins."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea otter floating",
+      "highlight_text": "BUILT IN POCKETS",
+      "narration": "They even have pockets. Under each forearm is a baggy fold of loose skin, where an otter stores food gathered on a dive, and often a favorite rock."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter shell",
+      "highlight_text": "ROCK HAMMER",
+      "narration": "That rock is a tool. Floating on its back, an otter can rest a stone on its chest and pound shellfish against it until the shell cracks. Some also smash mussels on rocks along the shore."
+    },
+    {
+      "source": "pixabay",
+      "query": "beach stones",
+      "highlight_text": "RIGHT HANDED OTTERS?",
+      "narration": "Scientists study worn stones and broken shells left behind by otters. At one California site, cracks on the same side of the mussel shells suggested most of those otters favored their right side."
+    },
+    {
+      "source": "pixabay",
+      "query": "sea urchin",
+      "highlight_text": "URCHIN HUNTERS",
+      "narration": "One of their favorite foods is the sea urchin. Urchins graze on kelp, and when nothing keeps their numbers in check, they can mow down entire underwater forests."
+    },
+    {
+      "source": "pixabay",
+      "query": "kelp forest",
+      "highlight_text": "KEYSTONE SPECIES",
+      "narration": "By eating urchins, sea otters help kelp forests survive. That makes them a keystone species, an animal whose role is so important that the whole ecosystem changes without it."
+    },
+    {
+      "source": "pixabay",
+      "query": "fish underwater",
+      "highlight_text": "FORESTS FULL OF LIFE",
+      "narration": "Without otters, some areas turn into bare urchin barrens with little kelp. With otters, the kelp can grow back, creating shelter for fish and many other ocean creatures."
+    },
+    {
+      "source": "pixabay",
+      "query": "otter",
+      "highlight_text": "KELP, FUR AND ROCKS",
+      "narration": "So do sea otters hold hands? Sometimes, but kelp is their usual anchor. And behind that cute raft is an animal with record breaking fur, built in pockets, stone tools and a forest to protect."
+    }
+  ]
+}

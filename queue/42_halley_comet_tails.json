@@ -1,0 +1,128 @@
+{
+  "video_id": "halley_comet_tails",
+  "title": "Why Comets Have Two Tails, and When Halley's Comet Returns",
+  "description": "A comet's tail does not stream out behind it like smoke from a car. It points away from the Sun, and most bright comets actually have two tails.\n\nIn this video we look at what comets are made of, how sunlight and the solar wind shape a dust tail and an ion tail, the story of Halley's Comet and its roughly 76-year orbit, the daring 1986 flyby by the European spacecraft Giotto, and what to expect when Halley comes back in 2061.\n\nFacts are based on publicly available information from NASA, ESA, NASA's National Space Science Data Center and the University of California, Berkeley.",
+  "tags": [
+    "halley's comet",
+    "comets",
+    "comet tails",
+    "ion tail",
+    "dust tail",
+    "giotto",
+    "solar wind",
+    "space facts",
+    "astronomy",
+    "solar system",
+    "2061",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/solar-system/comets/",
+    "https://science.nasa.gov/solar-system/comets/1p-halley/",
+    "https://www.nasa.gov/solar-system/new-insights-on-comet-tails-are-blowing-in-the-solar-wind",
+    "https://www.esa.int/ESA_Multimedia/Images/2002/12/Structure_of_a_comet",
+    "https://cse.ssl.berkeley.edu/SegwayEd/lessons/cometstale/com2_b.html",
+    "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/ESA_remembers_the_night_of_the_comet",
+    "https://nssdc.gsfc.nasa.gov/planetary/giotto.html",
+    "https://www.space.com/19878-halleys-comet.html"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "comet tail",
+      "highlight_text": "TAILS POINT AWAY",
+      "narration": "You might expect a comet's tail to trail behind it, like smoke from a speeding car. In fact, a comet's tail points away from the Sun, and most bright comets have two."
+    },
+    {
+      "source": "nasa",
+      "query": "comet",
+      "highlight_text": "COSMIC SNOWBALLS",
+      "narration": "Comets are cosmic snowballs of frozen gases, rock and dust left over from the birth of the solar system. Their solid core, the nucleus, is often about the size of a small town."
+    },
+    {
+      "source": "nasa",
+      "query": "Kuiper Belt",
+      "highlight_text": "BILLIONS OF COMETS",
+      "narration": "Scientists think there are likely billions of comets, stored far out in the Kuiper Belt beyond Neptune and in the even more distant Oort Cloud."
+    },
+    {
+      "source": "nasa",
+      "query": "comet ISON",
+      "highlight_text": "BIGGER THAN PLANETS",
+      "narration": "When a comet's orbit brings it close to the Sun, it heats up. Ice turns to gas, releasing dust, and the comet grows a glowing head that can be larger than most planets."
+    },
+    {
+      "source": "nasa",
+      "query": "comet dust tail",
+      "highlight_text": "TAIL 1: DUST",
+      "narration": "Sunlight pushes that dust away, forming the first tail. The dust tail often looks white or yellowish, and it curves gently, because the dust drifts behind along the comet's path."
+    },
+    {
+      "source": "nasa",
+      "query": "solar wind",
+      "highlight_text": "TAIL 2: IONS",
+      "narration": "The second tail is made of electrically charged gas. The solar wind, a constant flow of charged particles from the Sun, sweeps this ion tail straight outward, almost directly away from the Sun."
+    },
+    {
+      "source": "nasa",
+      "query": "comet Hale-Bopp",
+      "highlight_text": "MILLIONS OF MILES",
+      "narration": "These tails can stretch for millions of miles. And because they point away from the Sun, a comet heading back out into space actually travels tail first."
+    },
+    {
+      "source": "nasa",
+      "query": "Halley",
+      "highlight_text": "HALLEY'S COMET",
+      "narration": "The most famous comet of all is Halley's Comet. It loops around the Sun on a long, stretched orbit, returning on average every 76 years, though one trip can take anywhere from about 74 to 79."
+    },
+    {
+      "source": "pixabay",
+      "query": "quill pen",
+      "highlight_text": "PREDICTED FOR 1758",
+      "narration": "It is named after English astronomer Edmond Halley, who realized that comets seen in earlier centuries were the same object coming back. He predicted it would return in 1758. It did."
+    },
+    {
+      "source": "nasa",
+      "query": "comet Halley",
+      "highlight_text": "1986 VISIT",
+      "narration": "Halley last swung through the inner solar system in 1986, reaching its closest point to the Sun that February. This time, humanity sent a fleet of spacecraft to meet it."
+    },
+    {
+      "source": "nasa",
+      "query": "Rosetta comet",
+      "highlight_text": "WITHIN 600 KM",
+      "narration": "Two Soviet Vega probes and two Japanese probes made the trip. The boldest was the European Space Agency's Giotto, which swept to within about 600 kilometers of the nucleus in March 1986."
+    },
+    {
+      "source": "nasa",
+      "query": "comet 67P",
+      "highlight_text": "68 KM PER SECOND",
+      "narration": "It was a dangerous ride. Dust struck the spacecraft at about 68 kilometers per second, knocking it into a wobble and destroying its camera. But Giotto survived."
+    },
+    {
+      "source": "nasa",
+      "query": "comet nucleus",
+      "highlight_text": "DARKER THAN COAL",
+      "narration": "Its images gave us our first close look at Halley's nucleus, a lumpy body about 15 kilometers long. It was darker than coal, reflecting only about four percent of the light hitting it."
+    },
+    {
+      "source": "pixabay",
+      "query": "meteor shower",
+      "highlight_text": "HALLEY'S METEORS",
+      "narration": "You can still catch pieces of Halley today. Dust it left behind along its orbit causes two meteor showers, the Eta Aquarids in May and the Orionids in October."
+    },
+    {
+      "source": "pixabay",
+      "query": "starry night sky",
+      "highlight_text": "BACK IN 2061",
+      "narration": "Halley's Comet will return in 2061. Next time, it should be on the same side of the Sun as Earth, so it is expected to look much brighter than in 1986."
+    },
+    {
+      "source": "nasa",
+      "query": "comet Sun",
+      "highlight_text": "PUSHED BY THE SUN",
+      "narration": "So why do comets have two tails? Sunlight pushes dust into a curving tail, while the solar wind blows charged gas straight away from the Sun. Look up in 2061 and see for yourself."
+    }
+  ]
+}

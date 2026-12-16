@@ -1,0 +1,128 @@
+{
+  "video_id": "why_leap_years_exist",
+  "title": "Why Do Leap Years Exist? The Missing Quarter Day Explained",
+  "description": "Every four years February gets an extra day, yet the year 1900 skipped it and 2000 did not. Why does our calendar need these strange corrections at all?\n\nIn this video we follow the leftover quarter day in Earth's year: how Julius Caesar's reform created the 445 day year of confusion, why the Julian calendar slowly drifted ten days, how Pope Gregory the Thirteenth deleted ten dates in 1582 and added the century rule, and how accurate today's calendar really is.\n\nFacts are based on publicly available information from the U.S. Naval Observatory, the Royal Observatory of Belgium, Smithsonian Magazine, History Today and other published sources.",
+  "tags": [
+    "leap year",
+    "leap day",
+    "february 29",
+    "gregorian calendar",
+    "julian calendar",
+    "julius caesar",
+    "calendar history",
+    "astronomy",
+    "earth orbit",
+    "science facts",
+    "history facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://aa.usno.navy.mil/faq/leap_years",
+    "https://www.smithsonianmag.com/smart-news/happy-leap-day-brought-to-you-by-Julius-Caesar-180958242/",
+    "https://robinfo.oma.be/en/astro-info/calendar/the-roman-and-julian-calendars/",
+    "https://www.iflscience.com/at-445-days-46-bce-was-the-longest-year-in-history-77439",
+    "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+    "https://cas.wsu.edu/?p=12778",
+    "https://www.historytoday.com/archive/gregorian-calendar-adopted-england",
+    "https://timeanddate.com/calendar/julian-gregorian-switch.html",
+    "https://en.wikipedia.org/wiki/Gregorian_calendar"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "calendar",
+      "highlight_text": "FEBRUARY 29?",
+      "narration": "Every four years, February gets one extra day. But why do we need it at all? And why did the year 1900 skip its leap day, while the year 2000 kept it?"
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from space",
+      "highlight_text": "365.2422 DAYS",
+      "narration": "The answer is that Earth does not circle the Sun in a neat number of days. The year of the seasons, from one spring equinox to the next, lasts about 365.2422 days."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunrise timelapse",
+      "highlight_text": "ALMOST 6 HOURS EXTRA",
+      "narration": "That leftover is almost six hours, nearly a quarter of a day. If a calendar simply ignores it, the dates slowly slide away from the seasons, by roughly one day every four years."
+    },
+    {
+      "source": "pixabay",
+      "query": "snow forest",
+      "highlight_text": "24 DAYS PER CENTURY",
+      "narration": "After a single century, that drift would add up to about twenty four days. Leave it alone for several centuries, and the summer months would eventually arrive in the middle of winter."
+    },
+    {
+      "source": "pixabay",
+      "query": "roman ruins",
+      "highlight_text": "ROME'S CALENDAR MESS",
+      "narration": "Ancient Rome had exactly this kind of problem. Its calendar had fallen so far out of step that Julius Caesar, advised by the Alexandrian astronomer Sosigenes, ordered a major reform."
+    },
+    {
+      "source": "pixabay",
+      "query": "colosseum",
+      "highlight_text": "A 445-DAY YEAR",
+      "narration": "To pull the dates back in line with the seasons, the year we now call 46 BC was stretched to 445 days. It became known as the year of confusion."
+    },
+    {
+      "source": "pixabay",
+      "query": "roman statue",
+      "highlight_text": "+1 DAY EVERY 4 YEARS",
+      "narration": "The new Julian calendar came with a simple rule: add one extra day every fourth year. That made the average calendar year exactly 365 and a quarter days long."
+    },
+    {
+      "source": "pixabay",
+      "query": "hourglass",
+      "highlight_text": "11 MINUTES TOO LONG",
+      "narration": "But a quarter day is slightly too much. The Julian year overshoots the real one by about eleven minutes, which sounds tiny, but adds up to over three quarters of a day per century."
+    },
+    {
+      "source": "pixabay",
+      "query": "church interior",
+      "highlight_text": "10 DAYS OFF",
+      "narration": "By the fifteen hundreds, the calendar had drifted about ten days. That worried the Church, because the date of Easter is tied to the spring equinox."
+    },
+    {
+      "source": "pixabay",
+      "query": "old book",
+      "highlight_text": "OCT 4 TO OCT 15, 1582",
+      "narration": "In 1582, Pope Gregory the Thirteenth introduced a fix. To jump back into step, October 4 was followed directly by October 15. Ten dates simply vanished from the calendar."
+    },
+    {
+      "source": "pixabay",
+      "query": "pocket watch",
+      "highlight_text": "THE CENTURY RULE",
+      "narration": "Gregory also tweaked the leap year rule. Years divisible by four are still leap years, except century years, which only get a leap day if they are divisible by 400."
+    },
+    {
+      "source": "pixabay",
+      "query": "fireworks",
+      "highlight_text": "1900 NO, 2000 YES",
+      "narration": "So 1700, 1800 and 1900 were not leap years, but 1600 and 2000 were. The next century year to lose its leap day will be 2100."
+    },
+    {
+      "source": "pixabay",
+      "query": "clock",
+      "highlight_text": "365.2425 DAYS",
+      "narration": "Skipping three leap days every four hundred years gives an average year of 365.2425 days. That is within about half a minute of the real length of the seasonal year."
+    },
+    {
+      "source": "pixabay",
+      "query": "london",
+      "highlight_text": "11 DAYS SKIPPED",
+      "narration": "Not everyone switched at once. Britain and its American colonies only adopted the new calendar in 1752. By then they were eleven days behind, so September 2 was followed by September 14."
+    },
+    {
+      "source": "pixabay",
+      "query": "spring flowers",
+      "highlight_text": "1 DAY IN ~3,300 YEARS",
+      "narration": "Today's calendar is still not perfect. According to the U.S. Naval Observatory, it drifts a full day out of step with the seasons only after about three thousand three hundred years."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset sky",
+      "highlight_text": "SEASONS ON SCHEDULE",
+      "narration": "So leap years exist because Earth takes almost a quarter of a day longer than 365 days to circle the Sun. One extra day every four years, minus three every four centuries, keeps our seasons on schedule."
+    }
+  ]
+}

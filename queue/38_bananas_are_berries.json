@@ -1,0 +1,131 @@
+{
+  "video_id": "bananas_are_berries",
+  "title": "Bananas Are Berries but Strawberries Are Not: Botany Explained",
+  "description": "In the kitchen, a strawberry is obviously a berry and a banana obviously is not. In botany, it is the other way around. Who decides, and why?\n\nIn this video we look at the botanical definition of a berry, why bananas, tomatoes, grapes and avocados qualify, why strawberries and raspberries do not, what those tiny black specks inside a banana really are, why the banana plant is not a tree, and why almost every export banana is a genetic clone of the same variety.\n\nFacts are based on publicly available information from the Food and Agriculture Organization of the United Nations, the University of California Riverside, Michigan State University Extension, San Diego State University, ProMusa and peer-reviewed research.",
+  "tags": [
+    "bananas",
+    "berries",
+    "botany",
+    "strawberries",
+    "fruit facts",
+    "plant science",
+    "cavendish banana",
+    "panama disease",
+    "food science",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://avocado.ucr.edu/what-kind-fruit-avocado",
+    "https://www.canr.msu.edu/news/plant-science-at-the-dinner-table-avocados",
+    "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+    "https://plants.sdsu.edu/plantsystematics/morph/fruits/achenecetum.html",
+    "https://www.ebsco.com/research-starters/anatomy-and-physiology/fruit-structure-and-types",
+    "https://ohioplants.org/fruits-false/",
+    "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/caribbeantr4/03HistoryImpact.pdf",
+    "https://openknowledge.fao.org/handle/20.500.14283/br126e",
+    "https://www.promusa.org/Tropical+race+4+-+TR4",
+    "https://www.science.org/doi/10.1126/science.365.6450.207",
+    "https://en.wikipedia.org/wiki/Banana",
+    "https://en.wikipedia.org/wiki/Cavendish_banana"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "bananas",
+      "highlight_text": "BANANA = BERRY?",
+      "narration": "Here is a fruit fact that sounds like a joke. To a botanist, a banana is a berry. A strawberry, on the other hand, is not a berry at all."
+    },
+    {
+      "source": "pixabay",
+      "query": "fruit market",
+      "highlight_text": "KITCHEN VS BOTANY",
+      "narration": "The confusion comes from two different languages. In the kitchen, berry just means a small, sweet fruit. In botany, the word has a strict definition based on how the fruit develops from the flower."
+    },
+    {
+      "source": "pixabay",
+      "query": "flower macro",
+      "highlight_text": "ONE FLOWER, ONE OVARY",
+      "narration": "Botanically, a berry is a fleshy fruit that grows from a single ovary of a single flower, usually with seeds buried inside the flesh rather than inside one hard stone."
+    },
+    {
+      "source": "pixabay",
+      "query": "sliced fruit",
+      "highlight_text": "3 SOFT LAYERS",
+      "narration": "The wall of that ovary becomes the fruit's flesh. In a true berry, this wall typically develops into three soft layers all the way around the seeds."
+    },
+    {
+      "source": "pixabay",
+      "query": "peeled banana",
+      "highlight_text": "BANANA: BERRY",
+      "narration": "A banana fits perfectly. It forms from one ovary in one flower, and the whole soft inside is fruit wall surrounding the seeds. Wait, seeds? We will come back to that."
+    },
+    {
+      "source": "pixabay",
+      "query": "tomatoes",
+      "highlight_text": "TOMATO & GRAPE TOO",
+      "narration": "By the same rules, tomatoes and grapes are berries too. So is the avocado, which botanists describe as a single seeded berry, even though many people assume its big pit makes it something else."
+    },
+    {
+      "source": "pixabay",
+      "query": "strawberries",
+      "highlight_text": "STRAWBERRY: NOT",
+      "narration": "Now the strawberry. Its sweet red flesh does not come from an ovary at all. It grows from the swollen base of the flower that holds the flower parts, called the receptacle."
+    },
+    {
+      "source": "pixabay",
+      "query": "strawberry close up",
+      "highlight_text": "~200 TINY FRUITS",
+      "narration": "Those little seeds on the outside are actually tiny dry fruits called achenes, each holding one seed. A single strawberry can carry around two hundred of them."
+    },
+    {
+      "source": "pixabay",
+      "query": "raspberries",
+      "highlight_text": "RASPBERRY: NOT",
+      "narration": "Raspberries fail too. One flower has many separate ovaries, and each becomes a tiny juicy bead called a drupelet. Together they form an aggregate fruit, not a berry."
+    },
+    {
+      "source": "pixabay",
+      "query": "banana tree",
+      "highlight_text": "NOT EVEN A TREE",
+      "narration": "Bananas have another surprise. The banana plant is not a tree. Its trunk is a false stem made of tightly wrapped leaf bases with no wood, making it one of the largest herbaceous plants."
+    },
+    {
+      "source": "pixabay",
+      "query": "banana slices",
+      "highlight_text": "THE BLACK SPECKS",
+      "narration": "And the seeds? Wild bananas are packed with hard seeds. Our sweet bananas are sterile, and those tiny black specks in the middle are just leftover remnants of seeds that never developed."
+    },
+    {
+      "source": "pixabay",
+      "query": "banana plantation",
+      "highlight_text": "GROWN AS CLONES",
+      "narration": "Since they cannot grow from seed, bananas are grown from shoots and cuttings. That means every plant of a variety is a genetic clone of the others."
+    },
+    {
+      "source": "pixabay",
+      "query": "green bananas",
+      "highlight_text": "~99% OF EXPORTS",
+      "narration": "One variety, the Cavendish, makes up close to half of all bananas grown worldwide and roughly ninety nine percent of the bananas exported to wealthy countries. That is a lot of identical plants."
+    },
+    {
+      "source": "pixabay",
+      "query": "banana leaves",
+      "highlight_text": "GROS MICHEL'S FALL",
+      "narration": "We have seen this risk before. The export trade once relied on a variety called Gros Michel, until a soil fungus causing Panama disease devastated plantations in the twentieth century."
+    },
+    {
+      "source": "pixabay",
+      "query": "banana bunch",
+      "highlight_text": "THE TR4 THREAT",
+      "narration": "The Cavendish resisted that strain and saved the trade. But a newer strain, Tropical Race 4, can kill Cavendish plants, and in 2019 it was confirmed in Colombia, its first report in Latin America."
+    },
+    {
+      "source": "pixabay",
+      "query": "fruit basket",
+      "highlight_text": "BERRY SURPRISING",
+      "narration": "So bananas are berries because each one grows from a single ovary of a single flower, while strawberries and raspberries do not. And the bananas we eat are seedless clones that need our protection."
+    }
+  ]
+}

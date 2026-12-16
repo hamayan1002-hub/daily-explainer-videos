@@ -1,0 +1,125 @@
+{
+  "video_id": "sloths_slow_life",
+  "title": "Why Are Sloths So Slow? The Surprising Science of Slow Living",
+  "description": "Sloths are famous for doing almost nothing, very slowly. But their lazy reputation hides one of the cleverest energy-saving strategies in the animal world.\n\nIn this video we look at the sloth's low-calorie diet and slow metabolism, the algae and moths that live in its fur, its risky weekly trip to the ground to go to the bathroom, how it hangs upside down with so little effort, and why this slow mover is surprisingly good in water.\n\nFacts are based on publicly available information from the Smithsonian's National Zoo, National Geographic, the University of Wisconsin-Madison and peer-reviewed research in Biology Letters.",
+  "tags": [
+    "sloths",
+    "why are sloths slow",
+    "sloth facts",
+    "sloth moths",
+    "rainforest animals",
+    "metabolism",
+    "animal facts",
+    "wildlife",
+    "biology",
+    "costa rica",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.nationalzoo.si.edu/node/11358",
+    "https://www.nationalgeographic.com/animals/article/sloth-poop-moth-relationship",
+    "https://news.cals.wisc.edu/?p=22212",
+    "https://wcs.org/get-involved/updates/international-sloth-day-5-fun-facts",
+    "https://www.nationalgeographic.com/science/article/to-breathe-upside-down-sloths-tape-organs-to-their-ribs",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4013704"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "sloth",
+      "highlight_text": "WHY SO SLOW?",
+      "narration": "Sloths are famous for doing almost everything slowly. They creep along branches, chew slowly and nap for much of the day. But this is not laziness. It is a brilliant survival strategy."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainforest canopy",
+      "highlight_text": "A LEAFY DIET",
+      "narration": "It starts with food. Sloths live in the treetops of Central and South American rainforests and eat mostly leaves, a diet that is low in calories and hard to digest."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth leaves",
+      "highlight_text": "40-45% METABOLISM",
+      "narration": "To live on so little energy, sloths run their bodies at a very low speed. Their metabolic rate is only about 40 to 45 percent of what is typical for a mammal their size."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth face",
+      "highlight_text": "15 HOURS OF SLEEP",
+      "narration": "Moving slowly saves energy, and so does resting. According to the Smithsonian's National Zoo, sloths sleep about 15 hours a day, often curled up high in the branches."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth hanging",
+      "highlight_text": "BUILT TO HANG",
+      "narration": "Sloths spend most of their lives hanging upside down. Long, curved claws, around three to four inches long, hook over branches, letting them dangle without much effort."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth tree",
+      "highlight_text": "ORGANS TAPED TO RIBS",
+      "narration": "A 2014 study found another trick in three toed sloths. Their stomach and liver are anchored to their lower ribs, so these heavy organs do not press on the lungs when the sloth hangs upside down."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth climbing",
+      "highlight_text": "EASIER BREATHING",
+      "narration": "Without those anchors, a hanging sloth would have to work harder with every breath. The researchers estimated the adhesions could cut its energy use while upside down by as much as about thirteen percent."
+    },
+    {
+      "source": "pixabay",
+      "query": "green moss",
+      "highlight_text": "A GREEN COAT",
+      "narration": "Their fur is unusual too. Algae grow in tiny grooves in sloth hair, giving many sloths a greenish tint that helps camouflage them from birds of prey."
+    },
+    {
+      "source": "pixabay",
+      "query": "night moth",
+      "highlight_text": "UP TO 120 MOTHS",
+      "narration": "That fur is also home to moths. Sloth moths live in the coat, and researchers have counted as many as 120 of them on a single sloth."
+    },
+    {
+      "source": "pixabay",
+      "query": "jungle floor",
+      "highlight_text": "ONCE A WEEK",
+      "narration": "Then there is the bathroom. Because digestion takes so long, a sloth climbs down from its tree only about once a week to go to the toilet on the ground."
+    },
+    {
+      "source": "pixabay",
+      "query": "jaguar",
+      "highlight_text": "A DANGEROUS TRIP",
+      "narration": "The trip is risky. In one study in Costa Rica, more than half of the sloth deaths researchers recorded happened during these trips to the forest floor, where predators can strike."
+    },
+    {
+      "source": "pixabay",
+      "query": "tropical forest",
+      "highlight_text": "WHY RISK IT?",
+      "narration": "So why not just go from the treetops? For three toed sloths, one idea involves the moths. Female moths lay their eggs in the sloth's dung, and the young moths later fly up to find a sloth."
+    },
+    {
+      "source": "pixabay",
+      "query": "moss close up",
+      "highlight_text": "A TINY ECOSYSTEM",
+      "narration": "Back in the fur, moths add nitrogen, which helps the algae grow. Researchers have found algae in sloth stomachs, so sloths may eat it as a snack. The whole partnership is still being studied."
+    },
+    {
+      "source": "pixabay",
+      "query": "jungle river",
+      "highlight_text": "SURPRISE SWIMMERS",
+      "narration": "Here is another surprise. These slow movers are strong swimmers. When they need to cross rivers, sloths paddle through the water using a doggy paddle stroke."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth mother",
+      "highlight_text": "TWO TOES OR THREE",
+      "narration": "There are two main groups, two toed and three toed sloths, named for the claws on their front feet. Both groups have three toes on their back feet."
+    },
+    {
+      "source": "pixabay",
+      "query": "sloth portrait",
+      "highlight_text": "SLOW ON PURPOSE",
+      "narration": "So why are sloths so slow? A low energy leafy diet forces them to save every calorie. By moving slowly, sleeping a lot and hanging with little effort, they thrive in the rainforest canopy."
+    }
+  ]
+}

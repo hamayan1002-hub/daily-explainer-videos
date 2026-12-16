@@ -1,0 +1,129 @@
+{
+  "video_id": "how_fireflies_glow",
+  "title": "How Do Fireflies Glow? Cold Light, Secret Codes and a Deadly Trick",
+  "description": "On a warm summer night, fireflies turn a dark field into a light show. But how does a small beetle make light without burning itself, and what are all those flashes actually saying?\n\nIn this video we look at the chemistry of firefly light, why it is called cold light, how flash patterns work as courtship codes, the famous synchronous fireflies of Great Smoky Mountains National Park, and the femme fatale fireflies of the genus Photuris that copy other species' signals to lure and eat them.\n\nFacts are based on publicly available information from the National Park Service, Cornell University, Scientific American, National Geographic, the National Wildlife Federation, Smithsonian Magazine and peer-reviewed research in PNAS.",
+  "tags": [
+    "fireflies",
+    "lightning bugs",
+    "bioluminescence",
+    "insects",
+    "beetles",
+    "synchronous fireflies",
+    "great smoky mountains",
+    "animal facts",
+    "biology",
+    "chemistry",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.scientificamerican.com/article/how-and-why-do-fireflies/",
+    "https://www.nationalgeographic.com/animals/article/150724-fireflies-glow-bugs-summer-nation-science",
+    "https://www.nwf.org/Magazines/National-Wildlife/2022/April-May/Animals/Fireflies",
+    "https://www.smithsonianmag.com/science-nature/your-branch-or-mine-76203532/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10815995/",
+    "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+    "https://www.nps.gov/grsm/learn/nature/firefly-flash-patterns.htm",
+    "https://news.cornell.edu/node/277896",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC23257",
+    "https://theconversation.com/why-some-fireflies-become-femme-fatales-in-their-race-for-survival-91252"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "firefly insect",
+      "highlight_text": "LIVING LIGHTS",
+      "narration": "On a warm summer evening, tiny lights begin to blink across fields and forests. Fireflies are making their own light. But how does a small insect glow, and what are those flashes saying?"
+    },
+    {
+      "source": "pixabay",
+      "query": "beetle",
+      "highlight_text": "NOT FLIES: BEETLES",
+      "narration": "First, a surprise. Fireflies are not flies at all. They are beetles, and scientists have described more than two thousand species around the world, with new ones still being found."
+    },
+    {
+      "source": "pixabay",
+      "query": "firefly night",
+      "highlight_text": "A LANTERN BELLY",
+      "narration": "Their light comes from special light organs, usually near the tip of the abdomen. Inside, a chemical reaction turns stored chemical energy directly into light."
+    },
+    {
+      "source": "pixabay",
+      "query": "glowing light dark",
+      "highlight_text": "LUCIFERIN + OXYGEN",
+      "narration": "The key ingredients are a molecule called luciferin and an enzyme called luciferase. With the help of oxygen, magnesium and the cell's energy molecule, called ATP, luciferase makes luciferin react."
+    },
+    {
+      "source": "pixabay",
+      "query": "light bulb",
+      "highlight_text": "AN EXCITED MOLECULE",
+      "narration": "That reaction leaves the luciferin in an excited, high energy state. When it settles back down, it releases that extra energy as a tiny burst of visible light."
+    },
+    {
+      "source": "pixabay",
+      "query": "candle flame",
+      "highlight_text": "COLD LIGHT",
+      "narration": "Here is the amazing part. A traditional light bulb wastes most of its energy as heat. A firefly's reaction is so efficient that most of the energy becomes light, with very little lost as heat."
+    },
+    {
+      "source": "pixabay",
+      "query": "night meadow",
+      "highlight_text": "NO BURNS",
+      "narration": "That is why scientists call it cold light. And it is a good thing. If a firefly's light organ got as hot as an old light bulb, the insect would not survive."
+    },
+    {
+      "source": "pixabay",
+      "query": "summer night forest",
+      "highlight_text": "ON-OFF SWITCH",
+      "narration": "Fireflies can switch their light on and off by controlling the oxygen that reaches the light organ. Scientists think a gas called nitric oxide plays a role in letting oxygen through."
+    },
+    {
+      "source": "pixabay",
+      "query": "dusk field",
+      "highlight_text": "A FLASHING CODE",
+      "narration": "So why flash? Mostly, it is about finding a mate. In many species, males fly around flashing a pattern unique to their species, while females watch from perches on the ground or in plants."
+    },
+    {
+      "source": "pixabay",
+      "query": "grass night",
+      "highlight_text": "SHE ANSWERS",
+      "narration": "When a female sees the right pattern, she flashes back, often after a precise delay. The male homes in, and the two keep signaling until they meet. It is courtship by light."
+    },
+    {
+      "source": "pixabay",
+      "query": "smoky mountains",
+      "highlight_text": "IN PERFECT SYNC",
+      "narration": "Some fireflies take this to another level. In Great Smoky Mountains National Park in the United States, a species called Photinus carolinus flashes in sync, with whole groups blinking together."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest night stars",
+      "highlight_text": "5-8 FLASHES, THEN DARK",
+      "narration": "According to the National Park Service, males flash five to eight times, then the forest goes dark for about eight to ten seconds. Then the pattern starts again across the hillside."
+    },
+    {
+      "source": "pixabay",
+      "query": "spider web",
+      "highlight_text": "THE FEMME FATALE",
+      "narration": "But not every flash is a love letter. Females of the firefly genus Photuris have learned to copy the answering flashes of females from another genus, called Photinus."
+    },
+    {
+      "source": "pixabay",
+      "query": "insect macro",
+      "highlight_text": "A DEADLY LURE",
+      "narration": "A male Photinus sees what looks like an interested female and flies down to meet her. Instead, the Photuris female grabs him and eats him. Scientists nicknamed these predators femme fatale fireflies."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird branch",
+      "highlight_text": "STOLEN DEFENSES",
+      "narration": "She gains more than a meal. Photinus males carry defensive chemicals called lucibufagins that taste bad to predators. By eating them, the Photuris female gains that protection, and spiders tend to reject her."
+    },
+    {
+      "source": "pixabay",
+      "query": "fireflies",
+      "highlight_text": "LIGHT WITH A MESSAGE",
+      "narration": "So how do fireflies glow? Luciferin, luciferase and oxygen create an efficient cold light. And they use it to talk, to flirt, to synchronize, and sometimes even to trick their prey."
+    }
+  ]
+}

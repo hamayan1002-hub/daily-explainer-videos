@@ -1,0 +1,125 @@
+{
+  "video_id": "elephants_hear_with_feet",
+  "title": "Elephants Can Listen With Their Feet. Here's How It Works",
+  "description": "Elephants are famous for their enormous ears. But scientists have found that they may also listen through the ground, picking up rumbles from other elephants with their feet and trunks.\n\nIn this video we look at the deep infrasound rumbles elephants make, how those calls send vibrations through the ground, the moment in Namibia that sparked Caitlin O'Connell-Rodwell's research, the experiments showing wild elephants react to seismic alarm calls, and the sensitive structures in their feet that may make it possible.\n\nFacts are based on publicly available information from Stanford University, the Cornell Elephant Listening Project, the National Wildlife Federation and Physics World.",
+  "tags": [
+    "elephants",
+    "elephant communication",
+    "infrasound",
+    "seismic communication",
+    "animal senses",
+    "african elephants",
+    "etosha",
+    "animal facts",
+    "wildlife",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+    "https://www.nwf.org/Magazines/National-Wildlife/2005/Secret-Sounds-of-Elephants",
+    "https://physicsworld.com/a/elephants-turn-to-seismic-communication/",
+    "https://physicsworld.com/a/elephant-rumbles-travel-more-than-6-km-through-the-ground/",
+    "https://www.birds.cornell.edu/ccb/elephant-listening-project/sound",
+    "https://web.stanford.edu/group/biox/grant/r2_iip_klemperer.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "elephant herd",
+      "highlight_text": "LISTENING WITH FEET?",
+      "narration": "Elephants have the biggest ears of any land animal. But scientists have discovered they may also listen in a far stranger way, by feeling the ground beneath their feet."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant walking",
+      "highlight_text": "DEEP RUMBLES",
+      "narration": "It starts with their voices. Besides trumpeting, elephants make deep rumbles. The lowest part of these calls is infrasound, below about 20 hertz, too low for most humans to hear."
+    },
+    {
+      "source": "pixabay",
+      "query": "african savanna",
+      "highlight_text": "MILES THROUGH THE AIR",
+      "narration": "Low sounds travel far. Under ideal conditions, elephant rumbles can carry through the air for several kilometers, letting family groups keep in touch across the open savanna."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant mud",
+      "highlight_text": "THE GROUND SHAKES TOO",
+      "narration": "But a big animal making a powerful, low sound also shakes the earth. Some of that energy travels through the ground as tiny seismic waves, a bit like a miniature earthquake."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephants waterhole",
+      "highlight_text": "NAMIBIA, 1992",
+      "narration": "Biologist Caitlin O'Connell-Rodwell noticed something odd in 1992, while watching elephants at a watering hole in Etosha National Park in Namibia. Suddenly, the whole herd froze."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant close up",
+      "highlight_text": "EARS FLAT, TOES DOWN",
+      "narration": "Their ears stayed flat instead of spreading wide to listen. Each elephant leaned forward onto its toes, and some lifted one foot. She began to suspect they were sensing something through the ground."
+    },
+    {
+      "source": "pixabay",
+      "query": "grasshopper",
+      "highlight_text": "INSECT INSPIRATION",
+      "narration": "The idea was not crazy. She had studied tiny insects called planthoppers, which communicate by sending vibrations through plants. Perhaps giant elephants were doing something similar through the soil."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant trunk",
+      "highlight_text": "TRUNK ON THE GROUND",
+      "narration": "Other clues fit. Freezing elephants often press their weight forward, and bulls sometimes rest their trunks on the ground, as if feeling for vibrations through the sensitive skin."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant legs",
+      "highlight_text": "SENSORS IN THE FEET",
+      "narration": "Elephant feet and trunks contain pressure sensitive nerve endings that respond to vibrations. Their toe bones also rest on a fatty pad, which may help channel vibrations into the skeleton."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant skin",
+      "highlight_text": "BONES TO INNER EAR",
+      "narration": "Researchers think vibrations may also travel up through the bones to the inner ear. Elephants have an unusually large middle ear bone, which might make them extra sensitive to these signals."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephant family",
+      "highlight_text": "ABOUT 2 KM UNDERGROUND",
+      "narration": "Working with Stanford geophysicists, her team measured these ground signals. They estimated that seismic waves from elephant calls could travel about two kilometers, and a later study suggested even farther."
+    },
+    {
+      "source": "pixabay",
+      "query": "lion savanna",
+      "highlight_text": "LION ALARM TEST",
+      "narration": "Then came the big test. In Etosha, the team turned recorded elephant alarm calls, warning that lions were near, into vibrations and played them through the ground to elephants at a watering hole."
+    },
+    {
+      "source": "pixabay",
+      "query": "baby elephant",
+      "highlight_text": "THEY KNEW THE CALLER",
+      "narration": "The herd reacted only to alarm calls from familiar Etosha elephants. They froze, bunched together and left early. Similar calls from elephants in Kenya got no clear response."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephants dust",
+      "highlight_text": "CALLER ID",
+      "narration": "That surprised even the researchers. It suggested elephants can not only feel ground vibrations, but may also tell who is calling, a kind of caller identification through the earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "thunderstorm savanna",
+      "highlight_text": "FEELING DISTANT STORMS?",
+      "narration": "Scientists suspect this sense could help in other ways too. Elephants might pick up distant thunder rumbling through the ground, which could guide them toward rain and fresh green plants."
+    },
+    {
+      "source": "pixabay",
+      "query": "elephants sunset",
+      "highlight_text": "EARS AND FEET",
+      "narration": "So can elephants hear with their feet? Research suggests they can feel rumbles through sensitive feet and trunks, giving these giants a hidden channel to share warnings across the landscape."
+    }
+  ]
+}

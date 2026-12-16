@@ -1,0 +1,128 @@
+{
+  "video_id": "crows_are_geniuses",
+  "title": "Are Crows Geniuses? Tool Makers That Never Forget a Face",
+  "description": "Calling someone a bird brain used to be an insult. But crows build their own tools, solve puzzles with several steps and can remember a human face for years.\n\nIn this video we look at New Caledonian crows that shape hooked tools in the wild, a crow puzzle that needed three tools used in the right order, the University of Washington mask experiment that showed wild American crows remembering a threatening face, and research showing that corvid brains pack in a surprising number of neurons.\n\nFacts are based on publicly available information from the University of St Andrews, the University of Edinburgh, the University of Auckland, the University of Washington, Vanderbilt University and peer-reviewed research in PNAS and other journals.",
+  "tags": [
+    "crows",
+    "corvids",
+    "new caledonian crow",
+    "animal intelligence",
+    "bird facts",
+    "animal facts",
+    "tool use",
+    "animal cognition",
+    "biology",
+    "science facts",
+    "birds",
+    "explainer"
+  ],
+  "sources": [
+    "https://news.st-andrews.ac.uk/archive/crafty-crows-know-what-it-takes-to-make-a-good-tool/",
+    "https://biology.ed.ac.uk/news-events/news-2018/complex-tools-help-crows-hunt-more-quickly",
+    "https://www.cbc.ca/news/science/clever-crows-can-use-3-tools-1.935311",
+    "https://www.nationalgeographic.com/science/article/clever-new-caledonian-crows-use-one-tool-to-acquire-another",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6384166",
+    "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+    "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces",
+    "https://pubmed.ncbi.nlm.nih.gov/27298365/",
+    "https://news.vanderbilt.edu/2016/06/13/study-gives-new-meaning-to-the-term-bird-brain/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "crow",
+      "highlight_text": "BIRD BRAIN?",
+      "narration": "Calling someone a bird brain used to be an insult. But crows make their own tools, solve puzzles with several steps, and can remember a human face for years. How smart are they?"
+    },
+    {
+      "source": "pixabay",
+      "query": "tropical island forest",
+      "highlight_text": "NEW CALEDONIA",
+      "narration": "Let's start on New Caledonia, a group of islands in the South Pacific. It is home to the New Caledonian crow, one of the most famous tool users in the animal world."
+    },
+    {
+      "source": "pixabay",
+      "query": "twigs",
+      "highlight_text": "HOOKED TOOLS",
+      "narration": "These crows snap off small forked twigs, strip away leaves and bark, and carefully shape the end into a hook. Then they use that hook to fish insects and grubs out of holes in wood."
+    },
+    {
+      "source": "pixabay",
+      "query": "dead wood bark",
+      "highlight_text": "ONLY HUMANS AND CROWS",
+      "narration": "According to researchers at the University of St Andrews, they are the only animals besides humans known to make hooked tools in the wild."
+    },
+    {
+      "source": "pixabay",
+      "query": "beetle larva",
+      "highlight_text": "UP TO 10X FASTER",
+      "narration": "And the hooks pay off. A study by the Universities of Edinburgh and St Andrews found that, depending on the task, hooked tools were about two to ten times more efficient than plain sticks."
+    },
+    {
+      "source": "pixabay",
+      "query": "puzzle pieces",
+      "highlight_text": "3-STEP PUZZLE",
+      "narration": "In the lab, these crows can solve puzzles in sequence. In a twenty ten study from the University of Auckland, crows faced a challenge with three steps in the right order."
+    },
+    {
+      "source": "pixabay",
+      "query": "string rope",
+      "highlight_text": "TOOL TO GET A TOOL",
+      "narration": "First, a crow pulled up a string to get a short stick. Then it used that short stick to drag a longer stick out of a box. Finally, it used the long stick to reach a piece of meat."
+    },
+    {
+      "source": "pixabay",
+      "query": "raven",
+      "highlight_text": "PLANNING AHEAD",
+      "narration": "All of the crows tested reached the meat, two of them on their very first attempt. Later experiments suggested these birds can even plan several moves ahead while using tools."
+    },
+    {
+      "source": "pixabay",
+      "query": "crow walking grass",
+      "highlight_text": "THEY KNOW YOUR FACE",
+      "narration": "It is not just New Caledonian crows. In two thousand six, researchers at the University of Washington in Seattle began testing whether wild American crows could recognize individual human faces."
+    },
+    {
+      "source": "pixabay",
+      "query": "halloween mask",
+      "highlight_text": "THE CAVEMAN MASK",
+      "narration": "Biologist John Marzluff and his team wore a scary caveman mask while they briefly trapped and banded seven crows on campus. The birds were then released unharmed."
+    },
+    {
+      "source": "pixabay",
+      "query": "university campus trees",
+      "highlight_text": "SCOLDED ON SIGHT",
+      "narration": "Later, whenever someone walked through campus wearing that mask, crows dived and cawed angrily. People wearing a neutral mask were mostly left alone."
+    },
+    {
+      "source": "pixabay",
+      "query": "crows flock",
+      "highlight_text": "47 OF 53 CROWS",
+      "narration": "The grudge spread. On one walk, forty seven of fifty three crows scolded the mask, far more than the seven originally caught. Crows that were never trapped seemed to learn about the danger from others."
+    },
+    {
+      "source": "pixabay",
+      "query": "crow on fence",
+      "highlight_text": "A 17-YEAR GRUDGE",
+      "narration": "The scolding peaked around twenty thirteen, then slowly faded. By twenty twenty three, about seventeen years after the study began, a masked walk finally produced no scolding crows at all."
+    },
+    {
+      "source": "pixabay",
+      "query": "crow close up",
+      "highlight_text": "PACKED WITH NEURONS",
+      "narration": "So what makes this possible? A twenty sixteen study found that songbird and parrot brains hold about twice as many neurons as primate brains of the same mass, with crows among the most densely packed."
+    },
+    {
+      "source": "pixabay",
+      "query": "monkey",
+      "highlight_text": "LIKE A MONKEY BRAIN",
+      "narration": "As a result, corvids and large parrots can have as many neurons in their forebrain as monkeys with much bigger brains. Scientists stress that how those neurons connect also matters."
+    },
+    {
+      "source": "pixabay",
+      "query": "crow sunset",
+      "highlight_text": "SMALL BRAIN, BIG MIND",
+      "narration": "So are crows geniuses? They craft hooked tools, solve multi step puzzles and remember faces for years. Their brains are small, but packed with neurons, making them true problem solvers."
+    }
+  ]
+}

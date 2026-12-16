@@ -1,0 +1,128 @@
+{
+  "video_id": "platypus_strangest_mammal",
+  "title": "Is the Platypus the Strangest Mammal on Earth?",
+  "description": "A duck-like bill, a furry body, webbed feet and eggs. When scientists in Britain first saw a platypus, some suspected it was a fake.\n\nIn this video we look at the first platypus specimen and the hoax suspicions of the late 1790s, what makes monotremes different from every other mammal, the electrical sense packed into the platypus bill, the venomous spurs on males, and the 2020 discovery that platypus fur glows under ultraviolet light.\n\nFacts are based on publicly available information from PBS Nature, WWF-Australia, BBC Science Focus, Science News Explores, the journal Mammalia and ScienceDaily.",
+  "tags": [
+    "platypus",
+    "monotreme",
+    "egg-laying mammal",
+    "electroreception",
+    "venomous mammal",
+    "biofluorescence",
+    "australian animals",
+    "animal facts",
+    "weird animals",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.pbs.org/wnet/nature/group/mammals/platypus",
+    "https://wwf.org.au/blogs/9-interesting-platypus-facts",
+    "https://www.sciencefocus.com/nature/natures-weirdest-platypus",
+    "https://www.irishtimes.com/news/puzzling-over-the-platypus-1.922876",
+    "https://www.snexplores.org/article/platypus-weird-species-monotreme",
+    "https://blog.nature.org/2019/10/07/the-platypus-is-weirder-than-you-ever-imagined/",
+    "https://www.degruyterbrill.com/document/doi/10.1515/mammalia-2020-0027/html",
+    "https://www.sciencedaily.com/releases/2020/10/201029105011.htm",
+    "https://www.nationalgeographic.com/animals/article/glowing-platypus"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "platypus",
+      "highlight_text": "A REAL ANIMAL?",
+      "narration": "It has a bill like a duck, a furry body, webbed feet and a flat tail. It lays eggs, and the males carry venom. The platypus may be the strangest mammal alive."
+    },
+    {
+      "source": "pixabay",
+      "query": "old book",
+      "highlight_text": "SUSPECTED HOAX",
+      "narration": "When a dried platypus skin reached Britain from Australia in the late 1790s, it looked too odd to be true. English zoologist George Shaw wondered whether someone had attached a duck's bill to a furry body."
+    },
+    {
+      "source": "pixabay",
+      "query": "magnifying glass",
+      "highlight_text": "NO STITCHES",
+      "narration": "Shaw examined the specimen closely, looking for stitches. He found none. Around 1799, he published one of the first scientific descriptions of the animal, accepting it as real."
+    },
+    {
+      "source": "pixabay",
+      "query": "eucalyptus forest",
+      "highlight_text": "EASTERN AUSTRALIA",
+      "narration": "The platypus lives only in eastern Australia, including the island of Tasmania. It spends its time in freshwater rivers and streams, diving for small creatures on the bottom."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird eggs",
+      "highlight_text": "A MAMMAL THAT LAYS EGGS",
+      "narration": "The biggest shock was confirmed later. Platypuses lay eggs. They belong to a tiny group called monotremes, the only mammals that lay eggs instead of giving birth to live young."
+    },
+    {
+      "source": "pixabay",
+      "query": "koala",
+      "highlight_text": "ONLY 5 SPECIES",
+      "narration": "Only five monotreme species are alive today, the platypus and four species of spiny echidna. Yet they are still true mammals, with fur and mothers that produce milk for their young."
+    },
+    {
+      "source": "pixabay",
+      "query": "platypus swimming",
+      "highlight_text": "HUNTING BLIND",
+      "narration": "Underwater, the platypus hunts in a remarkable way. It closes its eyes, ears and nostrils as it dives. So how does it find food in murky water?"
+    },
+    {
+      "source": "pixabay",
+      "query": "duck bill",
+      "highlight_text": "AN ELECTRIC BILL",
+      "narration": "The answer is in the bill. It is not hard like a duck's beak, but soft and rubbery, and it is packed with sensors, including receptors that detect electricity."
+    },
+    {
+      "source": "pixabay",
+      "query": "water insect",
+      "highlight_text": "SENSING PREY MUSCLES",
+      "narration": "Every time a shrimp, worm or insect larva moves, its muscles create tiny electrical signals. The platypus picks up those signals, along with touch, to track down prey without seeing it."
+    },
+    {
+      "source": "pixabay",
+      "query": "stream rocks",
+      "highlight_text": "VENOMOUS SPURS",
+      "narration": "Then there is the venom. Adult males have a sharp spur on the ankle of each hind leg, connected to a venom gland. Very few mammals produce venom at all."
+    },
+    {
+      "source": "pixabay",
+      "query": "creek",
+      "highlight_text": "BREEDING SEASON WEAPON",
+      "narration": "Males mainly use their spurs against rival males during the breeding season. A sting can cause severe pain in humans, though there are no recorded human deaths from platypus venom."
+    },
+    {
+      "source": "pixabay",
+      "query": "ultraviolet light",
+      "highlight_text": "IT GLOWS!",
+      "narration": "And in 2020, scientists found one more surprise. When researchers shone ultraviolet light on platypus specimens in museums, the brown fur glowed a blue green color."
+    },
+    {
+      "source": "pixabay",
+      "query": "museum",
+      "highlight_text": "BIOFLUORESCENCE",
+      "narration": "The effect is called biofluorescence. The fur absorbs invisible ultraviolet light and gives it off as visible light. The team reported it as the first known case in an egg laying mammal."
+    },
+    {
+      "source": "pixabay",
+      "query": "night forest",
+      "highlight_text": "WHY GLOW?",
+      "narration": "Nobody knows yet whether the glow has a purpose. Ideas include hiding from predators that see ultraviolet, but the study looked at only a few specimens, so the question remains open."
+    },
+    {
+      "source": "pixabay",
+      "query": "australia wildlife",
+      "highlight_text": "NOT JUST MUSEUMS",
+      "narration": "A separate report later described the same blue green glow in a freshly dead wild platypus found in Australia, so the effect is not limited to old museum specimens."
+    },
+    {
+      "source": "pixabay",
+      "query": "australian bush",
+      "highlight_text": "STRANGE BUT TRUE",
+      "narration": "So is the platypus the strangest mammal? It lays eggs, senses electricity, carries venom and even glows under ultraviolet light. Once mistaken for a hoax, it is completely real."
+    }
+  ]
+}

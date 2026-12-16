@@ -1,0 +1,127 @@
+{
+  "video_id": "how_pearls_form",
+  "title": "How Do Pearls Form? It's Usually Not a Grain of Sand",
+  "description": "A pearl is the only gem made by a living animal. The classic story says it starts with a grain of sand, but the real beginning is usually something else.\n\nIn this video we look at nacre, the shimmering material that builds a pearl layer by layer, why the grain of sand story is mostly a myth, how Kokichi Mikimoto helped launch the cultured pearl industry, the difference between saltwater oyster pearls and freshwater mussel pearls, and why truly natural pearls are so rare today.\n\nFacts are based on publicly available information from the Gemological Institute of America, the National Diet Library of Japan, the International Gem Society and other published research.",
+  "tags": [
+    "pearls",
+    "how pearls form",
+    "nacre",
+    "oysters",
+    "cultured pearls",
+    "mikimoto",
+    "gemstones",
+    "ocean life",
+    "biology",
+    "science facts",
+    "myth busting",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.gia.edu/pearl",
+    "https://www.gia.edu/gia-news-research/differences-between-pearl-types",
+    "https://4cs.gia.edu/en-us/blog/meet-mollusks/",
+    "https://www.gia.edu/gia-news-research/guide-how-gia-analyzes-pearls",
+    "https://www.gia.edu/articles/japanese-cultured-pearls-reading-list",
+    "https://www.ndl.go.jp/portrait/e/datas/396/index.html",
+    "https://www.gemsociety.org/article/how-do-pearls-form/",
+    "https://micro.magnet.fsu.edu/micro/gallery/precious/precious4.html"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "pearl necklace",
+      "highlight_text": "MADE BY AN ANIMAL",
+      "narration": "Most gems are dug out of the ground. Pearls are different. They are made by living animals, inside a shell. So how does a soft creature build one?"
+    },
+    {
+      "source": "pixabay",
+      "query": "scallop shell",
+      "highlight_text": "MOLLUSKS AT WORK",
+      "narration": "Pearls come from mollusks, mainly certain oysters in the sea and mussels in rivers and lakes. The secret lies in a thin layer of tissue called the mantle, which builds the animal's shell."
+    },
+    {
+      "source": "pixabay",
+      "query": "mother of pearl",
+      "highlight_text": "MOTHER OF PEARL",
+      "narration": "The mantle produces a material called nacre, also known as mother of pearl. It is the same rainbow shimmer you can see lining the inside of many shells."
+    },
+    {
+      "source": "pixabay",
+      "query": "crystals macro",
+      "highlight_text": "TINY CRYSTAL BRICKS",
+      "narration": "Nacre is made of microscopic flat crystals of calcium carbonate, called aragonite, glued together by a protein. The crystals are stacked like bricks in a wall, in thin layer after thin layer."
+    },
+    {
+      "source": "pixabay",
+      "query": "sand beach closeup",
+      "highlight_text": "NOT A GRAIN OF SAND",
+      "narration": "Now the famous story says a pearl starts with a grain of sand. But that is mostly a myth. Mollusks are quite good at getting rid of sand, and it rarely ends up at a pearl's center."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater sand",
+      "highlight_text": "A TINY INVADER",
+      "narration": "Instead, natural pearls usually begin with a tiny irritant, often a parasite or another small intruder that gets inside and disturbs the mantle. The animal cannot push it out."
+    },
+    {
+      "source": "pixabay",
+      "query": "pearl earrings",
+      "highlight_text": "LAYER BY LAYER",
+      "narration": "Mantle cells end up surrounding the intruder, forming a little pocket called a pearl sac. That sac coats the irritant with nacre, layer by layer, slowly building a pearl around it."
+    },
+    {
+      "source": "pixabay",
+      "query": "jewelry",
+      "highlight_text": "LIGHT IN THE LAYERS",
+      "narration": "That layered structure is why pearls glow. Light reflects off the surface and also off the concentric layers of nacre inside, giving pearls the deep shine jewelers call luster."
+    },
+    {
+      "source": "pixabay",
+      "query": "ocean waves",
+      "highlight_text": "NATURAL = RARE",
+      "narration": "Natural pearls form entirely by accident, with no help from people. According to the Gemological Institute of America, they are far less common than cultured pearls."
+    },
+    {
+      "source": "pixabay",
+      "query": "japan coast",
+      "highlight_text": "MIKIMOTO, 1893",
+      "narration": "So how do we get so many pearls today? In Japan, Kokichi Mikimoto experimented for years in Ago Bay. In eighteen ninety three, he succeeded in producing cultured pearls, though they were only half round."
+    },
+    {
+      "source": "pixabay",
+      "query": "fishing raft",
+      "highlight_text": "ROUND PEARLS, 1905",
+      "narration": "Mikimoto kept going, and by nineteen oh five he had produced fully round cultured pearls. His success helped launch a global industry of pearl farms."
+    },
+    {
+      "source": "pixabay",
+      "query": "clams",
+      "highlight_text": "A HELPING HAND",
+      "narration": "A cultured pearl forms the same way as a natural one, but people start the process on purpose. A skilled technician inserts a small bead or a piece of mantle tissue into the mollusk."
+    },
+    {
+      "source": "pixabay",
+      "query": "tropical lagoon",
+      "highlight_text": "SALTWATER PEARLS",
+      "narration": "Saltwater pearls come from oysters in the sea. Well known types include akoya pearls from Japan, plus the large South Sea pearls and dark Tahitian pearls grown in warm tropical waters."
+    },
+    {
+      "source": "pixabay",
+      "query": "freshwater lake",
+      "highlight_text": "FRESHWATER PEARLS",
+      "narration": "Freshwater pearls usually come from mussels grown in lakes, rivers and ponds. Many are started with just a piece of tissue instead of a bead, so they can be made almost entirely of nacre."
+    },
+    {
+      "source": "pixabay",
+      "query": "microscope laboratory",
+      "highlight_text": "LOOKING INSIDE",
+      "narration": "Can experts tell the difference? Yes. Gem labs look inside pearls. Natural pearls usually show rings of growth with no solid core, while bead cultured pearls reveal a central bead."
+    },
+    {
+      "source": "pixabay",
+      "query": "seashells beach",
+      "highlight_text": "A PROTECTIVE GEM",
+      "narration": "So how do pearls form? A mollusk walls off an intruder with layer after layer of shimmering nacre. Usually it is not a grain of sand, but every pearl begins as a kind of protective response."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "video_id": "jupiter_great_red_spot",
+  "title": "Jupiter's Great Red Spot: A Storm Bigger Than Earth Is Shrinking",
+  "description": "For nearly two centuries, astronomers have watched a giant red storm swirl on Jupiter. It is wider than our whole planet, yet it is slowly getting smaller. What is going on?\n\nIn this video we look at how big the Great Red Spot is, how long it has been observed, why it may not be the same storm seen in the 1600s, how much it has shrunk since the Voyager flybys, and what NASA's Juno spacecraft discovered about how deep its roots go.\n\nFacts are based on publicly available information from NASA, the Jet Propulsion Laboratory, the Southwest Research Institute, ESA and Hubble, and peer-reviewed research in Science and Geophysical Research Letters.",
+  "tags": [
+    "jupiter",
+    "great red spot",
+    "juno",
+    "nasa",
+    "storms",
+    "planets",
+    "solar system",
+    "astronomy",
+    "space facts",
+    "hubble",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/missions/juno/nasas-juno-probes-the-depths-of-jupiters-great-red-spot/",
+    "https://www.nasa.gov/news-release/nasas-juno-science-results-offer-first-3d-view-of-jupiter-atmosphere/",
+    "https://science.nasa.gov/photojournal/measuring-the-gravity-of-jupiters-great-red-spot/",
+    "https://science.nasa.gov/missions/hubble/jupiters-great-red-spot-getting-taller-as-it-shrinks-nasa-team-finds/",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/",
+    "https://www.jpl.nasa.gov/images/pia23436-a-storm-of-change/",
+    "https://esahubble.org/news/heic1410/",
+    "https://www.missionjuno.swri.edu/jupiter/great-red-spot/",
+    "https://news.agu.org/press-release/jupiters-great-red-spot-reborn-1800s/",
+    "https://science.nasa.gov/jupiter/"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Great Red Spot",
+      "highlight_text": "WIDER THAN EARTH",
+      "narration": "On Jupiter, there is a storm so big that our entire planet could fit inside it. It has been swirling for nearly two centuries, at least. But lately, something strange is happening. It is shrinking."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter",
+      "highlight_text": "THE GREAT RED SPOT",
+      "narration": "This is the Great Red Spot, a giant high pressure storm in Jupiter's southern hemisphere. Jupiter itself is so large that about a thousand Earths could fit inside it."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter storm",
+      "highlight_text": "UP TO 680 KM/H",
+      "narration": "Winds near the edge of the storm race at roughly 430 to 680 kilometers per hour, far faster than the strongest hurricanes on Earth. The center, surprisingly, is relatively calm."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter clouds",
+      "highlight_text": "WATCHED SINCE 1830",
+      "narration": "According to NASA, astronomers have monitored the Great Red Spot since 1830. That makes it one of the longest lasting storms ever observed anywhere in the solar system."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter Hubble",
+      "highlight_text": "THE 1665 MYSTERY",
+      "narration": "In 1665, the astronomer Giovanni Cassini reported a dark spot in a similar place. But a 2024 study argued that Cassini's spot likely faded away, and today's storm probably formed later."
+    },
+    {
+      "source": "nasa",
+      "query": "Voyager Jupiter",
+      "highlight_text": "2 EARTHS WIDE",
+      "narration": "Either way, the storm has changed a lot. In the eighteen hundreds it was well over two Earths wide. When the Voyager probes flew past in 1979, it was about twice Earth's width."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth Blue Marble",
+      "highlight_text": "NOW ~1.3 EARTHS",
+      "narration": "By 2017, it measured about sixteen thousand kilometers across, roughly 1.3 times the width of Earth. Since Voyager, it has lost about one third of its width."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter atmosphere",
+      "highlight_text": "TALLER AS IT SHRINKS",
+      "narration": "Scientists expected the winds to speed up as the storm tightened, like a spinning ice skater pulling in her arms. Instead, a Hubble study found the storm was growing taller."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble Space Telescope",
+      "highlight_text": "DEEPER ORANGE",
+      "narration": "Its color has changed too, becoming more orange since 2014. Researchers are not sure why, but coloring chemicals may be lifted higher, where stronger ultraviolet sunlight darkens them."
+    },
+    {
+      "source": "nasa",
+      "query": "Juno spacecraft",
+      "highlight_text": "ENTER JUNO",
+      "narration": "To look beneath the clouds, NASA sent the Juno spacecraft. It launched in 2011 and arrived at Jupiter on July 4, 2016. A year later, it flew directly over the Great Red Spot."
+    },
+    {
+      "source": "nasa",
+      "query": "JunoCam",
+      "highlight_text": "MICROWAVE VISION",
+      "narration": "Juno carries a microwave instrument that can sense heat from far below the cloud tops. It showed the storm's roots reach about three hundred kilometers down, and are warmer at the base than at the top."
+    },
+    {
+      "source": "nasa",
+      "query": "Deep Space Network",
+      "highlight_text": "WEIGHING A STORM",
+      "narration": "In 2019, Juno made two close passes to measure the storm's gravity. Tiny shifts in its radio signal, tracked from Earth, let scientists estimate the storm could reach about five hundred kilometers deep."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter south pole",
+      "highlight_text": "50 TO 100x OCEAN DEPTH",
+      "narration": "That is fifty to one hundred times deeper than Earth's oceans. Yet compared to Jupiter's enormous size, the storm is actually quite shallow, like a thin pancake spread across the clouds."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter Juno",
+      "highlight_text": "A WOBBLING STORM",
+      "narration": "Hubble keeps surprising us as well. In 2024, astronomers reported that the spot wobbles and changes size slightly over a roughly ninety day cycle, behavior they could not yet explain."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter Cassini",
+      "highlight_text": "WILL IT VANISH?",
+      "narration": "Will the Great Red Spot disappear? Nobody knows. It might shrink until it vanishes, or settle into a smaller, steadier size. Scientists are watching closely to find out."
+    },
+    {
+      "source": "nasa",
+      "query": "Jupiter Voyager 1",
+      "highlight_text": "GIANT, OLD, SHRINKING",
+      "narration": "So Jupiter's Great Red Spot is a storm wider than Earth, watched since 1830 and hundreds of kilometers deep. And for reasons we still do not fully understand, it is slowly getting smaller."
+    }
+  ]
+}

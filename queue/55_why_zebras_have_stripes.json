@@ -1,0 +1,127 @@
+{
+  "video_id": "why_zebras_have_stripes",
+  "title": "Why Do Zebras Have Stripes? The Answer May Be Flies",
+  "description": "Zebra stripes are one of the most famous patterns in nature, yet scientists have argued about their purpose for well over a century. Camouflage? Cooling? Confusing lions? Or something much smaller?\n\nIn this video we look at the main competing ideas, why camouflage does not fit well, the 2019 study by Tim Caro, Martin How and colleagues that watched horse flies around zebras and around horses wearing striped coats, and why the biting fly idea is now a leading explanation, though not the final word. We also look at what each zebra's unique pattern means.\n\nFacts are based on publicly available information from the University of Bristol, UC Davis, PLOS ONE, Nature Communications, the Smithsonian's National Zoo and other peer-reviewed research.",
+  "tags": [
+    "zebras",
+    "zebra stripes",
+    "why zebras have stripes",
+    "animal facts",
+    "horse flies",
+    "evolution",
+    "biology",
+    "wildlife",
+    "africa",
+    "savanna",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://bristol.ac.uk/news/2019/february/zebra-stripes.html",
+    "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+    "https://www.eurekalert.org/news-releases/798118",
+    "https://www.nature.com/articles/ncomms4535/",
+    "https://www.sciencenews.org/blog/wild-things/purpose-zebra-stripes-remains-mystery",
+    "https://nationalzoo.si.edu/animals/hartmanns-mountain-zebra",
+    "https://www.smithsonianeducation.org/families/point_click/activitysheets/si_activity_zebras.pdf",
+    "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "zebra",
+      "highlight_text": "WHY STRIPES?",
+      "narration": "Zebras are some of the most striking animals on Earth. But why would an animal living on open grassland be covered in bold black and white stripes? Scientists have debated it for over a century."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra herd savanna",
+      "highlight_text": "MANY THEORIES",
+      "narration": "There is no shortage of ideas. Over the years, researchers have suggested camouflage, confusing predators, keeping cool, helping zebras recognize each other, and protecting them from biting insects."
+    },
+    {
+      "source": "pixabay",
+      "query": "tall grass savanna",
+      "highlight_text": "CAMOUFLAGE?",
+      "narration": "Camouflage is the oldest idea. But zebras spend most of their time in open habitats, where those bold stripes are hard to miss. Stripes would mainly help hide them in wooded areas."
+    },
+    {
+      "source": "pixabay",
+      "query": "lion",
+      "highlight_text": "CONFUSE THE LIONS?",
+      "narration": "Another idea is that a running herd of striped bodies dazzles predators like lions, making it hard to pick out a single target. It sounds good, but evidence for it has been weak."
+    },
+    {
+      "source": "pixabay",
+      "query": "savanna sunset",
+      "highlight_text": "KEEPING COOL?",
+      "narration": "Some scientists think stripes help zebras stay cool in the hot sun. One study found stripes were bolder in hotter regions, but exactly how stripes might cool an animal has not been clearly shown."
+    },
+    {
+      "source": "pixabay",
+      "query": "horse fly",
+      "highlight_text": "BITING FLIES",
+      "narration": "Then there is a much smaller enemy, biting flies. In Africa, horse flies can spread serious diseases, such as trypanosomiasis and African horse sickness, which can be deadly for zebras and horses."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebras grazing",
+      "highlight_text": "THE 2014 CLUE",
+      "narration": "A twenty fourteen study led by Tim Caro compared striped and unstriped relatives of zebras across Africa. Striping was linked to places where biting flies are most active."
+    },
+    {
+      "source": "pixabay",
+      "query": "horse field",
+      "highlight_text": "ZEBRAS VS HORSES",
+      "narration": "In twenty nineteen, Caro and Martin How, from the University of Bristol and the University of California, Davis, tested this on a farm in England, filming horse flies around zebras and horses."
+    },
+    {
+      "source": "pixabay",
+      "query": "fly insect macro",
+      "highlight_text": "LESS THAN 1/4",
+      "narration": "Flies approached and circled zebras just as often as horses. But they actually landed on zebras less than one quarter as often. Up close, something about the stripes seemed to throw them off."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra close up",
+      "highlight_text": "NO SOFT LANDING",
+      "narration": "The video showed that flies slowed down before landing on horses. Near zebras, they failed to slow down in time and often flew past or bumped into them."
+    },
+    {
+      "source": "pixabay",
+      "query": "horse blanket",
+      "highlight_text": "STRIPED COATS",
+      "narration": "Next came a clever test. Horses wore cloth coats that were black, white, or zebra striped. Flies landed far less often on the striped coats, but just as often on the horses' uncovered heads."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra tail",
+      "highlight_text": "TAIL SWISHING",
+      "narration": "The zebras also fought back harder, swishing their tails and running away more than horses did. Flies that did land on zebras rarely stayed long enough to feed."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebras africa",
+      "highlight_text": "LEADING IDEA",
+      "narration": "Together, these results make the biting fly idea a leading explanation. But it was a small study, on one farm, and some researchers think stripes may have more than one job, including staying cool."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra stripes",
+      "highlight_text": "NO TWO ALIKE",
+      "narration": "Here is another fascinating fact. According to the Smithsonian's National Zoo, no two zebras have exactly the same stripe pattern. Each one is as individual as a human fingerprint."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra foal",
+      "highlight_text": "DARK SKIN BELOW",
+      "narration": "Underneath all that hair, a zebra's skin is dark. So many scientists describe zebras as dark animals with white stripes, rather than white animals with black stripes."
+    },
+    {
+      "source": "pixabay",
+      "query": "zebra walking",
+      "highlight_text": "FLY DEFENSE",
+      "narration": "So why do zebras have stripes? The mystery is not completely solved, but the strongest evidence so far suggests stripes help keep biting flies from landing, which may protect zebras from disease."
+    }
+  ]
+}

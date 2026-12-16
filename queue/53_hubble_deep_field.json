@@ -1,0 +1,124 @@
+{
+  "video_id": "hubble_deep_field",
+  "title": "Hubble Stared at an Empty Patch of Sky. It Found 3,000 Galaxies",
+  "description": "In 1995, astronomers pointed the Hubble Space Telescope at a tiny, seemingly empty patch of sky and kept it there for ten days. Nobody knew for sure what would show up. The result changed how we picture the universe.\n\nIn this video we look at the original Hubble Deep Field, why it was a gamble, the roughly 3,000 galaxies hiding in a speck of darkness, the even deeper Ultra Deep Field and eXtreme Deep Field, and how the James Webb Space Telescope's first deep field pushed the view further still.\n\nFacts are based on publicly available information from NASA, ESA and the Space Telescope Science Institute.",
+  "tags": [
+    "hubble deep field",
+    "hubble space telescope",
+    "james webb space telescope",
+    "galaxies",
+    "astronomy",
+    "space",
+    "universe",
+    "nasa",
+    "ultra deep field",
+    "cosmology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields",
+    "https://science.nasa.gov/asset/hubble/hubble-deep-field-image-unveils-myriad-galaxies-back-to-the-beginning-of-time/",
+    "https://science.nasa.gov/missions/hubble/hubbles-deepest-view-of-the-universe-unveils-bewildering-galaxies-across-billions-of-years",
+    "https://www.esa.int/ESA_Multimedia/Images/2022/07/Webb_s_first_deep_field",
+    "https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_delivers_deepest_image_of_Universe_yet"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "night sky stars",
+      "highlight_text": "AN EMPTY PATCH?",
+      "narration": "What would you see if you stared at a tiny, completely dark patch of sky for ten whole days? In nineteen ninety five, astronomers decided to find out with the Hubble Space Telescope."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble Space Telescope",
+      "highlight_text": "HUBBLE, 1990",
+      "narration": "Hubble was launched in nineteen ninety. Orbiting above the blurring effect of Earth's atmosphere, it could see faint objects far more sharply than telescopes on the ground."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble servicing mission",
+      "highlight_text": "A RISKY BET",
+      "narration": "Robert Williams, then director of the Space Telescope Science Institute, decided to use his own discretionary observing time on an experiment. Some astronomers doubted it would reveal much at all."
+    },
+    {
+      "source": "pixabay",
+      "query": "star constellation",
+      "highlight_text": "NEAR THE BIG DIPPER",
+      "narration": "The team picked a spot near the handle of the Big Dipper, in the constellation Ursa Major. It looked almost empty, with very few nearby stars in the way."
+    },
+    {
+      "source": "pixabay",
+      "query": "full moon",
+      "highlight_text": "A PINHEAD WIDE",
+      "narration": "The patch was tiny. NASA compares it to the size of a pinhead held at arm's length, or about one thirteenth the width of the full Moon."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble observatory orbit",
+      "highlight_text": "342 EXPOSURES",
+      "narration": "From December eighteenth to twenty eighth, nineteen ninety five, Hubble kept returning to that same spot, taking three hundred forty two separate exposures. They were then combined into a single image."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble Deep Field",
+      "highlight_text": "ABOUT 3,000 GALAXIES",
+      "narration": "The result was stunning. The supposedly empty patch was packed with roughly three thousand galaxies. Spirals, blobs and odd shapes, each one a collection of many stars."
+    },
+    {
+      "source": "nasa",
+      "query": "distant galaxies",
+      "highlight_text": "4 BILLION TIMES FAINTER",
+      "narration": "Most of these galaxies are incredibly faint, about four billion times fainter than the human eye can see. Only a long exposure from space could collect enough of their light."
+    },
+    {
+      "source": "pixabay",
+      "query": "galaxy space",
+      "highlight_text": "LOOKING BACK IN TIME",
+      "narration": "Light takes time to travel. So the more distant a galaxy is, the further back in time we see it. The Deep Field was not just a picture of space, but a glimpse of the young universe."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble Ultra Deep Field",
+      "highlight_text": "10,000 GALAXIES",
+      "narration": "Astronomers wanted more. In two thousand four, Hubble released the Ultra Deep Field, a patch in the constellation Fornax. With about a million seconds of exposure, it revealed roughly ten thousand galaxies."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble galaxies",
+      "highlight_text": "13.2 BILLION YEARS",
+      "narration": "Then in twenty twelve came the eXtreme Deep Field, combining ten years of Hubble photos. Some of its galaxies are seen as they were about thirteen point two billion years ago."
+    },
+    {
+      "source": "nasa",
+      "query": "James Webb Space Telescope",
+      "highlight_text": "ENTER WEBB",
+      "narration": "Next came a new giant. The James Webb Space Telescope sees mainly in infrared light, which lets it pick up very distant galaxies whose light has been stretched on its long journey to us."
+    },
+    {
+      "source": "nasa",
+      "query": "Webb deep field",
+      "highlight_text": "A GRAIN OF SAND",
+      "narration": "Webb's first deep field was released on July eleventh, twenty twenty two. It shows a patch of sky about the size of a grain of sand held at arm's length, filled with thousands of galaxies."
+    },
+    {
+      "source": "nasa",
+      "query": "gravitational lensing",
+      "highlight_text": "12.5 HOURS",
+      "narration": "That image took about twelve and a half hours of exposure. A massive galaxy cluster in the foreground acts like a natural magnifying glass, bending and boosting light from galaxies far behind it."
+    },
+    {
+      "source": "pixabay",
+      "query": "milky way",
+      "highlight_text": "EVERY DARK SPECK",
+      "narration": "The lesson is humbling. If a speck of darkness this small hides thousands of galaxies, then the whole sky must contain an enormous number of them, in every direction we look."
+    },
+    {
+      "source": "nasa",
+      "query": "Hubble Legacy Field",
+      "highlight_text": "NOT EMPTY AT ALL",
+      "narration": "So what did Hubble find in that empty patch of sky? About three thousand galaxies. The Deep Field proved that even the darkest corners of the sky are crowded with distant galaxies."
+    }
+  ]
+}

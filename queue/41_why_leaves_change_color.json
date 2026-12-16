@@ -1,0 +1,126 @@
+{
+  "video_id": "why_leaves_change_color",
+  "title": "Why Do Leaves Change Color? The Hidden Pigments of Autumn",
+  "description": "Every autumn, green forests turn gold, orange and red. But many of those colors are not new at all. They were hiding inside the leaves all summer.\n\nIn this video we look at how chlorophyll breaks down as the nights get longer, the yellow and orange carotenoids that were there all along, the red anthocyanins that many trees make fresh in autumn, how sunshine, frost, rain and drought change the show, and why eastern North America is famous for its blazing reds.\n\nFacts are based on publicly available information from NOAA, the University of Wisconsin Extension, Arizona State University, Washington University in St. Louis, Harvard Magazine and PBS.",
+  "tags": [
+    "autumn leaves",
+    "fall colors",
+    "why leaves change color",
+    "chlorophyll",
+    "carotenoids",
+    "anthocyanins",
+    "fall foliage",
+    "trees",
+    "botany",
+    "nature facts",
+    "science facts",
+    "new england",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.noaa.gov/stories/cool-autumn-weather-reveals-nature-s-true-hues",
+    "https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/",
+    "https://askabiologist.asu.edu/questions/why-do-leaves-change-color",
+    "https://www.pbs.org/newshour/science/why-do-leaves-change-color",
+    "https://source.washu.edu/2021/11/why-is-the-north-american-fall-so-red-compared-with-europe/",
+    "https://www.harvardmagazine.com/index%2ephp/2019/09/is-climate-change-ruining-fall"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "autumn forest",
+      "highlight_text": "HIDDEN COLORS",
+      "narration": "Every autumn, whole forests turn from green to gold, orange and red. But many of those colors are not new at all. They were hiding inside the leaves all summer long."
+    },
+    {
+      "source": "pixabay",
+      "query": "green leaves",
+      "highlight_text": "CHLOROPHYLL",
+      "narration": "The green comes from chlorophyll, the pigment leaves use to capture sunlight and make sugar. In summer, leaves hold so much of it that it masks every other color."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunlight through leaves",
+      "highlight_text": "CONSTANT REPAIRS",
+      "narration": "But chlorophyll does not last. Sunlight breaks it down over time, so all summer long a tree has to keep making fresh supplies just to stay green."
+    },
+    {
+      "source": "pixabay",
+      "query": "forest sunset",
+      "highlight_text": "LONGER NIGHTS",
+      "narration": "As autumn arrives, the days get shorter and the nights get longer. Together with cooler temperatures, that changing day length is the signal that tells many trees to start preparing for winter."
+    },
+    {
+      "source": "pixabay",
+      "query": "maple leaf",
+      "highlight_text": "GREEN SHUTS DOWN",
+      "narration": "The tree gradually blocks the flow to and from each leaf and stops replacing its chlorophyll. As the old chlorophyll breaks apart, the green fades and other colors show through."
+    },
+    {
+      "source": "pixabay",
+      "query": "yellow leaves",
+      "highlight_text": "YELLOW WAS ALWAYS THERE",
+      "narration": "First come yellows and oranges from pigments called carotenoids, the same family that colors carrots. They were in the leaf all season. The green was simply hiding them."
+    },
+    {
+      "source": "pixabay",
+      "query": "red leaves",
+      "highlight_text": "REDS ARE MADE NEW",
+      "narration": "Reds and purples are different. They come from pigments called anthocyanins, and many trees only make them in autumn, building them from sugars while the rest of the leaf shuts down."
+    },
+    {
+      "source": "pixabay",
+      "query": "red maple tree",
+      "highlight_text": "A LEAFY SUNSCREEN?",
+      "narration": "Why spend energy coloring a leaf that is about to fall? One leading idea is sunscreen. Red pigments may shade the leaf from bright sunlight while the tree finishes taking it apart."
+    },
+    {
+      "source": "pixabay",
+      "query": "golden autumn",
+      "highlight_text": "SUN = MORE RED",
+      "narration": "That is why weather matters so much. Bright, sunny autumn days keep leaves making sugar and boost red pigment, and leaves in full sun often turn a deeper red than shaded ones."
+    },
+    {
+      "source": "pixabay",
+      "query": "frost leaves",
+      "highlight_text": "COOL, NOT FROZEN",
+      "narration": "Cool nights help too, as long as they stay above freezing. A hard frost can damage leaves before their colors fully develop, and unusually warm weather tends to dull the reds."
+    },
+    {
+      "source": "pixabay",
+      "query": "rain storm trees",
+      "highlight_text": "RAIN AND WIND",
+      "narration": "Storms can end the show early. Strong winds and heavy rain can strip trees bare, and a drought in late summer can make leaves drop before they ever reach full color."
+    },
+    {
+      "source": "pixabay",
+      "query": "autumn lake",
+      "highlight_text": "THE PERFECT RECIPE",
+      "narration": "The best recipe is a growing season with plenty of moisture, followed by a dry, sunny autumn with cool but frost free nights. Then the colors can be at their most brilliant."
+    },
+    {
+      "source": "pixabay",
+      "query": "autumn village",
+      "highlight_text": "ALMOST HALF TURN RED",
+      "narration": "Location matters as well. Eastern North America, especially New England, is famous for blazing reds. Researchers report that almost half of North America's tree and shrub species turn red each fall."
+    },
+    {
+      "source": "pixabay",
+      "query": "autumn park",
+      "highlight_text": "MORE AUTUMN SUN",
+      "narration": "In Europe, a smaller share of trees make those red pigments. One explanation is that eastern North American trees get more autumn sunshine at the same latitude, so sunscreen pigments may be more useful."
+    },
+    {
+      "source": "pixabay",
+      "query": "maple trees",
+      "highlight_text": "MAPLES LEAD THE WAY",
+      "narration": "Maples are the stars of the show. Ecologists note that eastern North American maples tend to show more red than maples from Europe and Asia."
+    },
+    {
+      "source": "pixabay",
+      "query": "falling leaves",
+      "highlight_text": "HIDDEN ALL SUMMER",
+      "narration": "So why do leaves change color? As chlorophyll fades, hidden yellows appear, and many trees add fresh reds. Sunshine, cool nights and the right trees decide how spectacular each autumn will be."
+    }
+  ]
+}

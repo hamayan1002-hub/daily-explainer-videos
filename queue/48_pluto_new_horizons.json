@@ -1,0 +1,131 @@
+{
+  "video_id": "pluto_new_horizons",
+  "title": "Pluto Has a Giant Icy Heart. What New Horizons Discovered",
+  "description": "For decades Pluto was just a blurry dot. Then, in 2015, a spacecraft flew past and revealed a world with mountains of ice, flowing glaciers and a giant heart.\n\nIn this video we look at Clyde Tombaugh's 1930 discovery, why the International Astronomical Union reclassified Pluto as a dwarf planet in 2006, the New Horizons flyby, the nitrogen ice plain called Sputnik Planitia, the glaciers and churning ice cells inside the heart, and Pluto's oversized moon Charon.\n\nFacts are based on publicly available information from NASA, the Johns Hopkins Applied Physics Laboratory, the International Astronomical Union and the American Physical Society.",
+  "tags": [
+    "pluto",
+    "new horizons",
+    "dwarf planet",
+    "sputnik planitia",
+    "pluto heart",
+    "charon",
+    "clyde tombaugh",
+    "nasa",
+    "space facts",
+    "solar system",
+    "kuiper belt",
+    "astronomy",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/dwarf-planets/pluto/facts",
+    "https://www.aps.org/apsnews/2009/03/tombaugh-discovery-pluto-1930",
+    "https://iauarchive.eso.org/public/pluto/",
+    "https://www.nature.com/news/2006/060821/full/news060821-11.html",
+    "https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/",
+    "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-001A",
+    "https://www.nasa.gov/news-release/nasas-three-billion-mile-journey-to-pluto-reaches-historic-encounter/",
+    "https://www.jhuapl.edu/news/news-releases/200714b-five-years-after-New-Horizons-10-things-learned-about-Pluto",
+    "https://www.nasa.gov/solar-system/new-horizons-discovers-flowing-ices-on-pluto/",
+    "https://www.nasa.gov/solar-system/plutos-heart-like-a-cosmic-lava-lamp/",
+    "https://time.com/3957053/pluto-facts"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Pluto",
+      "highlight_text": "A HEART IN SPACE",
+      "narration": "For most of the last century, Pluto was little more than a faint dot. Then a spacecraft flew past and found a world with ice mountains, flowing glaciers and a giant heart."
+    },
+    {
+      "source": "pixabay",
+      "query": "observatory",
+      "highlight_text": "FOUND IN 1930",
+      "narration": "Pluto was discovered in 1930 by Clyde Tombaugh, a young self taught astronomer at Lowell Observatory in Flagstaff, Arizona. He was hunting for a distant planet beyond Neptune."
+    },
+    {
+      "source": "pixabay",
+      "query": "night sky stars",
+      "highlight_text": "SPOT THE DIFFERENCE",
+      "narration": "His method was painstaking. He compared photographs of the same patch of sky taken days apart, flipping between them. In February 1930, he spotted one faint dot that had moved."
+    },
+    {
+      "source": "pixabay",
+      "query": "roman statue",
+      "highlight_text": "NAMED BY AN 11-YEAR-OLD",
+      "narration": "The name came from Venetia Burney, an eleven year old girl in Oxford, England, who suggested Pluto, the Roman god of the underworld. The name stuck."
+    },
+    {
+      "source": "nasa",
+      "query": "Kuiper Belt object",
+      "highlight_text": "2006: DWARF PLANET",
+      "narration": "For 76 years, Pluto was the ninth planet. Then in August 2006, the International Astronomical Union adopted a new definition of a planet, and Pluto became a dwarf planet."
+    },
+    {
+      "source": "nasa",
+      "query": "Neptune",
+      "highlight_text": "NOT A CLEAR ORBIT",
+      "narration": "A planet must orbit the Sun, be big enough to pull itself round, and clear its orbital neighborhood. Pluto passes the first two tests but shares its region with many other icy bodies."
+    },
+    {
+      "source": "nasa",
+      "query": "New Horizons launch",
+      "highlight_text": "LAUNCHED JAN 2006",
+      "narration": "Ironically, NASA's New Horizons spacecraft was already on its way. It launched in January 2006, months before the vote, on a journey of about three billion miles."
+    },
+    {
+      "source": "nasa",
+      "query": "New Horizons Pluto",
+      "highlight_text": "12,500 KM AWAY",
+      "narration": "After nearly a decade, New Horizons flew past Pluto on July 14, 2015. At its closest, it passed about 12,500 kilometers above the surface, the first spacecraft ever to visit."
+    },
+    {
+      "source": "nasa",
+      "query": "Pluto surface",
+      "highlight_text": "2/3 OUR MOON",
+      "narration": "Pluto turned out to be about 2,377 kilometers across, roughly two thirds the width of Earth's Moon. Its surface averages around minus 232 degrees Celsius."
+    },
+    {
+      "source": "nasa",
+      "query": "Pluto heart",
+      "highlight_text": "THE HEART",
+      "narration": "The star of the flyby was a huge, bright, heart shaped region. Its western lobe is a vast plain called Sputnik Planitia, more than 1,000 kilometers across."
+    },
+    {
+      "source": "nasa",
+      "query": "Sputnik Planitia",
+      "highlight_text": "A NITROGEN GLACIER",
+      "narration": "Sputnik Planitia is a giant glacier, made mostly of frozen nitrogen, the same gas that makes up most of Earth's air. Its surface shows almost no impact craters, so it must be geologically young."
+    },
+    {
+      "source": "nasa",
+      "query": "Pluto ice plains",
+      "highlight_text": "A COSMIC LAVA LAMP",
+      "narration": "The ice is divided into polygon shaped cells. Scientists think warmer nitrogen ice slowly rises from below and sinks again, churning the surface like a giant, frozen lava lamp."
+    },
+    {
+      "source": "nasa",
+      "query": "Pluto mountains",
+      "highlight_text": "ICE MOUNTAINS",
+      "narration": "Around the plain rise mountains of water ice up to about three kilometers tall. On Pluto, water ice is rock hard, and dozens of nitrogen glaciers flow down from the highlands into the heart."
+    },
+    {
+      "source": "nasa",
+      "query": "Pluto atmosphere",
+      "highlight_text": "A HIDDEN OCEAN?",
+      "narration": "Pluto also has a thin atmosphere of nitrogen. And some scientists think a liquid water ocean may lie deep beneath Sputnik Planitia, though that is still being studied."
+    },
+    {
+      "source": "nasa",
+      "query": "Charon",
+      "highlight_text": "CHARON: HALF PLUTO",
+      "narration": "Pluto's largest moon, Charon, is about half Pluto's size, huge for a moon. New Horizons found a reddish cap at its north pole. Pluto has four smaller moons as well."
+    },
+    {
+      "source": "nasa",
+      "query": "New Horizons spacecraft",
+      "highlight_text": "SMALL BUT ALIVE",
+      "narration": "So what did New Horizons discover? Pluto may be a dwarf planet, but it is a surprisingly active world, with a heart of flowing nitrogen ice, mountains of water ice and a giant moon."
+    }
+  ]
+}

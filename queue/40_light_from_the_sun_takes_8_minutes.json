@@ -1,0 +1,129 @@
+{
+  "video_id": "light_from_the_sun_takes_8_minutes",
+  "title": "Sunlight Takes 8 Minutes to Reach Us, but Its Journey Began Long Ago",
+  "description": "When you step into the sunshine, the light hitting your skin left the Sun about eight minutes ago. But the energy behind it started out deep in the Sun's core much, much earlier. How much earlier?\n\nIn this video we look at the speed of light, why sunlight takes about eight minutes and twenty seconds to reach Earth, the zigzag random walk that energy takes from the Sun's core to its surface, what a light year really is, and why looking into space always means looking back in time.\n\nFacts are based on publicly available information from NASA, ESA and peer-reviewed research.",
+  "tags": [
+    "sunlight",
+    "speed of light",
+    "the sun",
+    "light year",
+    "astronomy",
+    "space facts",
+    "solar core",
+    "nuclear fusion",
+    "james webb space telescope",
+    "andromeda",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://spaceplace.nasa.gov/light-year/en/",
+    "https://svs.gsfc.nasa.gov/11084",
+    "https://www.sciencealert.com/the-sunlight-on-your-face-took-8-minutes-to-reach-earth-but-first-it-spent-170000-years-escaping-the-sun",
+    "https://www.nationalgeographic.com/science/article/sunshines-crazy-sloppy-path-to-you",
+    "https://solarscience.msfc.nasa.gov/interior.shtml",
+    "https://scied.ucar.edu/learning-zone/sun-space-weather/inside-sun",
+    "https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html",
+    "https://www.esa.int/kids/en/learn/Our_Universe/Story_of_the_Universe/Cosmic_distances",
+    "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-can-webb-study-the-early-universe/",
+    "https://esa.int/Science_Exploration/Space_Science/Webb/Webb_gazes_further_back_in_time"
+  ],
+  "scenes": [
+    {
+      "source": "nasa",
+      "query": "Sun",
+      "highlight_text": "8 MINUTES OLD?",
+      "narration": "When sunlight warms your face, that light left the Sun about eight minutes ago. But the energy behind it began its journey deep inside the Sun far, far earlier. How much earlier is astonishing."
+    },
+    {
+      "source": "pixabay",
+      "query": "light rays",
+      "highlight_text": "300,000 KM PER SECOND",
+      "narration": "Light is the fastest thing in the universe. In empty space it travels at about three hundred thousand kilometers every second, fast enough to circle Earth more than seven times in one second."
+    },
+    {
+      "source": "nasa",
+      "query": "Sun and Earth",
+      "highlight_text": "8 MIN 20 SEC",
+      "narration": "The Sun is about one hundred fifty million kilometers away. Even at light speed, crossing that gap takes roughly eight minutes and twenty seconds."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset",
+      "highlight_text": "A DELAYED SUN",
+      "narration": "That means we always see the Sun as it was a little over eight minutes ago. If it somehow vanished, we would keep seeing it shine for about eight more minutes."
+    },
+    {
+      "source": "nasa",
+      "query": "Moon",
+      "highlight_text": "MOON: ~1.3 SECONDS",
+      "narration": "Everything we see is a little bit in the past. Light from the Moon is about one point three seconds old. Even light from a friend across the room is a few billionths of a second old."
+    },
+    {
+      "source": "nasa",
+      "query": "solar surface",
+      "highlight_text": "15 MILLION °C CORE",
+      "narration": "Now go back further. Sunlight starts in the Sun's core, where temperatures reach about fifteen million degrees Celsius and nuclear fusion turns hydrogen into helium, releasing enormous energy."
+    },
+    {
+      "source": "nasa",
+      "query": "Sun interior",
+      "highlight_text": "PACKED SOLID",
+      "narration": "But the inside of the Sun is incredibly dense. Energy released as light cannot fly straight out. It travels only a tiny distance before it is absorbed, then sent off again in a random direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "maze",
+      "highlight_text": "A DRUNKEN WALK",
+      "narration": "Scientists call this a random walk. NASA describes it as a drunken walk, zigzagging from atom to atom, sometimes forward, sometimes backward, slowly working its way outward."
+    },
+    {
+      "source": "pixabay",
+      "query": "stopwatch",
+      "highlight_text": "2.3 SECONDS?",
+      "narration": "If the energy could travel in a straight line, it would cross from the core to the surface, nearly seven hundred thousand kilometers, in only about two point three seconds."
+    },
+    {
+      "source": "pixabay",
+      "query": "star trails",
+      "highlight_text": "10,000s OF YEARS",
+      "narration": "Instead, scientists estimate the trip takes anywhere from tens of thousands of years to around one hundred seventy thousand years. The exact number depends on the models used for the Sun's interior."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunlight leaves",
+      "highlight_text": "OLD ENERGY, NEW LIGHT",
+      "narration": "So the energy reaching you today started out long before modern cities existed. It spent ages wandering inside the Sun, then just over eight minutes racing to Earth."
+    },
+    {
+      "source": "nasa",
+      "query": "Milky Way",
+      "highlight_text": "1 LIGHT-YEAR",
+      "narration": "Space is so big that astronomers measure it with light. A light year is the distance light travels in one year, about nine and a half trillion kilometers."
+    },
+    {
+      "source": "nasa",
+      "query": "star field",
+      "highlight_text": "~4.2 LIGHT-YEARS",
+      "narration": "The nearest star beyond the Sun, Proxima Centauri, is just over four light years away. So when you look at its neighborhood in the sky, you see light that left more than four years ago."
+    },
+    {
+      "source": "nasa",
+      "query": "Andromeda galaxy",
+      "highlight_text": "2.5 MILLION YEARS AGO",
+      "narration": "The Andromeda galaxy, our nearest large galactic neighbor, is about two and a half million light years away. We see it as it was two and a half million years ago."
+    },
+    {
+      "source": "nasa",
+      "query": "Webb galaxies",
+      "highlight_text": "13+ BILLION YEARS",
+      "narration": "The James Webb Space Telescope goes further still. Light from the most distant galaxies it has seen left them more than thirteen billion years ago, when the universe was very young."
+    },
+    {
+      "source": "nasa",
+      "query": "Sun SDO",
+      "highlight_text": "A TIME MACHINE",
+      "narration": "So yes, sunlight takes about eight minutes to reach us, but its energy began its journey ages earlier in the core. Every time you look up, you are looking back in time."
+    }
+  ]
+}

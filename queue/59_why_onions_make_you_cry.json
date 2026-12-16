@@ -1,0 +1,126 @@
+{
+  "video_id": "why_onions_make_you_cry",
+  "title": "Why Do Onions Make You Cry? The Chemistry of Kitchen Tears",
+  "description": "A whole onion sitting on the counter will not make you cry. Cut into it, and within seconds your eyes start to sting. What changes the moment the knife goes in?\n\nIn this video we look at the hidden chemical trap inside onion cells, the enzyme alliinase, the 2002 discovery by researchers at House Foods in Japan of a second enzyme called lachrymatory factor synthase, the irritating gas syn-propanethial-S-oxide, and a 2025 Cornell study on how blade sharpness changes the spray. Plus a few simple kitchen tips.\n\nFacts are based on publicly available information from Nature, the Royal Society of Chemistry, Cornell University, Plant Physiology and other published research.",
+  "tags": [
+    "onions",
+    "why onions make you cry",
+    "chemistry",
+    "food science",
+    "kitchen tips",
+    "cooking",
+    "enzymes",
+    "science facts",
+    "everyday science",
+    "biology",
+    "plants",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.nature.com/articles/419685a",
+    "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "https://academic.oup.com/plphys/article/151/3/1294/6108529",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2492635",
+    "https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/",
+    "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+    "https://physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "chopping onion",
+      "highlight_text": "WHY THE TEARS?",
+      "narration": "A whole onion sitting on your counter will never make you cry. But slice into it, and within seconds your eyes sting and water. What changes the moment the knife goes in?"
+    },
+    {
+      "source": "pixabay",
+      "query": "onions",
+      "highlight_text": "A HIDDEN TRAP",
+      "narration": "The answer is a clever chemical defense. An onion keeps the ingredients for an irritating gas stored separately inside its cells. As long as the cells stay whole, nothing happens."
+    },
+    {
+      "source": "pixabay",
+      "query": "onion field",
+      "highlight_text": "SULFUR COMPOUNDS",
+      "narration": "Onions absorb sulfur from the soil and use it to build special sulfur containing compounds. These sit in the main part of the cell, waiting quietly."
+    },
+    {
+      "source": "pixabay",
+      "query": "red onion",
+      "highlight_text": "ENZYME: ALLIINASE",
+      "narration": "Separately, tucked away in small compartments, is an enzyme called alliinase. Enzymes are proteins that speed up chemical reactions, and this one is the trigger of the whole process."
+    },
+    {
+      "source": "pixabay",
+      "query": "knife cutting board",
+      "highlight_text": "CELLS BURST OPEN",
+      "narration": "When you cut an onion, you rip open thousands of cells. The enzyme and the sulfur compounds suddenly mix, and alliinase breaks those compounds apart in a fraction of a second."
+    },
+    {
+      "source": "pixabay",
+      "query": "laboratory test tubes",
+      "highlight_text": "THE 2002 DISCOVERY",
+      "narration": "For years, scientists thought alliinase alone made the tear gas. But in twenty oh two, researchers led by Shinsuke Imai at the Japanese company House Foods reported a surprise in the journal Nature."
+    },
+    {
+      "source": "pixabay",
+      "query": "chemistry lab",
+      "highlight_text": "A SECOND ENZYME",
+      "narration": "They found a second, previously unknown enzyme that onions need to make the tear gas. They named it lachrymatory factor synthase. Lachrymatory simply means tear producing."
+    },
+    {
+      "source": "pixabay",
+      "query": "white onion",
+      "highlight_text": "TWO STEPS, NOT ONE",
+      "narration": "So it is a two step process. Alliinase produces an unstable sulfur molecule. Then lachrymatory factor synthase quickly turns it into the real culprit, a gas called syn propanethial S oxide."
+    },
+    {
+      "source": "pixabay",
+      "query": "onion slices",
+      "highlight_text": "GAS IN THE AIR",
+      "narration": "This gas is volatile, meaning it easily drifts into the air. It rises from the cutting board straight toward your face, and some of it reaches the surface of your eyes."
+    },
+    {
+      "source": "pixabay",
+      "query": "human eye",
+      "highlight_text": "NERVES SOUND ALARM",
+      "narration": "There, it reacts with the watery film covering the eye, forming an irritating acid. Nerves in the eye sense the irritation and trigger tears to wash it away. It is a protective reflex."
+    },
+    {
+      "source": "pixabay",
+      "query": "trophy award",
+      "highlight_text": "AN IG NOBEL PRIZE",
+      "narration": "The discovery even earned the team a twenty thirteen Ig Nobel Prize in chemistry, an award for research that first makes people laugh, and then makes them think."
+    },
+    {
+      "source": "pixabay",
+      "query": "chef knife",
+      "highlight_text": "USE A SHARP KNIFE",
+      "narration": "So how can you cry less? First, use a sharp knife. A twenty twenty five Cornell University study filmed onion cutting at high speed and found that sharper blades produced fewer droplets."
+    },
+    {
+      "source": "pixabay",
+      "query": "slicing vegetables",
+      "highlight_text": "CUT SLOWLY",
+      "narration": "Blunt blades and faster cuts pushed out more spray, flung with more energy. The researchers recommend slow, steady cuts with a well sharpened knife to keep that mist down."
+    },
+    {
+      "source": "pixabay",
+      "query": "refrigerator food",
+      "highlight_text": "CHILL IT FIRST",
+      "narration": "Second, chill the onion before you chop it. Cooling may make the gas less volatile, so less of it drifts up from the cutting board toward your eyes."
+    },
+    {
+      "source": "pixabay",
+      "query": "cooking kitchen",
+      "highlight_text": "GOGGLES WORK TOO",
+      "narration": "And if you really want to stay dry eyed, simple swimming goggles can block the gas from reaching your eyes. It may look silly, but it works."
+    },
+    {
+      "source": "pixabay",
+      "query": "onion soup",
+      "highlight_text": "A CHEMICAL DEFENSE",
+      "narration": "So why do onions make you cry? Cutting breaks open their cells, two enzymes team up to make an irritating gas, and your eyes wash it away with tears. Delicious, but well defended."
+    }
+  ]
+}

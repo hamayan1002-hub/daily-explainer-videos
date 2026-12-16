@@ -1,0 +1,130 @@
+{
+  "video_id": "sahara_was_green",
+  "title": "The Sahara Was Once Green: Lakes, Hippos and a Wobbling Earth",
+  "description": "Today the Sahara is the largest hot desert on Earth. But just a few thousand years ago, much of it was grassland dotted with lakes, rivers and big animals. What turned the desert green, and what turned it back?\n\nIn this video we look at the African Humid Period, the slow wobble of Earth's axis that strengthened the African monsoon, the giant Lake Mega-Chad that was slightly larger than the Caspian Sea, the rock art of Tassili n'Ajjer showing giraffes, elephants and hippos, and the green Saharas that came and went many times in the past.\n\nFacts are based on publicly available information from NASA Earth Observatory, National Geographic, UNESCO, the University of Bristol, the Max Planck Society and peer-reviewed research.",
+  "tags": [
+    "sahara",
+    "green sahara",
+    "african humid period",
+    "desert",
+    "climate history",
+    "lake chad",
+    "rock art",
+    "tassili n'ajjer",
+    "earth science",
+    "orbital precession",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/remnants-of-an-ancient-lake-146304/",
+    "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+    "https://www.bristol.ac.uk/cabot/news/2023/green-sahara.html",
+    "https://www.helsinki.fi/en/news/climate-change/new-research-reveals-why-and-when-sahara-desert-was-green",
+    "https://www.mpg.de/24879459/recurring-cases-of-saharan-and-sahelian-greening-over-the-past-800-000-years",
+    "https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/",
+    "https://cp.copernicus.org/articles/9/223/2013/cp-9-223-2013.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507243",
+    "https://whc.unesco.org/en/list/179",
+    "https://www.guinnessworldrecords.com/world-records/largest-desert",
+    "https://en.wikipedia.org/wiki/African_humid_period"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "sahara desert",
+      "highlight_text": "THE SAHARA WAS GREEN",
+      "narration": "Picture the Sahara: endless sand, blazing sun, almost no rain. Now picture it covered in grass, with lakes, rivers, hippos and giraffes. Surprisingly, the second picture is real, and not that long ago."
+    },
+    {
+      "source": "pixabay",
+      "query": "sand dunes",
+      "highlight_text": "~9 MILLION SQ KM",
+      "narration": "Today the Sahara is the largest hot desert on Earth, covering roughly nine million square kilometers of northern Africa. In many places, years can pass with hardly any rain."
+    },
+    {
+      "source": "pixabay",
+      "query": "savanna",
+      "highlight_text": "~11,000-5,000 YEARS AGO",
+      "narration": "But roughly eleven thousand to five thousand years ago, during what scientists call the African Humid Period, much of the Sahara was savanna and grassland, with scattered trees and seasonal rivers."
+    },
+    {
+      "source": "pixabay",
+      "query": "giraffe",
+      "highlight_text": "SAVANNA ANIMALS",
+      "narration": "Animals we now link with Africa's savannas lived there. Giraffes, elephants, rhinos and hippos roamed regions that are bare rock and sand today."
+    },
+    {
+      "source": "nasa",
+      "query": "Lake Chad",
+      "highlight_text": "LAKE MEGA-CHAD",
+      "narration": "Lakes filled the low basins. The biggest, known as Lake Mega-Chad, peaked around seven thousand years ago. According to NASA, it covered more than four hundred thousand square kilometers."
+    },
+    {
+      "source": "pixabay",
+      "query": "lake aerial",
+      "highlight_text": "BIGGER THAN CASPIAN?",
+      "narration": "That would make it slightly larger than the Caspian Sea, the biggest lake on Earth today, though some studies estimate a bit smaller. Modern Lake Chad is just a fraction of that size."
+    },
+    {
+      "source": "pixabay",
+      "query": "spinning top",
+      "highlight_text": "EARTH'S WOBBLE",
+      "narration": "So what changed? The answer is in Earth's orbit. Our planet's axis slowly wobbles like a spinning top, a motion called precession, which completes a cycle roughly every twenty one thousand years."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth sun orbit",
+      "highlight_text": "STRONGER SUMMER SUN",
+      "narration": "This wobble shifts how much sunlight each hemisphere gets in each season. During the Humid Period, the Northern Hemisphere received more summer sunshine than it does today."
+    },
+    {
+      "source": "pixabay",
+      "query": "rain clouds",
+      "highlight_text": "MONSOON MOVES NORTH",
+      "narration": "Warmer summers strengthened the West African monsoon, the seasonal rains that sweep in from the Atlantic. The rains reached much farther north, deep into what is now desert."
+    },
+    {
+      "source": "pixabay",
+      "query": "cave painting",
+      "highlight_text": "15,000+ ROCK ARTWORKS",
+      "narration": "People living there left a record. At Tassili n'Ajjer in Algeria, a UNESCO World Heritage Site, more than fifteen thousand drawings and engravings show climate changes and animal migrations."
+    },
+    {
+      "source": "pixabay",
+      "query": "cattle herd",
+      "highlight_text": "GIRAFFES & HIPPOS",
+      "narration": "Many show giraffes, elephants, rhinos and hippos, animals that could never survive there now. Later paintings show people herding long horned cattle across the green landscape."
+    },
+    {
+      "source": "pixabay",
+      "query": "desert rocks",
+      "highlight_text": "~5,000 YEARS AGO",
+      "narration": "Then, as the wobble continued, northern summers weakened and the monsoon retreated south. By about five thousand years ago, the green Sahara had largely dried out into desert."
+    },
+    {
+      "source": "pixabay",
+      "query": "dry cracked earth",
+      "highlight_text": "FAST OR SLOW?",
+      "narration": "How fast that happened is still debated. Some records suggest a fairly sudden collapse, while others, like sediment from Lake Chad, point to a more gradual drying across centuries."
+    },
+    {
+      "source": "pixabay",
+      "query": "camel desert",
+      "highlight_text": "GREEN AGAIN & AGAIN",
+      "narration": "It was not a one time event. A 2023 study suggested green Saharas returned about every twenty one thousand years over the past eight hundred thousand years, driven by the same wobble."
+    },
+    {
+      "source": "pixabay",
+      "query": "glacier ice",
+      "highlight_text": "ICE AGES BLOCKED IT",
+      "narration": "There was one exception. During ice ages, huge ice sheets in the north cooled the atmosphere and held the monsoon back, so the Sahara stayed dry even when the orbit favored rain."
+    },
+    {
+      "source": "pixabay",
+      "query": "oasis palm trees",
+      "highlight_text": "WOBBLE = WATER",
+      "narration": "So yes, the Sahara really was green. A slow wobble of Earth's axis boosted the monsoon and filled the desert with lakes and life. And if the cycle continues, it could one day turn green again."
+    }
+  ]
+}

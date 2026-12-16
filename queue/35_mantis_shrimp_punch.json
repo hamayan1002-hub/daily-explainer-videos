@@ -1,0 +1,126 @@
+{
+  "video_id": "mantis_shrimp_punch",
+  "title": "The Mantis Shrimp: Fastest Punch in the Sea and a Color Vision Myth",
+  "description": "A sea creature the length of your hand can throw a punch so fast that the water around it boils into bubbles. And its eyes are just as strange, though not in the way the internet says.\n\nIn this video we look at how the mantis shrimp's spring loaded club strikes in a few thousandths of a second, why collapsing cavitation bubbles hit prey a second time, and the eyes with twelve types of color receptors. Then we look at a 2014 experiment that tested the popular claim that mantis shrimp see far more colors than we do.\n\nFacts are based on publicly available information from National Geographic, Nature, Science, the University of Queensland and other peer-reviewed research.",
+  "tags": [
+    "mantis shrimp",
+    "fastest punch",
+    "cavitation",
+    "color vision",
+    "animal eyes",
+    "ocean animals",
+    "marine biology",
+    "crustaceans",
+    "animal facts",
+    "science myths",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch",
+    "https://doi.org/10.1038/428819a",
+    "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+    "https://www.science.org/doi/10.1126/science.1245824",
+    "https://www.nature.com/articles/nphoton.2014.70",
+    "https://www.snexplores.org/article/shrimp-packs-punch",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9001920"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "mantis shrimp",
+      "highlight_text": "FASTEST PUNCH AT SEA",
+      "narration": "Meet one of the most dangerous animals in the ocean. It is about the size of your hand, it punches so fast the water boils into bubbles, and its eyes are a scientific puzzle."
+    },
+    {
+      "source": "pixabay",
+      "query": "coral reef",
+      "highlight_text": "NOT A SHRIMP",
+      "narration": "This is a mantis shrimp. Despite the name, it is neither a mantis nor a true shrimp, but a distant crustacean relative that lives in burrows and crevices in warm, shallow seas."
+    },
+    {
+      "source": "pixabay",
+      "query": "crab",
+      "highlight_text": "SMASHERS & SPEARERS",
+      "narration": "Mantis shrimp come in two main types. Spearers stab soft prey with spiny limbs. Smashers, like the peacock mantis shrimp, use hammer shaped clubs to break open snails and crabs."
+    },
+    {
+      "source": "pixabay",
+      "query": "snail shell",
+      "highlight_text": "~80 KM/H STRIKE",
+      "narration": "In 2004, biologist Sheila Patek and colleagues filmed the peacock mantis shrimp with high speed cameras. Its club hit about eighty kilometers per hour, more than twice as fast as earlier estimates."
+    },
+    {
+      "source": "pixabay",
+      "query": "slow motion water",
+      "highlight_text": "UNDER 3 MILLISECONDS",
+      "narration": "The whole strike is over in less than three thousandths of a second, with the club accelerating at up to ten thousand times the force of gravity."
+    },
+    {
+      "source": "pixabay",
+      "query": "metal spring coil",
+      "highlight_text": "A LOADED SPRING",
+      "narration": "Muscles alone cannot move that fast. Instead, the mantis shrimp slowly loads a saddle shaped spring in its arm, locks it in place, and then releases it all at once."
+    },
+    {
+      "source": "pixabay",
+      "query": "underwater bubbles",
+      "highlight_text": "CAVITATION BUBBLES",
+      "narration": "The club moves so fast that the water pressure behind it drops and the water briefly turns into vapor bubbles. This is called cavitation, the same effect that can damage boat propellers."
+    },
+    {
+      "source": "pixabay",
+      "query": "seashell",
+      "highlight_text": "HIT TWICE",
+      "narration": "When those bubbles collapse, they release a burst of energy, even tiny flashes of light. So prey gets hit twice: once by the club, and again by the collapsing bubbles."
+    },
+    {
+      "source": "pixabay",
+      "query": "aquarium glass",
+      "highlight_text": "GLASS BREAKER",
+      "narration": "Aquarium keepers have learned to respect them. Large smashers have been known to crack aquarium glass, which is why they are often kept in sturdy tanks."
+    },
+    {
+      "source": "pixabay",
+      "query": "eye macro",
+      "highlight_text": "12 COLOR RECEPTORS",
+      "narration": "Then there are the eyes. Humans have three types of color receptors. Mantis shrimp have twelve, eight for visible light and four for ultraviolet. They can even detect polarized light."
+    },
+    {
+      "source": "pixabay",
+      "query": "rainbow",
+      "highlight_text": "SUPER COLOR VISION?",
+      "narration": "That led to a popular claim online: with four times as many receptors, mantis shrimp must see a dazzling world of colors we cannot even imagine. Scientists tested it."
+    },
+    {
+      "source": "pixabay",
+      "query": "optical fiber light",
+      "highlight_text": "THE 2014 TEST",
+      "narration": "In a 2014 study in the journal Science, Hanne Thoen and colleagues at the University of Queensland trained mantis shrimp to pick a target color from two glowing optical fibers for food."
+    },
+    {
+      "source": "pixabay",
+      "query": "color spectrum",
+      "highlight_text": "WORSE THAN HUMANS",
+      "narration": "Then they made the two colors more and more similar. The shrimp needed a gap of about fifteen to twenty five nanometers in wavelength, while humans can separate colors about five nanometers apart."
+    },
+    {
+      "source": "pixabay",
+      "query": "butterfly",
+      "highlight_text": "MYTH BUSTED",
+      "narration": "In other words, despite twelve receptors, mantis shrimp are worse at telling similar colors apart than humans, and also worse than honeybees and butterflies. The super color vision idea did not hold up."
+    },
+    {
+      "source": "pixabay",
+      "query": "satellite",
+      "highlight_text": "SEES LIKE A SATELLITE?",
+      "narration": "So why so many receptors? One idea is that the shrimp skip the usual color comparisons and recognize colors directly from the pattern of receptors firing, like a satellite sensor. That is still being studied."
+    },
+    {
+      "source": "pixabay",
+      "query": "peacock mantis shrimp",
+      "highlight_text": "FAST, NOT FANCY",
+      "narration": "So the mantis shrimp really does have the fastest punch in the sea, boosted by boiling bubbles. But its famous eyes seem built for speed, not for seeing more colors than we do."
+    }
+  ]
+}

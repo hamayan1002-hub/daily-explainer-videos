@@ -1,0 +1,127 @@
+{
+  "video_id": "chameleon_color_change",
+  "title": "How Chameleons Really Change Color: Tiny Crystals, Not Paint",
+  "description": "Everyone knows chameleons change color to blend in. Except that is mostly not why they do it, and the way they do it is far stranger than mixing pigments.\n\nIn this video we look at the 2015 University of Geneva study that found chameleons tune a lattice of tiny guanine crystals in their skin, why color change is mainly about signaling and temperature rather than camouflage, the eyes that can move independently, and the ballistic tongue that can launch with an acceleration of more than two hundred and sixty times the force of gravity.\n\nFacts are based on publicly available information from the University of Geneva, Nature Communications, Brown University, Scientific Reports, the Smithsonian's National Zoo and other peer-reviewed research.",
+  "tags": [
+    "chameleon",
+    "chameleon color change",
+    "reptiles",
+    "animal facts",
+    "photonic crystals",
+    "biology",
+    "nanotechnology",
+    "lizards",
+    "madagascar",
+    "wildlife",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+    "https://www.unige.ch/medias/en/2015/cdp150310-en",
+    "https://nationalzoo.si.edu/animals/mellers-chameleon",
+    "https://www.nationalzoo.si.edu/node/10285",
+    "https://www.brown.edu/news/2016-01-04/chameleon",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698635",
+    "https://www.nationalgeographic.com/animals/article/160105-chameleons-tongue-speed-animals-science",
+    "https://www.nationalgeographic.com/magazine/article/chameleons-color-change-mimicry-science"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "chameleon",
+      "highlight_text": "MASTER OF DISGUISE?",
+      "narration": "Chameleons are famous for changing color to blend into their surroundings. But that popular idea is mostly wrong. Why and how they change color is far more surprising."
+    },
+    {
+      "source": "pixabay",
+      "query": "lizard skin",
+      "highlight_text": "NOT JUST PIGMENT",
+      "narration": "For a long time, people assumed chameleons worked like many other animals, moving dark and colored pigments around inside skin cells. Pigments do play a role, but they are not the whole story."
+    },
+    {
+      "source": "pixabay",
+      "query": "chameleon branch",
+      "highlight_text": "GENEVA, 2015",
+      "narration": "In twenty fifteen, a team at the University of Geneva, including Jeremie Teyssier and Michel Milinkovitch, studied panther chameleons from Madagascar, whose males are especially colorful."
+    },
+    {
+      "source": "pixabay",
+      "query": "crystal light",
+      "highlight_text": "TINY CRYSTALS",
+      "narration": "They found that beneath the outer skin lies a layer of special cells called iridophores. These cells contain tiny nanocrystals made of guanine, arranged in a regular lattice, like a microscopic grid."
+    },
+    {
+      "source": "pixabay",
+      "query": "prism rainbow",
+      "highlight_text": "COLOR FROM STRUCTURE",
+      "narration": "This grid does not hold color like paint. Instead, it reflects certain wavelengths of light depending on how far apart the crystals are. Scientists call this structural color."
+    },
+    {
+      "source": "pixabay",
+      "query": "green chameleon",
+      "highlight_text": "CALM = BLUE LIGHT",
+      "narration": "When a chameleon is calm, the crystals sit close together and reflect mostly blue light. Mixed with yellow pigment in the skin, that blue makes the animal look green."
+    },
+    {
+      "source": "pixabay",
+      "query": "colorful lizard",
+      "highlight_text": "EXCITED = YELLOW, RED",
+      "narration": "When the chameleon gets excited, it can change the spacing of the crystal grid. The crystals move about thirty percent farther apart, so longer wavelengths are reflected, and green skin shifts toward yellow or orange."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunlight leaves",
+      "highlight_text": "A SECOND LAYER",
+      "narration": "Deeper down there is a second layer of larger, messier crystals. It does not change color, but it strongly reflects near infrared light from the sun, which may help protect the animal from overheating."
+    },
+    {
+      "source": "pixabay",
+      "query": "lizard branch",
+      "highlight_text": "NOT FOR HIDING",
+      "narration": "So why change color at all? According to the Smithsonian's National Zoo, it is a misconception that chameleons change color to blend in. Their natural coloring already provides camouflage."
+    },
+    {
+      "source": "pixabay",
+      "query": "chameleon tree",
+      "highlight_text": "COLOR = MESSAGES",
+      "narration": "Instead, color is mainly a way to communicate. Males often flash bright colors to impress females or warn rivals, while darker, duller colors can be a sign of stress."
+    },
+    {
+      "source": "pixabay",
+      "query": "reptile sun",
+      "highlight_text": "TEMPERATURE CONTROL",
+      "narration": "Color can also help with temperature. Chameleons rely on outside heat, and darker skin absorbs more sunlight, while lighter colors reflect more. So shifting shade can help them warm up or avoid overheating."
+    },
+    {
+      "source": "pixabay",
+      "query": "chameleon eye",
+      "highlight_text": "INDEPENDENT EYES",
+      "narration": "Chameleons have other superpowers too. Their eyes sit in cone shaped turrets and can move independently, so one eye can watch the branches above while the other scans the leaves below."
+    },
+    {
+      "source": "pixabay",
+      "query": "cricket insect",
+      "highlight_text": "LOCK ON TARGET",
+      "narration": "When a chameleon spots an insect, both eyes swing forward and focus on it together. That helps the animal judge distance before it launches its secret weapon."
+    },
+    {
+      "source": "pixabay",
+      "query": "chameleon hunting",
+      "highlight_text": "BALLISTIC TONGUE",
+      "narration": "That weapon is its tongue. Elastic tissues in the tongue are loaded with energy like a stretched spring. When released, the tongue shoots out ballistically, far faster than muscle alone could move it."
+    },
+    {
+      "source": "pixabay",
+      "query": "small lizard",
+      "highlight_text": "264 G ACCELERATION",
+      "narration": "In twenty sixteen, a Brown University study found that a tiny chameleon species, Rhampholeon spinosus, launched its tongue with a peak acceleration of about two hundred sixty four times the force of gravity."
+    },
+    {
+      "source": "pixabay",
+      "query": "jungle leaves",
+      "highlight_text": "LIVING NANOTECH",
+      "narration": "So how do chameleons change color? By tuning a grid of tiny crystals in their skin. And they do it mainly to send messages and manage heat, not simply to hide."
+    }
+  ]
+}

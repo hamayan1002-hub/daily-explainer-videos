@@ -1,0 +1,129 @@
+{
+  "video_id": "great_wall_not_visible_from_space",
+  "title": "Can You See the Great Wall of China From Space? Not Really",
+  "description": "It is one of the most repeated facts in the world: the Great Wall of China is the only human-made structure you can see from space. The problem is that astronauts say it is not true.\n\nIn this video we look at why the wall is so hard to spot from orbit, what China's first astronaut Yang Liwei reported in 2003, what NASA and ESA astronauts have said and photographed with long lenses, what really stands out from the International Space Station, and the 2012 survey that measured the whole wall system at about 21,196 kilometers.\n\nFacts are based on publicly available information from NASA, ESA, China's State Administration of Cultural Heritage, the Journal of Optometry and international news reports.",
+  "tags": [
+    "great wall of china",
+    "visible from space",
+    "myth busting",
+    "space facts",
+    "international space station",
+    "astronauts",
+    "china",
+    "nasa",
+    "esa",
+    "history",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://webarchive.library.unt.edu/eot2008/20080917153200/http://www.nasa.gov/vision/space/workinginspace/great_wall.html",
+    "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+    "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
+    "https://www.esa.int/ESA_Multimedia/Images/2018/06/Great_Wall_of_China",
+    "https://www.esa.int/ESA_Multimedia/Images/2021/05/Great_Wall_of_China_from_space",
+    "https://www.esa.int/Space_in_Member_States/Belgium_-_Nederlands/Correctie_Proba_ziet_Chinese_Muur",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972694",
+    "https://livescience.com/20840-great-wall-china-long-thought.html",
+    "https://www.cbc.ca/news/world/great-wall-of-china-even-longer-than-previously-thought-1.1263111",
+    "https://www.nasa.gov/reference/international-space-station/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "great wall",
+      "highlight_text": "SEEN FROM SPACE?",
+      "narration": "You have probably heard that the Great Wall of China is the only human-made structure visible from space. It is repeated in books and classrooms everywhere. But is it true?"
+    },
+    {
+      "source": "pixabay",
+      "query": "great wall watchtower",
+      "highlight_text": "21,196 KM",
+      "narration": "The wall is certainly enormous. In twenty twelve, a Chinese government survey measured all its sections, built across many dynasties, at about twenty one thousand one hundred ninety six kilometers."
+    },
+    {
+      "source": "pixabay",
+      "query": "great wall mountains",
+      "highlight_text": "LONG BUT NARROW",
+      "narration": "But from far away, length is not what matters. Width is. According to a study in the Journal of Optometry, the wall is usually less than six meters wide."
+    },
+    {
+      "source": "nasa",
+      "query": "International Space Station",
+      "highlight_text": "ABOUT 400 KM UP",
+      "narration": "Astronauts on the International Space Station orbit roughly four hundred kilometers above Earth. From that height, a strip just a few meters wide is far too thin for the human eye to pick out."
+    },
+    {
+      "source": "pixabay",
+      "query": "ancient stone wall",
+      "highlight_text": "IT BLENDS IN",
+      "narration": "Color is another problem. According to NASA, the wall is built from materials that match the surrounding soil and rock in color and texture, so it blends into the landscape."
+    },
+    {
+      "source": "pixabay",
+      "query": "rocket launch",
+      "highlight_text": "YANG LIWEI, 2003",
+      "narration": "In October two thousand three, Yang Liwei became China's first astronaut in space. When he returned, he was asked if he had seen the Great Wall. He said he had not."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth from ISS",
+      "highlight_text": "NOT WITH BARE EYES",
+      "narration": "NASA agrees. A NASA feature explained that the wall generally is not visible to the unaided eye from low Earth orbit, and it is certainly not visible from the Moon."
+    },
+    {
+      "source": "pixabay",
+      "query": "telephoto lens",
+      "highlight_text": "800 MM LENS",
+      "narration": "Astronauts have photographed it, but only with powerful zoom lenses. In twenty eighteen, European astronaut Alexander Gerst used an eight hundred millimeter lens and called the naked eye view next to impossible."
+    },
+    {
+      "source": "nasa",
+      "query": "ISS Cupola",
+      "highlight_text": "SHOOTING BLIND",
+      "narration": "His colleague Thomas Pesquet used an even longer lens. He said the wall cannot be seen with the naked eye, but if you know exactly where to look, you can photograph it."
+    },
+    {
+      "source": "nasa",
+      "query": "China from space",
+      "highlight_text": "A RIVER, NOT A WALL",
+      "narration": "Even satellites can fool us. The European Space Agency once said a satellite image showed the Great Wall, then corrected it. The line was actually a river near Beijing."
+    },
+    {
+      "source": "nasa",
+      "query": "Earth at night",
+      "highlight_text": "CITY LIGHTS WIN",
+      "narration": "So what can astronauts see? At night, the most obvious human-made sight is city lights. Glowing cities and the roads between them stand out against the dark planet."
+    },
+    {
+      "source": "pixabay",
+      "query": "airport runway aerial",
+      "highlight_text": "AIRPORTS AND DAMS",
+      "narration": "During the day, NASA says astronauts can pick out cities, major roads, bridges, airports, dams and reservoirs. Many of these are wide, or contrast strongly with the ground around them."
+    },
+    {
+      "source": "pixabay",
+      "query": "desert road aerial",
+      "highlight_text": "WIDTH + CONTRAST",
+      "narration": "That is the key. Visibility from orbit depends on width and contrast, not length. A long, narrow wall made of local earth and stone has very little of either."
+    },
+    {
+      "source": "pixabay",
+      "query": "human eye",
+      "highlight_text": "A CABLE FROM 500 M",
+      "narration": "The Journal of Optometry study compared it to spotting a cable two centimeters thick from more than half a kilometer away. Its authors concluded the wall cannot be seen at a glance from space."
+    },
+    {
+      "source": "pixabay",
+      "query": "great wall sunset",
+      "highlight_text": "STILL A WONDER",
+      "narration": "None of this makes the Great Wall less amazing. Built and rebuilt over many centuries, it remains one of the greatest construction projects in human history."
+    },
+    {
+      "source": "pixabay",
+      "query": "great wall china aerial",
+      "highlight_text": "MYTH BUSTED",
+      "narration": "So can you see the Great Wall from space? Not with the naked eye. It is long, but too narrow and too well camouflaged. City lights are much easier to spot."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "video_id": "hummingbird_hovering",
+  "title": "How Do Hummingbirds Hover? Tiny Birds With Extreme Engines",
+  "description": "A hummingbird can hang perfectly still in midair, then zip backward away from a flower. How does a bird smaller than your thumb pull off flight that most birds cannot?\n\nIn this video we look at the twisting wings that let hummingbirds hover, how much lift comes from each wing stroke, wingbeats of up to about eighty per second, hearts that race at around 1,200 beats per minute, and the nightly torpor that lets some Andean hummingbirds cool down to just a few degrees above freezing.\n\nFacts are based on publicly available information from Smithsonian Magazine, the National Audubon Society, American Scientist, Biology Letters, Nature and other peer-reviewed research.",
+  "tags": [
+    "hummingbird",
+    "hummingbirds",
+    "hovering",
+    "bird flight",
+    "torpor",
+    "metabolism",
+    "bee hummingbird",
+    "birds",
+    "animal facts",
+    "biology",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/hummingbirds-andes-go-chilly-extremes-good-nights-sleep-180975767/",
+    "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/",
+    "https://www.americanscientist.org/node/4906",
+    "https://www.sciencenews.org/article/hummingbirds-black-metaltail-cold-torpor",
+    "https://www.audubon.org/magazine/where-do-hummingbirds-get-all-energy",
+    "https://ideas.repec.org/a/nat/nature/v435y2005i7045d10.1038_nature03647.html",
+    "https://phys.org/news/2005-06-hummingbird-flight-evolutionary-marvel.pdf",
+    "https://www.scientificamerican.com/article/high-tech-pictures-reveal/",
+    "https://birdlife.org/birds/hummingbird",
+    "https://www.fws.gov/story/hummingbirds-north-america",
+    "https://www.nwf.org/Magazines/National-Wildlife/1997/Life-in-the-Fast-Lane"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "hummingbird",
+      "highlight_text": "FROZEN IN MIDAIR",
+      "narration": "A hummingbird can hang perfectly still in the air in front of a flower, then dart sideways or even fly backward. How does such a tiny bird pull off flying tricks most birds cannot?"
+    },
+    {
+      "source": "pixabay",
+      "query": "hummingbird flower",
+      "highlight_text": "300+ SPECIES",
+      "narration": "There are more than three hundred species of hummingbirds, and they live only in the Americas, from Alaska all the way down to the southern tip of South America."
+    },
+    {
+      "source": "pixabay",
+      "query": "bee flower",
+      "highlight_text": "THE BEE HUMMINGBIRD",
+      "narration": "The smallest, the bee hummingbird of Cuba, weighs less than two grams and is the smallest bird in the world. Even common species often weigh only a few grams."
+    },
+    {
+      "source": "pixabay",
+      "query": "hummingbird feeder",
+      "highlight_text": "THE HOVER SECRET",
+      "narration": "The secret of hovering is in the shoulder. A hummingbird's wing can swivel far more than a typical bird's, so it sweeps forward and back instead of simply flapping up and down."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird slow motion",
+      "highlight_text": "WINGS FLIP OVER",
+      "narration": "On the backstroke, the wing turns almost upside down. That lets it push air downward on both strokes, a bit like an insect, keeping the bird hanging in one spot."
+    },
+    {
+      "source": "pixabay",
+      "query": "dragonfly",
+      "highlight_text": "75% DOWN, 25% UP",
+      "narration": "But it is not a perfect copy of insect flight. A 2005 study of rufous hummingbirds found that about three quarters of the lift came from the downstroke and about one quarter from the upstroke."
+    },
+    {
+      "source": "pixabay",
+      "query": "hummingbird wings",
+      "highlight_text": "UP TO ~80 BEATS/SEC",
+      "narration": "And those wings move incredibly fast. Many hummingbirds beat their wings dozens of times every second, and the smallest species can reach about eighty beats per second, the fastest of any bird."
+    },
+    {
+      "source": "pixabay",
+      "query": "heart beat",
+      "highlight_text": "1,200 BPM HEART",
+      "narration": "Powering that takes an extreme engine. A hummingbird's heart can race at around 1,200 beats per minute, about twenty beats every single second."
+    },
+    {
+      "source": "pixabay",
+      "query": "red flowers garden",
+      "highlight_text": "SUGAR-FUELED",
+      "narration": "Relative to their size, hummingbirds have one of the highest metabolic rates of any animal. They fuel it mostly with sugary flower nectar, plus small insects for protein."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird drinking nectar",
+      "highlight_text": "ALWAYS HUNGRY",
+      "narration": "Because they burn energy so fast, they have to feed again and again throughout the day, visiting flower after flower. A long night without food is a real danger."
+    },
+    {
+      "source": "pixabay",
+      "query": "night sky stars",
+      "highlight_text": "TORPOR MODE",
+      "narration": "Their solution is called torpor. At night, a hummingbird can drop into a deep, sleep like state where its body temperature falls and its metabolism slows dramatically."
+    },
+    {
+      "source": "pixabay",
+      "query": "andes mountains",
+      "highlight_text": "HEART: 1,200 TO 40",
+      "narration": "A 2020 study of hummingbirds in the Andes of Peru found that heart rates of about 1,200 beats per minute in the daytime fell to as low as forty beats per minute in torpor."
+    },
+    {
+      "source": "pixabay",
+      "query": "frost",
+      "highlight_text": "BODY TEMP ~3°C",
+      "narration": "One species, the black metaltail, let its body temperature fall to about three degrees Celsius, roughly thirty eight degrees Fahrenheit. That is the coldest body temperature ever recorded in a bird."
+    },
+    {
+      "source": "pixabay",
+      "query": "bird on branch",
+      "highlight_text": "2% VS 15% WEIGHT",
+      "narration": "It pays off. Birds that stayed in torpor for about twelve hours lost only around two percent of their body weight overnight, while some that barely used torpor lost up to fifteen percent."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunrise forest",
+      "highlight_text": "REBOOT AT DAWN",
+      "narration": "Around sunrise, the birds warm back up by vibrating their muscles, gaining about one degree Celsius every minute. Soon they are ready to hover again, burning energy at full speed."
+    },
+    {
+      "source": "pixabay",
+      "query": "hibiscus flower",
+      "highlight_text": "TINY BIRD, BIG ENGINE",
+      "narration": "So how do hummingbirds hover? Swiveling shoulders, wings that flip on every stroke and a racing heart keep them in place. And when night comes, torpor stops that engine from running them dry."
+    }
+  ]
+}

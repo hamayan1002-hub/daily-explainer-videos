@@ -1,0 +1,127 @@
+{
+  "video_id": "monarch_butterfly_migration",
+  "title": "Monarch Butterflies Fly 4,800 km to a Place They've Never Been",
+  "description": "Every fall, millions of monarch butterflies leave Canada and the United States and fly to a few mountain forests in central Mexico. None of them has ever made the trip before. So how do they find the way?\n\nIn this video we look at the eastern monarch migration of up to about 4,800 kilometers, the oyamel fir forests where they spend the winter, the multi-generation relay that brings them back north, the long-lived super generation, and the sun compass and magnetic sense that help guide them.\n\nFacts are based on publicly available information from the National Park Service, National Geographic, UMass Chan Medical School, Nature Communications and other peer-reviewed research.",
+  "tags": [
+    "monarch butterfly",
+    "butterfly migration",
+    "animal migration",
+    "insects",
+    "mexico",
+    "oyamel fir",
+    "animal navigation",
+    "nature",
+    "biology",
+    "wildlife",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://home.nps.gov/subjects/pollinators/migratingmonarchs.htm",
+    "https://www.nationalgeographic.com/animals/article/monarch-butterfly-migration",
+    "https://www.amnh.org/content/download/439452/6443903/file/monarch-migration.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/24960099",
+    "https://www.nature.com/articles/ncomms5164",
+    "https://www.umassmed.edu/news/articles/archives/2014/06/scientists-show-that-monarch-butterflies-employ-a-magnetic-compass-during-migration/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4514576",
+    "https://www.fws.gov/species/monarch-danaus-plexippus"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "monarch butterfly",
+      "highlight_text": "A TINY TRAVELER",
+      "narration": "Every fall, millions of monarch butterflies fly from Canada and the United States to a few mountain forests in Mexico. None of them has ever been there before. So how do they find it?"
+    },
+    {
+      "source": "pixabay",
+      "query": "butterfly flying",
+      "highlight_text": "UP TO 4,800 KM",
+      "narration": "For the eastern population, the journey can stretch up to about four thousand eight hundred kilometers, or roughly three thousand miles. It is one of the great insect migrations on Earth."
+    },
+    {
+      "source": "pixabay",
+      "query": "autumn meadow",
+      "highlight_text": "FALL SIGNALS",
+      "narration": "The trip begins as summer ends. Shorter days and dropping temperatures prompt monarchs to leave their breeding grounds and head south, riding air currents along the way."
+    },
+    {
+      "source": "pixabay",
+      "query": "fir forest mountains",
+      "highlight_text": "OYAMEL FORESTS",
+      "narration": "Their destination is a small area of oyamel fir forest, high in the mountains of central Mexico. The trees create a sheltered microclimate, cool enough to slow the butterflies down but usually not freezing."
+    },
+    {
+      "source": "pixabay",
+      "query": "butterflies tree",
+      "highlight_text": "MILLIONS ON BRANCHES",
+      "narration": "There, the monarchs gather by the millions, clustering densely on the branches of the fir trees. They spend the winter there, mostly resting until spring."
+    },
+    {
+      "source": "pixabay",
+      "query": "butterfly wings",
+      "highlight_text": "THE SUPER GENERATION",
+      "narration": "Here is the amazing part. These monarchs that make this trip are a special super generation. While a typical summer monarch lives only a few weeks, these butterflies can live up to about eight months."
+    },
+    {
+      "source": "pixabay",
+      "query": "spring flowers",
+      "highlight_text": "HEADING NORTH",
+      "narration": "In early spring, the same butterflies that flew south wake up, mate and begin heading north. But they do not make it all the way back. The return trip is a relay."
+    },
+    {
+      "source": "pixabay",
+      "query": "milkweed",
+      "highlight_text": "MILKWEED ONLY",
+      "narration": "Along the way, females lay eggs on milkweed plants. Milkweed is the only food monarch caterpillars can eat, so the whole migration depends on finding it."
+    },
+    {
+      "source": "pixabay",
+      "query": "caterpillar",
+      "highlight_text": "A RELAY RACE",
+      "narration": "The eggs hatch into striped caterpillars that grow, form a chrysalis and emerge as new butterflies. Those adults keep flying north, lay their own eggs, and the cycle repeats."
+    },
+    {
+      "source": "pixabay",
+      "query": "butterfly emerging",
+      "highlight_text": "UP TO 4-5 GENERATIONS",
+      "narration": "According to National Geographic, it can take as many as four to five generations to get back to Canada. Then, at the end of summer, a new super generation is born and heads south again."
+    },
+    {
+      "source": "pixabay",
+      "query": "sun rays",
+      "highlight_text": "A SUN COMPASS",
+      "narration": "So how does a butterfly that has never made the trip find the way? One key tool is the sun. Monarchs use the sun's position in the sky as a compass to keep heading south."
+    },
+    {
+      "source": "pixabay",
+      "query": "clock",
+      "highlight_text": "A CLOCK IN THE ANTENNAE",
+      "narration": "But the sun moves across the sky during the day. To correct for that, monarchs use an internal clock. Research shows key parts of this timekeeping system are found in their antennae."
+    },
+    {
+      "source": "pixabay",
+      "query": "compass",
+      "highlight_text": "A MAGNETIC SENSE",
+      "narration": "They have a backup too. In twenty fourteen, scientists at the University of Massachusetts Medical School showed that monarchs can sense Earth's magnetic field, using it like a compass in flight simulators."
+    },
+    {
+      "source": "pixabay",
+      "query": "cloudy sky",
+      "highlight_text": "WHEN CLOUDS ROLL IN",
+      "narration": "This magnetic compass depends on ultraviolet and blue light, and the antennae seem important for it too. It may help guide them on cloudy days, when the sun is hidden."
+    },
+    {
+      "source": "pixabay",
+      "query": "butterfly flower",
+      "highlight_text": "PROTECT THE ROUTE",
+      "narration": "This incredible journey depends on healthy habitat along the way, from milkweed fields in the north to the high fir forests in Mexico where the butterflies spend the winter."
+    },
+    {
+      "source": "pixabay",
+      "query": "orange butterfly",
+      "highlight_text": "BORN TO NAVIGATE",
+      "narration": "So how do monarchs find a place they have never been? A long-lived super generation steers by the sun, keeps time with clocks in its antennae, and can even sense Earth's magnetic field."
+    }
+  ]
+}

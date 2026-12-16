@@ -1,0 +1,127 @@
+{
+  "video_id": "salar_de_uyuni_mirror",
+  "title": "Salar de Uyuni: The Salt Flat That Turns Into a Giant Mirror",
+  "description": "High in the Andes of Bolivia lies a white plain so flat that satellites use it to check their measurements. After rain, it can turn into one of the most famous mirrors on Earth.\n\nIn this video we look at how the world's largest salt flat formed from ancient lakes, just how big and flat it is, why a few centimeters of rainwater create the mirror effect, what a 2025 satellite study found about that mirror, the lithium-rich brine beneath the salt, and why space agencies use the salar to calibrate satellite instruments.\n\nFacts are based on publicly available information from NASA Earth Observatory, the European Space Agency, the Copernicus Sentinel program and the U.S. Geological Survey.",
+  "tags": [
+    "salar de uyuni",
+    "salt flat",
+    "bolivia",
+    "worlds largest mirror",
+    "andes",
+    "lithium",
+    "satellite calibration",
+    "geography",
+    "earth science",
+    "travel",
+    "nature facts",
+    "science facts",
+    "explainer"
+  ],
+  "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/an-expanse-of-white-in-bolivia-84853",
+    "https://science.nasa.gov/earth/earth-observatory/lithium-harvesting-at-salar-de-uyuni-144976/",
+    "https://esa.int/ESA_Multimedia/Images/2017/07/Uyuni_salt_flat_Bolivia",
+    "https://www.esa.int/ESA_Multimedia/Images/2017/09/Proba-V_images_Salar_de_Uyuni",
+    "https://sentinels.copernicus.eu/web/success-stories/-/sentinel-3-reveals-the-salar-de-uyuni-s-seasonal-transformation",
+    "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "https://daily.jstor.org/salar-de-uyuni/"
+  ],
+  "scenes": [
+    {
+      "source": "pixabay",
+      "query": "salar de uyuni",
+      "highlight_text": "WALKING ON THE SKY",
+      "narration": "Imagine standing in the middle of the sky, with clouds above you and clouds below your feet. In the Andes of Bolivia, there is a place where that illusion can happen."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt desert",
+      "highlight_text": "LARGEST SALT FLAT",
+      "narration": "It is the Salar de Uyuni, the largest salt flat in the world. NASA measures it at about 10,600 square kilometers, roughly the size of the Big Island of Hawaii."
+    },
+    {
+      "source": "pixabay",
+      "query": "andes mountains",
+      "highlight_text": "3,600 M HIGH",
+      "narration": "And it sits high. The salt flat lies on the Altiplano, a high plateau in the central Andes, at roughly 3,600 meters above sea level, where the air is thin and dry."
+    },
+    {
+      "source": "pixabay",
+      "query": "lake mountains",
+      "highlight_text": "AN ANCIENT LAKE",
+      "narration": "Tens of thousands of years ago, this area was covered by giant prehistoric lakes. As the climate changed, the water slowly evaporated, leaving behind the minerals it had carried."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt crystals",
+      "highlight_text": "10+ METERS OF SALT",
+      "narration": "The result is a crust made mainly of halite, which is ordinary rock salt, and gypsum. In many places this crust is more than ten meters thick, built up over thousands of years."
+    },
+    {
+      "source": "pixabay",
+      "query": "white desert",
+      "highlight_text": "UNDER 1 M DIFFERENCE",
+      "narration": "What makes it truly special is how flat it is. According to the European Space Agency, surface height across the whole salt flat varies by less than one meter."
+    },
+    {
+      "source": "pixabay",
+      "query": "salt pattern",
+      "highlight_text": "DAZZLING WHITE",
+      "narration": "In the dry season, from about April to November, the surface is a blinding white plain of salt that stretches toward the horizon in every direction."
+    },
+    {
+      "source": "pixabay",
+      "query": "rain clouds",
+      "highlight_text": "THE RAINY SEASON",
+      "narration": "Then the rains come, roughly from December to March. Because the salt crust holds water like a tray, rain spreads across the flat in a sheet only a few centimeters deep."
+    },
+    {
+      "source": "pixabay",
+      "query": "uyuni reflection",
+      "highlight_text": "THE GIANT MIRROR",
+      "narration": "When the wind is calm, that thin layer of water becomes almost perfectly still. It reflects the sky so well that the horizon seems to vanish, and visitors appear to float among the clouds."
+    },
+    {
+      "source": "pixabay",
+      "query": "water reflection",
+      "highlight_text": "ONLY 1.8 CM DEEP",
+      "narration": "How shallow is it? During a field survey in February 2024, scientists measured the water at just 1.8 centimeters deep. Such a thin layer is hard for wind to ripple."
+    },
+    {
+      "source": "pixabay",
+      "query": "sunset reflection",
+      "highlight_text": "A PATCHY MIRROR",
+      "narration": "A 2025 study using radar from the Sentinel 3 satellite found the mirror is patchy. Smooth areas come and go, and the best chance of seeing it is roughly late January to early March."
+    },
+    {
+      "source": "pixabay",
+      "query": "satellite earth",
+      "highlight_text": "SATELLITE TEST SITE",
+      "narration": "That flatness is valuable in space. Satellites that measure height, like those tracking ice sheets and sea level, need a known flat target to check their instruments."
+    },
+    {
+      "source": "nasa",
+      "query": "ICESat",
+      "highlight_text": "CALIBRATING ICESAT",
+      "narration": "Scientists working with NASA's ICESat and Europe's Envisat used Salar de Uyuni to calibrate sensors. The European Space Agency still uses it to check radar altimeters on satellites like CryoSat and Sentinel 3."
+    },
+    {
+      "source": "pixabay",
+      "query": "turquoise pool",
+      "highlight_text": "LITHIUM BRINE",
+      "narration": "There is treasure below the salt too. Beneath the crust lies a mineral rich brine that holds one of the world's richest lithium deposits, the metal used in rechargeable batteries."
+    },
+    {
+      "source": "nasa",
+      "query": "Salar de Uyuni",
+      "highlight_text": "EVAPORATION PONDS",
+      "narration": "To collect it, brine is pumped into lined evaporation pools, where sun and wind slowly concentrate the lithium. The brine usually sits there for about six months."
+    },
+    {
+      "source": "pixabay",
+      "query": "bolivia landscape",
+      "highlight_text": "FLAT, WHITE, MIRRORED",
+      "narration": "So why does Salar de Uyuni become a mirror? An enormous, almost perfectly flat salt crust holds a thin sheet of rainwater. When the air is calm, Earth's largest salt flat reflects the sky."
+    }
+  ]
+}
