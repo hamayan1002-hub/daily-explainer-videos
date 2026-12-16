@@ -200,7 +200,23 @@
   "nasa:PIA04893": "assets/media/nasa/nasa_PIA04893.jpg",
   "nasa:PIA22327": "assets/media/nasa/nasa_PIA22327.jpg",
   "nasa:as16-113-18334": "assets/media/nasa/nasa_as16-113-18334.jpg",
-  "pixabay:22555": "assets/media/pixabay/pixabay_22555.mp4"
+  "pixabay:22555": "assets/media/pixabay/pixabay_22555.mp4",
+  "pixabay:908": "assets/media/pixabay/pixabay_908.mp4",
+  "pixabay:248": "assets/media/pixabay/pixabay_248.mp4",
+  "pixabay:137620": "assets/media/pixabay/pixabay_137620.mp4",
+  "pixabay:311": "assets/media/pixabay/pixabay_311.mp4",
+  "pixabay:76479": "assets/media/pixabay/pixabay_76479.mp4",
+  "pixabay:198473": "assets/media/pixabay/pixabay_198473.mp4",
+  "pixabay:11721": "assets/media/pixabay/pixabay_11721.mp4",
+  "nasa:MAF_20240408_NOLAeclipse02": "assets/media/nasa/nasa_MAF_20240408_NOLAeclipse02.jpg",
+  "pixabay:3149": "assets/media/pixabay/pixabay_3149.mp4",
+  "pixabay:49812": "assets/media/pixabay/pixabay_49812.mp4",
+  "pixabay:49809": "assets/media/pixabay/pixabay_49809.mp4",
+  "pixabay:207982": "assets/media/pixabay/pixabay_207982.mp4",
+  "nasa:iss006e48523": "assets/media/nasa/nasa_iss006e48523.jpg",
+  "pixabay:363946": "assets/media/pixabay/pixabay_363946.mp4",
+  "pixabay:2265": "assets/media/pixabay/pixabay_2265.mp4",
+  "nasa:PIA14102": "assets/media/nasa/nasa_PIA14102.jpg"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -383,7 +399,23 @@
   "nasa:PIA04893": 1,
   "nasa:PIA22327": 1,
   "nasa:as16-113-18334": 1,
-  "pixabay:22555": 1
+  "pixabay:22555": 1,
+  "pixabay:908": 1,
+  "pixabay:248": 1,
+  "pixabay:137620": 1,
+  "pixabay:311": 1,
+  "pixabay:76479": 1,
+  "pixabay:198473": 1,
+  "pixabay:11721": 1,
+  "nasa:MAF_20240408_NOLAeclipse02": 1,
+  "pixabay:3149": 1,
+  "pixabay:49812": 1,
+  "pixabay:49809": 1,
+  "pixabay:207982": 1,
+  "nasa:iss006e48523": 1,
+  "pixabay:363946": 1,
+  "pixabay:2265": 1,
+  "nasa:PIA14102": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -594,6 +626,24 @@
    "nasa:PIA22327",
    "nasa:as16-113-18334",
    "pixabay:22555"
+  ],
+  "antikythera_mechanism": [
+   "pixabay:908",
+   "pixabay:248",
+   "pixabay:137620",
+   "pixabay:311",
+   "pixabay:76479",
+   "pixabay:198473",
+   "pixabay:11721",
+   "nasa:MAF_20240408_NOLAeclipse02",
+   "pixabay:3149",
+   "pixabay:49812",
+   "pixabay:49809",
+   "pixabay:207982",
+   "nasa:iss006e48523",
+   "pixabay:363946",
+   "pixabay:2265",
+   "nasa:PIA14102"
   ]
  },
  "rejected": [
@@ -649,6 +699,7 @@
   "nasa:PIA11223",
   "nasa:PIA03817",
   "nasa:PIA06337",
-  "nasa:PIA07453"
+  "nasa:PIA07453",
+  "nasa:6757466"
  ]
 }
