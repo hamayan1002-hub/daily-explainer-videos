@@ -1,11 +1,11 @@
 name: Render video
 
-# Daily at 06:00 JST (21:00 UTC): take the next script from queue/ and render it.
+# Daily at 00:37 JST (15:37 UTC; off the hour because GitHub delays busy slots, often by many hours): take the next script from queue/ and render it.
 # Also runs when a script JSON is pushed into input/, or manually (workflow_dispatch,
 # e.g. from the GitHub mobile app) to render the next queued script right away.
 on:
   schedule:
-    - cron: "0 21 * * *"
+    - cron: "37 15 * * *"
   push:
     branches: [main, "claude/**"]
     paths: ["input/*.json"]
