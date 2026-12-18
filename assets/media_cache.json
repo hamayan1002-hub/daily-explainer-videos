@@ -264,7 +264,23 @@
   "nasa:PIA21104": "assets/media/nasa/nasa_PIA21104.jpg",
   "nasa:PIA04802": "assets/media/nasa/nasa_PIA04802.jpg",
   "nasa:NHQ201805050008": "assets/media/nasa/nasa_NHQ201805050008.jpg",
-  "pixabay:186200": "assets/media/pixabay/pixabay_186200.mp4"
+  "pixabay:186200": "assets/media/pixabay/pixabay_186200.mp4",
+  "pixabay:307130": "assets/media/pixabay/pixabay_307130.mp4",
+  "nasa:PIA22256": "assets/media/nasa/nasa_PIA22256.jpg",
+  "pixabay:353078": "assets/media/pixabay/pixabay_353078.mp4",
+  "pixabay:187688": "assets/media/pixabay/pixabay_187688.mp4",
+  "pixabay:378988": "assets/media/pixabay/pixabay_378988.mp4",
+  "pixabay:63283": "assets/media/pixabay/pixabay_63283.mp4",
+  "pixabay:6998": "assets/media/pixabay/pixabay_6998.mp4",
+  "pixabay:1084": "assets/media/pixabay/pixabay_1084.mp4",
+  "pixabay:236893": "assets/media/pixabay/pixabay_236893.mp4",
+  "pixabay:2818": "assets/media/pixabay/pixabay_2818.mp4",
+  "pixabay:62028": "assets/media/pixabay/pixabay_62028.mp4",
+  "pixabay:184332": "assets/media/pixabay/pixabay_184332.mp4",
+  "pixabay:168670": "assets/media/pixabay/pixabay_168670.mp4",
+  "pixabay:172575": "assets/media/pixabay/pixabay_172575.mp4",
+  "pixabay:231479": "assets/media/pixabay/pixabay_231479.mp4",
+  "nasa:GSFC_20171208_Archive_e000775": "assets/media/nasa/nasa_GSFC_20171208_Archive_e000775.jpg"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -511,7 +527,23 @@
   "nasa:PIA21104": 1,
   "nasa:PIA04802": 1,
   "nasa:NHQ201805050008": 1,
-  "pixabay:186200": 1
+  "pixabay:186200": 1,
+  "pixabay:307130": 1,
+  "nasa:PIA22256": 1,
+  "pixabay:353078": 1,
+  "pixabay:187688": 1,
+  "pixabay:378988": 1,
+  "pixabay:63283": 1,
+  "pixabay:6998": 1,
+  "pixabay:1084": 1,
+  "pixabay:236893": 1,
+  "pixabay:2818": 1,
+  "pixabay:62028": 1,
+  "pixabay:184332": 1,
+  "pixabay:168670": 1,
+  "pixabay:172575": 1,
+  "pixabay:231479": 1,
+  "nasa:GSFC_20171208_Archive_e000775": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -794,6 +826,24 @@
    "nasa:PIA04802",
    "nasa:NHQ201805050008",
    "pixabay:186200"
+  ],
+  "iceland_splitting_apart": [
+   "pixabay:307130",
+   "nasa:PIA22256",
+   "pixabay:353078",
+   "pixabay:187688",
+   "pixabay:378988",
+   "pixabay:63283",
+   "pixabay:6998",
+   "pixabay:1084",
+   "pixabay:236893",
+   "pixabay:2818",
+   "pixabay:62028",
+   "pixabay:184332",
+   "pixabay:168670",
+   "pixabay:172575",
+   "pixabay:231479",
+   "nasa:GSFC_20171208_Archive_e000775"
   ]
  },
  "rejected": [
