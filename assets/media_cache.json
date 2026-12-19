@@ -280,7 +280,23 @@
   "pixabay:168670": "assets/media/pixabay/pixabay_168670.mp4",
   "pixabay:172575": "assets/media/pixabay/pixabay_172575.mp4",
   "pixabay:231479": "assets/media/pixabay/pixabay_231479.mp4",
-  "nasa:GSFC_20171208_Archive_e000775": "assets/media/nasa/nasa_GSFC_20171208_Archive_e000775.jpg"
+  "nasa:GSFC_20171208_Archive_e000775": "assets/media/nasa/nasa_GSFC_20171208_Archive_e000775.jpg",
+  "pixabay:28707": "assets/media/pixabay/pixabay_28707.mp4",
+  "pixabay:28236": "assets/media/pixabay/pixabay_28236.mp4",
+  "pixabay:269640": "assets/media/pixabay/pixabay_269640.mp4",
+  "pixabay:67849": "assets/media/pixabay/pixabay_67849.mp4",
+  "pixabay:73712": "assets/media/pixabay/pixabay_73712.mp4",
+  "pixabay:28690": "assets/media/pixabay/pixabay_28690.mp4",
+  "pixabay:246391": "assets/media/pixabay/pixabay_246391.mp4",
+  "pixabay:207618": "assets/media/pixabay/pixabay_207618.mp4",
+  "pixabay:6399": "assets/media/pixabay/pixabay_6399.mp4",
+  "pixabay:995": "assets/media/pixabay/pixabay_995.mp4",
+  "pixabay:92618": "assets/media/pixabay/pixabay_92618.mp4",
+  "pixabay:114906": "assets/media/pixabay/pixabay_114906.mp4",
+  "pixabay:278750": "assets/media/pixabay/pixabay_278750.mp4",
+  "pixabay:44189": "assets/media/pixabay/pixabay_44189.mp4",
+  "pixabay:218066": "assets/media/pixabay/pixabay_218066.mp4",
+  "pixabay:262": "assets/media/pixabay/pixabay_262.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -543,7 +559,23 @@
   "pixabay:168670": 1,
   "pixabay:172575": 1,
   "pixabay:231479": 1,
-  "nasa:GSFC_20171208_Archive_e000775": 1
+  "nasa:GSFC_20171208_Archive_e000775": 1,
+  "pixabay:28707": 1,
+  "pixabay:28236": 1,
+  "pixabay:269640": 1,
+  "pixabay:67849": 1,
+  "pixabay:73712": 1,
+  "pixabay:28690": 1,
+  "pixabay:246391": 1,
+  "pixabay:207618": 1,
+  "pixabay:6399": 1,
+  "pixabay:995": 1,
+  "pixabay:92618": 1,
+  "pixabay:114906": 1,
+  "pixabay:278750": 1,
+  "pixabay:44189": 1,
+  "pixabay:218066": 1,
+  "pixabay:262": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -844,6 +876,24 @@
    "pixabay:172575",
    "pixabay:231479",
    "nasa:GSFC_20171208_Archive_e000775"
+  ],
+  "rainbows_are_circles": [
+   "pixabay:28707",
+   "pixabay:28236",
+   "pixabay:269640",
+   "pixabay:67849",
+   "pixabay:73712",
+   "pixabay:28690",
+   "pixabay:246391",
+   "pixabay:207618",
+   "pixabay:6399",
+   "pixabay:995",
+   "pixabay:92618",
+   "pixabay:114906",
+   "pixabay:278750",
+   "pixabay:44189",
+   "pixabay:218066",
+   "pixabay:262"
   ]
  },
  "rejected": [
