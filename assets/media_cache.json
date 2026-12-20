@@ -296,7 +296,23 @@
   "pixabay:278750": "assets/media/pixabay/pixabay_278750.mp4",
   "pixabay:44189": "assets/media/pixabay/pixabay_44189.mp4",
   "pixabay:218066": "assets/media/pixabay/pixabay_218066.mp4",
-  "pixabay:262": "assets/media/pixabay/pixabay_262.mp4"
+  "pixabay:262": "assets/media/pixabay/pixabay_262.mp4",
+  "pixabay:172469": "assets/media/pixabay/pixabay_172469.mp4",
+  "pixabay:109337": "assets/media/pixabay/pixabay_109337.mp4",
+  "pixabay:30761": "assets/media/pixabay/pixabay_30761.mp4",
+  "pixabay:30142": "assets/media/pixabay/pixabay_30142.mp4",
+  "pixabay:86629": "assets/media/pixabay/pixabay_86629.mp4",
+  "pixabay:144023": "assets/media/pixabay/pixabay_144023.mp4",
+  "pixabay:63891": "assets/media/pixabay/pixabay_63891.mp4",
+  "pixabay:198022": "assets/media/pixabay/pixabay_198022.mp4",
+  "pixabay:18241": "assets/media/pixabay/pixabay_18241.mp4",
+  "pixabay:33241": "assets/media/pixabay/pixabay_33241.mp4",
+  "pixabay:205009": "assets/media/pixabay/pixabay_205009.mp4",
+  "pixabay:154926": "assets/media/pixabay/pixabay_154926.mp4",
+  "pixabay:150875": "assets/media/pixabay/pixabay_150875.mp4",
+  "pixabay:22183": "assets/media/pixabay/pixabay_22183.mp4",
+  "pixabay:3741": "assets/media/pixabay/pixabay_3741.mp4",
+  "pixabay:268542": "assets/media/pixabay/pixabay_268542.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -575,7 +591,23 @@
   "pixabay:278750": 1,
   "pixabay:44189": 1,
   "pixabay:218066": 1,
-  "pixabay:262": 1
+  "pixabay:262": 1,
+  "pixabay:172469": 1,
+  "pixabay:109337": 1,
+  "pixabay:30761": 1,
+  "pixabay:30142": 1,
+  "pixabay:86629": 1,
+  "pixabay:144023": 1,
+  "pixabay:63891": 1,
+  "pixabay:198022": 1,
+  "pixabay:18241": 1,
+  "pixabay:33241": 1,
+  "pixabay:205009": 1,
+  "pixabay:154926": 1,
+  "pixabay:150875": 1,
+  "pixabay:22183": 1,
+  "pixabay:3741": 1,
+  "pixabay:268542": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -894,6 +926,24 @@
    "pixabay:44189",
    "pixabay:218066",
    "pixabay:262"
+  ],
+  "roman_concrete_self_healing": [
+   "pixabay:172469",
+   "pixabay:109337",
+   "pixabay:30761",
+   "pixabay:30142",
+   "pixabay:86629",
+   "pixabay:144023",
+   "pixabay:63891",
+   "pixabay:198022",
+   "pixabay:18241",
+   "pixabay:33241",
+   "pixabay:205009",
+   "pixabay:154926",
+   "pixabay:150875",
+   "pixabay:22183",
+   "pixabay:3741",
+   "pixabay:268542"
   ]
  },
  "rejected": [
