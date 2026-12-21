@@ -312,7 +312,23 @@
   "pixabay:150875": "assets/media/pixabay/pixabay_150875.mp4",
   "pixabay:22183": "assets/media/pixabay/pixabay_22183.mp4",
   "pixabay:3741": "assets/media/pixabay/pixabay_3741.mp4",
-  "pixabay:268542": "assets/media/pixabay/pixabay_268542.mp4"
+  "pixabay:268542": "assets/media/pixabay/pixabay_268542.mp4",
+  "pixabay:178826": "assets/media/pixabay/pixabay_178826.mp4",
+  "pixabay:178049": "assets/media/pixabay/pixabay_178049.mp4",
+  "pixabay:39116": "assets/media/pixabay/pixabay_39116.mp4",
+  "pixabay:15779": "assets/media/pixabay/pixabay_15779.mp4",
+  "pixabay:16453": "assets/media/pixabay/pixabay_16453.mp4",
+  "pixabay:28975": "assets/media/pixabay/pixabay_28975.mp4",
+  "pixabay:39120": "assets/media/pixabay/pixabay_39120.mp4",
+  "pixabay:249475": "assets/media/pixabay/pixabay_249475.mp4",
+  "pixabay:133576": "assets/media/pixabay/pixabay_133576.mp4",
+  "pixabay:30470": "assets/media/pixabay/pixabay_30470.mp4",
+  "pixabay:25785": "assets/media/pixabay/pixabay_25785.mp4",
+  "pixabay:14384": "assets/media/pixabay/pixabay_14384.mp4",
+  "pixabay:133574": "assets/media/pixabay/pixabay_133574.mp4",
+  "pixabay:7574": "assets/media/pixabay/pixabay_7574.mp4",
+  "pixabay:37144": "assets/media/pixabay/pixabay_37144.mp4",
+  "pixabay:80411": "assets/media/pixabay/pixabay_80411.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -607,7 +623,23 @@
   "pixabay:150875": 1,
   "pixabay:22183": 1,
   "pixabay:3741": 1,
-  "pixabay:268542": 1
+  "pixabay:268542": 1,
+  "pixabay:178826": 1,
+  "pixabay:178049": 1,
+  "pixabay:39116": 1,
+  "pixabay:15779": 1,
+  "pixabay:16453": 1,
+  "pixabay:28975": 1,
+  "pixabay:39120": 1,
+  "pixabay:249475": 1,
+  "pixabay:133576": 1,
+  "pixabay:30470": 1,
+  "pixabay:25785": 1,
+  "pixabay:14384": 1,
+  "pixabay:133574": 1,
+  "pixabay:7574": 1,
+  "pixabay:37144": 1,
+  "pixabay:80411": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -944,6 +976,24 @@
    "pixabay:22183",
    "pixabay:3741",
    "pixabay:268542"
+  ],
+  "honeybee_waggle_dance": [
+   "pixabay:178826",
+   "pixabay:178049",
+   "pixabay:39116",
+   "pixabay:15779",
+   "pixabay:16453",
+   "pixabay:28975",
+   "pixabay:39120",
+   "pixabay:249475",
+   "pixabay:133576",
+   "pixabay:30470",
+   "pixabay:25785",
+   "pixabay:14384",
+   "pixabay:133574",
+   "pixabay:7574",
+   "pixabay:37144",
+   "pixabay:80411"
   ]
  },
  "rejected": [
