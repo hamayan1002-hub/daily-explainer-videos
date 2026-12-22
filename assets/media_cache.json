@@ -328,7 +328,23 @@
   "pixabay:133574": "assets/media/pixabay/pixabay_133574.mp4",
   "pixabay:7574": "assets/media/pixabay/pixabay_7574.mp4",
   "pixabay:37144": "assets/media/pixabay/pixabay_37144.mp4",
-  "pixabay:80411": "assets/media/pixabay/pixabay_80411.mp4"
+  "pixabay:80411": "assets/media/pixabay/pixabay_80411.mp4",
+  "pixabay:304019": "assets/media/pixabay/pixabay_304019.mp4",
+  "nasa:iss071e457356": "assets/media/nasa/nasa_iss071e457356.jpg",
+  "pixabay:160767": "assets/media/pixabay/pixabay_160767.mp4",
+  "pixabay:1085": "assets/media/pixabay/pixabay_1085.mp4",
+  "pixabay:31611": "assets/media/pixabay/pixabay_31611.mp4",
+  "pixabay:2420": "assets/media/pixabay/pixabay_2420.mp4",
+  "pixabay:207042": "assets/media/pixabay/pixabay_207042.mp4",
+  "pixabay:154540": "assets/media/pixabay/pixabay_154540.mp4",
+  "pixabay:216290": "assets/media/pixabay/pixabay_216290.mp4",
+  "pixabay:53127": "assets/media/pixabay/pixabay_53127.mp4",
+  "pixabay:203336": "assets/media/pixabay/pixabay_203336.mp4",
+  "pixabay:85674": "assets/media/pixabay/pixabay_85674.mp4",
+  "pixabay:127490": "assets/media/pixabay/pixabay_127490.mp4",
+  "nasa:sl4-141-4340": "assets/media/nasa/nasa_sl4-141-4340.jpg",
+  "pixabay:384401": "assets/media/pixabay/pixabay_384401.mp4",
+  "pixabay:63427": "assets/media/pixabay/pixabay_63427.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -639,7 +655,23 @@
   "pixabay:133574": 1,
   "pixabay:7574": 1,
   "pixabay:37144": 1,
-  "pixabay:80411": 1
+  "pixabay:80411": 1,
+  "pixabay:304019": 1,
+  "nasa:iss071e457356": 1,
+  "pixabay:160767": 1,
+  "pixabay:1085": 1,
+  "pixabay:31611": 1,
+  "pixabay:2420": 1,
+  "pixabay:207042": 1,
+  "pixabay:154540": 1,
+  "pixabay:216290": 1,
+  "pixabay:53127": 1,
+  "pixabay:203336": 1,
+  "pixabay:85674": 1,
+  "pixabay:127490": 1,
+  "nasa:sl4-141-4340": 1,
+  "pixabay:384401": 1,
+  "pixabay:63427": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -994,6 +1026,24 @@
    "pixabay:7574",
    "pixabay:37144",
    "pixabay:80411"
+  ],
+  "mariana_trench_life": [
+   "pixabay:304019",
+   "nasa:iss071e457356",
+   "pixabay:160767",
+   "pixabay:1085",
+   "pixabay:31611",
+   "pixabay:2420",
+   "pixabay:207042",
+   "pixabay:154540",
+   "pixabay:216290",
+   "pixabay:53127",
+   "pixabay:203336",
+   "pixabay:85674",
+   "pixabay:127490",
+   "nasa:sl4-141-4340",
+   "pixabay:384401",
+   "pixabay:63427"
   ]
  },
  "rejected": [
@@ -1072,6 +1122,7 @@
   "nasa:PIA17348",
   "nasa:PIA13958",
   "nasa:PIA17358",
-  "nasa:PIA19811"
+  "nasa:PIA19811",
+  "nasa:iss074e0170877"
  ]
 }
