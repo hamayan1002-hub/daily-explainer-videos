@@ -344,7 +344,23 @@
   "pixabay:127490": "assets/media/pixabay/pixabay_127490.mp4",
   "nasa:sl4-141-4340": "assets/media/nasa/nasa_sl4-141-4340.jpg",
   "pixabay:384401": "assets/media/pixabay/pixabay_384401.mp4",
-  "pixabay:63427": "assets/media/pixabay/pixabay_63427.mp4"
+  "pixabay:63427": "assets/media/pixabay/pixabay_63427.mp4",
+  "pixabay:171802": "assets/media/pixabay/pixabay_171802.mp4",
+  "pixabay:188722": "assets/media/pixabay/pixabay_188722.mp4",
+  "pixabay:4753": "assets/media/pixabay/pixabay_4753.mp4",
+  "pixabay:21116": "assets/media/pixabay/pixabay_21116.mp4",
+  "pixabay:321952": "assets/media/pixabay/pixabay_321952.mp4",
+  "pixabay:54924": "assets/media/pixabay/pixabay_54924.mp4",
+  "pixabay:4504": "assets/media/pixabay/pixabay_4504.mp4",
+  "pixabay:121695": "assets/media/pixabay/pixabay_121695.mp4",
+  "pixabay:175324": "assets/media/pixabay/pixabay_175324.mp4",
+  "nasa:KSC-20240819-PH-JBS01_0012": "assets/media/nasa/nasa_KSC-20240819-PH-JBS01_0012.jpg",
+  "pixabay:397": "assets/media/pixabay/pixabay_397.mp4",
+  "pixabay:159049": "assets/media/pixabay/pixabay_159049.mp4",
+  "pixabay:80": "assets/media/pixabay/pixabay_80.mp4",
+  "pixabay:87789": "assets/media/pixabay/pixabay_87789.mp4",
+  "pixabay:283395": "assets/media/pixabay/pixabay_283395.mp4",
+  "pixabay:6851": "assets/media/pixabay/pixabay_6851.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -671,7 +687,23 @@
   "pixabay:127490": 1,
   "nasa:sl4-141-4340": 1,
   "pixabay:384401": 1,
-  "pixabay:63427": 1
+  "pixabay:63427": 1,
+  "pixabay:171802": 1,
+  "pixabay:188722": 1,
+  "pixabay:4753": 1,
+  "pixabay:21116": 1,
+  "pixabay:321952": 1,
+  "pixabay:54924": 1,
+  "pixabay:4504": 1,
+  "pixabay:121695": 1,
+  "pixabay:175324": 1,
+  "nasa:KSC-20240819-PH-JBS01_0012": 1,
+  "pixabay:397": 1,
+  "pixabay:159049": 1,
+  "pixabay:80": 1,
+  "pixabay:87789": 1,
+  "pixabay:283395": 1,
+  "pixabay:6851": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1044,6 +1076,24 @@
    "nasa:sl4-141-4340",
    "pixabay:384401",
    "pixabay:63427"
+  ],
+  "your_eyes_blind_spot": [
+   "pixabay:171802",
+   "pixabay:188722",
+   "pixabay:4753",
+   "pixabay:21116",
+   "pixabay:321952",
+   "pixabay:54924",
+   "pixabay:4504",
+   "pixabay:121695",
+   "pixabay:175324",
+   "nasa:KSC-20240819-PH-JBS01_0012",
+   "pixabay:397",
+   "pixabay:159049",
+   "pixabay:80",
+   "pixabay:87789",
+   "pixabay:283395",
+   "pixabay:6851"
   ]
  },
  "rejected": [
