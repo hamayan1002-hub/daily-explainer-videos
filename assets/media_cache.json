@@ -376,7 +376,23 @@
   "nasa:ARC-1977-AC77-0850": "assets/media/nasa/nasa_ARC-1977-AC77-0850.jpg",
   "nasa:PIA07872": "assets/media/nasa/nasa_PIA07872.jpg",
   "nasa:GSFC_20220520_M14162_SaturnMoons": "assets/media/nasa/nasa_GSFC_20220520_M14162_SaturnMoons.jpg",
-  "pixabay:218740": "assets/media/pixabay/pixabay_218740.mp4"
+  "pixabay:218740": "assets/media/pixabay/pixabay_218740.mp4",
+  "pixabay:47614": "assets/media/pixabay/pixabay_47614.mp4",
+  "pixabay:209665": "assets/media/pixabay/pixabay_209665.mp4",
+  "pixabay:141964": "assets/media/pixabay/pixabay_141964.mp4",
+  "pixabay:234416": "assets/media/pixabay/pixabay_234416.mp4",
+  "pixabay:251262": "assets/media/pixabay/pixabay_251262.mp4",
+  "pixabay:17310": "assets/media/pixabay/pixabay_17310.mp4",
+  "pixabay:191107": "assets/media/pixabay/pixabay_191107.mp4",
+  "pixabay:154726": "assets/media/pixabay/pixabay_154726.mp4",
+  "pixabay:3344": "assets/media/pixabay/pixabay_3344.mp4",
+  "pixabay:186405": "assets/media/pixabay/pixabay_186405.mp4",
+  "pixabay:103073": "assets/media/pixabay/pixabay_103073.mp4",
+  "pixabay:8119": "assets/media/pixabay/pixabay_8119.mp4",
+  "pixabay:190183": "assets/media/pixabay/pixabay_190183.mp4",
+  "pixabay:14963": "assets/media/pixabay/pixabay_14963.mp4",
+  "pixabay:24106": "assets/media/pixabay/pixabay_24106.mp4",
+  "pixabay:329674": "assets/media/pixabay/pixabay_329674.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -735,7 +751,23 @@
   "nasa:ARC-1977-AC77-0850": 1,
   "nasa:PIA07872": 1,
   "nasa:GSFC_20220520_M14162_SaturnMoons": 1,
-  "pixabay:218740": 1
+  "pixabay:218740": 1,
+  "pixabay:47614": 1,
+  "pixabay:209665": 1,
+  "pixabay:141964": 1,
+  "pixabay:234416": 1,
+  "pixabay:251262": 1,
+  "pixabay:17310": 1,
+  "pixabay:191107": 1,
+  "pixabay:154726": 1,
+  "pixabay:3344": 1,
+  "pixabay:186405": 1,
+  "pixabay:103073": 1,
+  "pixabay:8119": 1,
+  "pixabay:190183": 1,
+  "pixabay:14963": 1,
+  "pixabay:24106": 1,
+  "pixabay:329674": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1144,6 +1176,24 @@
    "nasa:PIA07872",
    "nasa:GSFC_20220520_M14162_SaturnMoons",
    "pixabay:218740"
+  ],
+  "why_ice_floats": [
+   "pixabay:47614",
+   "pixabay:209665",
+   "pixabay:141964",
+   "pixabay:234416",
+   "pixabay:251262",
+   "pixabay:17310",
+   "pixabay:191107",
+   "pixabay:154726",
+   "pixabay:3344",
+   "pixabay:186405",
+   "pixabay:103073",
+   "pixabay:8119",
+   "pixabay:190183",
+   "pixabay:14963",
+   "pixabay:24106",
+   "pixabay:329674"
   ]
  },
  "rejected": [
