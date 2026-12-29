@@ -440,7 +440,23 @@
   "pixabay:245021": "assets/media/pixabay/pixabay_245021.mp4",
   "pixabay:29314": "assets/media/pixabay/pixabay_29314.mp4",
   "pixabay:188284": "assets/media/pixabay/pixabay_188284.mp4",
-  "pixabay:88207": "assets/media/pixabay/pixabay_88207.mp4"
+  "pixabay:88207": "assets/media/pixabay/pixabay_88207.mp4",
+  "pixabay:128259": "assets/media/pixabay/pixabay_128259.mp4",
+  "nasa:iss073e0425936": "assets/media/nasa/nasa_iss073e0425936.jpg",
+  "pixabay:7320": "assets/media/pixabay/pixabay_7320.mp4",
+  "pixabay:282513": "assets/media/pixabay/pixabay_282513.mp4",
+  "pixabay:138711": "assets/media/pixabay/pixabay_138711.mp4",
+  "pixabay:78059": "assets/media/pixabay/pixabay_78059.mp4",
+  "pixabay:206379": "assets/media/pixabay/pixabay_206379.mp4",
+  "pixabay:276144": "assets/media/pixabay/pixabay_276144.mp4",
+  "pixabay:56493": "assets/media/pixabay/pixabay_56493.mp4",
+  "pixabay:88707": "assets/media/pixabay/pixabay_88707.mp4",
+  "pixabay:128114": "assets/media/pixabay/pixabay_128114.mp4",
+  "pixabay:206376": "assets/media/pixabay/pixabay_206376.mp4",
+  "pixabay:33131": "assets/media/pixabay/pixabay_33131.mp4",
+  "pixabay:371741": "assets/media/pixabay/pixabay_371741.mp4",
+  "pixabay:148594": "assets/media/pixabay/pixabay_148594.mp4",
+  "pixabay:233867": "assets/media/pixabay/pixabay_233867.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -863,7 +879,23 @@
   "pixabay:245021": 1,
   "pixabay:29314": 1,
   "pixabay:188284": 1,
-  "pixabay:88207": 1
+  "pixabay:88207": 1,
+  "pixabay:128259": 1,
+  "nasa:iss073e0425936": 1,
+  "pixabay:7320": 1,
+  "pixabay:282513": 1,
+  "pixabay:138711": 1,
+  "pixabay:78059": 1,
+  "pixabay:206379": 1,
+  "pixabay:276144": 1,
+  "pixabay:56493": 1,
+  "pixabay:88707": 1,
+  "pixabay:128114": 1,
+  "pixabay:206376": 1,
+  "pixabay:33131": 1,
+  "pixabay:371741": 1,
+  "pixabay:148594": 1,
+  "pixabay:233867": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1344,6 +1376,24 @@
    "pixabay:29314",
    "pixabay:188284",
    "pixabay:88207"
+  ],
+  "dead_sea_floating": [
+   "pixabay:128259",
+   "nasa:iss073e0425936",
+   "pixabay:7320",
+   "pixabay:282513",
+   "pixabay:138711",
+   "pixabay:78059",
+   "pixabay:206379",
+   "pixabay:276144",
+   "pixabay:56493",
+   "pixabay:88707",
+   "pixabay:128114",
+   "pixabay:206376",
+   "pixabay:33131",
+   "pixabay:371741",
+   "pixabay:148594",
+   "pixabay:233867"
   ]
  },
  "rejected": [
@@ -1512,6 +1562,8 @@
   "nasa:PIA02239",
   "nasa:PIA01954",
   "nasa:PIA02230",
-  "nasa:PIA03152"
+  "nasa:PIA03152",
+  "nasa:PIA01916",
+  "nasa:PIA01814"
  ]
 }
