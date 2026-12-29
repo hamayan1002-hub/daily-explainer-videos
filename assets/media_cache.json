@@ -424,7 +424,23 @@
   "pixabay:116763": "assets/media/pixabay/pixabay_116763.mp4",
   "pixabay:203773": "assets/media/pixabay/pixabay_203773.mp4",
   "pixabay:137015": "assets/media/pixabay/pixabay_137015.mp4",
-  "pixabay:162949": "assets/media/pixabay/pixabay_162949.mp4"
+  "pixabay:162949": "assets/media/pixabay/pixabay_162949.mp4",
+  "pixabay:19426": "assets/media/pixabay/pixabay_19426.mp4",
+  "pixabay:142579": "assets/media/pixabay/pixabay_142579.mp4",
+  "pixabay:91069": "assets/media/pixabay/pixabay_91069.mp4",
+  "pixabay:7141": "assets/media/pixabay/pixabay_7141.mp4",
+  "pixabay:150154": "assets/media/pixabay/pixabay_150154.mp4",
+  "pixabay:9999": "assets/media/pixabay/pixabay_9999.mp4",
+  "pixabay:37720": "assets/media/pixabay/pixabay_37720.mp4",
+  "pixabay:257239": "assets/media/pixabay/pixabay_257239.mp4",
+  "pixabay:143636": "assets/media/pixabay/pixabay_143636.mp4",
+  "pixabay:331030": "assets/media/pixabay/pixabay_331030.mp4",
+  "pixabay:25477": "assets/media/pixabay/pixabay_25477.mp4",
+  "pixabay:136726": "assets/media/pixabay/pixabay_136726.mp4",
+  "pixabay:245021": "assets/media/pixabay/pixabay_245021.mp4",
+  "pixabay:29314": "assets/media/pixabay/pixabay_29314.mp4",
+  "pixabay:188284": "assets/media/pixabay/pixabay_188284.mp4",
+  "pixabay:88207": "assets/media/pixabay/pixabay_88207.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -831,7 +847,23 @@
   "pixabay:116763": 1,
   "pixabay:203773": 1,
   "pixabay:137015": 1,
-  "pixabay:162949": 1
+  "pixabay:162949": 1,
+  "pixabay:19426": 1,
+  "pixabay:142579": 1,
+  "pixabay:91069": 1,
+  "pixabay:7141": 1,
+  "pixabay:150154": 1,
+  "pixabay:9999": 1,
+  "pixabay:37720": 1,
+  "pixabay:257239": 1,
+  "pixabay:143636": 1,
+  "pixabay:331030": 1,
+  "pixabay:25477": 1,
+  "pixabay:136726": 1,
+  "pixabay:245021": 1,
+  "pixabay:29314": 1,
+  "pixabay:188284": 1,
+  "pixabay:88207": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1294,6 +1326,24 @@
    "pixabay:203773",
    "pixabay:137015",
    "pixabay:162949"
+  ],
+  "snowflakes_six_sides": [
+   "pixabay:19426",
+   "pixabay:142579",
+   "pixabay:91069",
+   "pixabay:7141",
+   "pixabay:150154",
+   "pixabay:9999",
+   "pixabay:37720",
+   "pixabay:257239",
+   "pixabay:143636",
+   "pixabay:331030",
+   "pixabay:25477",
+   "pixabay:136726",
+   "pixabay:245021",
+   "pixabay:29314",
+   "pixabay:188284",
+   "pixabay:88207"
   ]
  },
  "rejected": [
