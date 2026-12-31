@@ -472,7 +472,23 @@
   "nasa:s88e5086": "assets/media/nasa/nasa_s88e5086.jpg",
   "nasa:jsc2010e166578": "assets/media/nasa/nasa_jsc2010e166578.jpg",
   "nasa:iss039e017154": "assets/media/nasa/nasa_iss039e017154.jpg",
-  "nasa:iss050e029074": "assets/media/nasa/nasa_iss050e029074.jpg"
+  "nasa:iss050e029074": "assets/media/nasa/nasa_iss050e029074.jpg",
+  "pixabay:4435": "assets/media/pixabay/pixabay_4435.mp4",
+  "pixabay:138891": "assets/media/pixabay/pixabay_138891.mp4",
+  "pixabay:238347": "assets/media/pixabay/pixabay_238347.mp4",
+  "nasa:GSFC_20171208_Archive_e001267": "assets/media/nasa/nasa_GSFC_20171208_Archive_e001267.jpg",
+  "pixabay:161939": "assets/media/pixabay/pixabay_161939.mp4",
+  "pixabay:129736": "assets/media/pixabay/pixabay_129736.mp4",
+  "pixabay:184008": "assets/media/pixabay/pixabay_184008.mp4",
+  "pixabay:302170": "assets/media/pixabay/pixabay_302170.mp4",
+  "pixabay:316": "assets/media/pixabay/pixabay_316.mp4",
+  "pixabay:13772": "assets/media/pixabay/pixabay_13772.mp4",
+  "pixabay:153976": "assets/media/pixabay/pixabay_153976.mp4",
+  "pixabay:127713": "assets/media/pixabay/pixabay_127713.mp4",
+  "pixabay:140111": "assets/media/pixabay/pixabay_140111.mp4",
+  "nasa:KSC-20240819-PH-JBS01_0009": "assets/media/nasa/nasa_KSC-20240819-PH-JBS01_0009.jpg",
+  "pixabay:191159": "assets/media/pixabay/pixabay_191159.mp4",
+  "pixabay:121952": "assets/media/pixabay/pixabay_121952.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -927,7 +943,23 @@
   "nasa:s88e5086": 1,
   "nasa:jsc2010e166578": 1,
   "nasa:iss039e017154": 1,
-  "nasa:iss050e029074": 1
+  "nasa:iss050e029074": 1,
+  "pixabay:4435": 1,
+  "pixabay:138891": 1,
+  "pixabay:238347": 1,
+  "nasa:GSFC_20171208_Archive_e001267": 1,
+  "pixabay:161939": 1,
+  "pixabay:129736": 1,
+  "pixabay:184008": 1,
+  "pixabay:302170": 1,
+  "pixabay:316": 1,
+  "pixabay:13772": 1,
+  "pixabay:153976": 1,
+  "pixabay:127713": 1,
+  "pixabay:140111": 1,
+  "nasa:KSC-20240819-PH-JBS01_0009": 1,
+  "pixabay:191159": 1,
+  "pixabay:121952": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1444,6 +1476,24 @@
    "nasa:jsc2010e166578",
    "nasa:iss039e017154",
    "nasa:iss050e029074"
+  ],
+  "arctic_tern_migration": [
+   "pixabay:4435",
+   "pixabay:138891",
+   "pixabay:238347",
+   "nasa:GSFC_20171208_Archive_e001267",
+   "pixabay:161939",
+   "pixabay:129736",
+   "pixabay:184008",
+   "pixabay:302170",
+   "pixabay:316",
+   "pixabay:13772",
+   "pixabay:153976",
+   "pixabay:127713",
+   "pixabay:140111",
+   "nasa:KSC-20240819-PH-JBS01_0009",
+   "pixabay:191159",
+   "pixabay:121952"
   ]
  },
  "rejected": [
