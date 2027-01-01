@@ -488,7 +488,23 @@
   "pixabay:140111": "assets/media/pixabay/pixabay_140111.mp4",
   "nasa:KSC-20240819-PH-JBS01_0009": "assets/media/nasa/nasa_KSC-20240819-PH-JBS01_0009.jpg",
   "pixabay:191159": "assets/media/pixabay/pixabay_191159.mp4",
-  "pixabay:121952": "assets/media/pixabay/pixabay_121952.mp4"
+  "pixabay:121952": "assets/media/pixabay/pixabay_121952.mp4",
+  "pixabay:36992": "assets/media/pixabay/pixabay_36992.mp4",
+  "pixabay:17399": "assets/media/pixabay/pixabay_17399.mp4",
+  "pixabay:69307": "assets/media/pixabay/pixabay_69307.mp4",
+  "pixabay:152599": "assets/media/pixabay/pixabay_152599.mp4",
+  "pixabay:3899": "assets/media/pixabay/pixabay_3899.mp4",
+  "pixabay:4305": "assets/media/pixabay/pixabay_4305.mp4",
+  "pixabay:45": "assets/media/pixabay/pixabay_45.mp4",
+  "pixabay:17141": "assets/media/pixabay/pixabay_17141.mp4",
+  "pixabay:42852": "assets/media/pixabay/pixabay_42852.mp4",
+  "pixabay:218681": "assets/media/pixabay/pixabay_218681.mp4",
+  "pixabay:262189": "assets/media/pixabay/pixabay_262189.mp4",
+  "nasa:PIA12110": "assets/media/nasa/nasa_PIA12110.jpg",
+  "pixabay:29224": "assets/media/pixabay/pixabay_29224.mp4",
+  "pixabay:5393": "assets/media/pixabay/pixabay_5393.mp4",
+  "pixabay:45986": "assets/media/pixabay/pixabay_45986.mp4",
+  "pixabay:20276": "assets/media/pixabay/pixabay_20276.mp4"
  },
  "used_global": {
   "nasa:PIA25838": 1,
@@ -959,7 +975,23 @@
   "pixabay:140111": 1,
   "nasa:KSC-20240819-PH-JBS01_0009": 1,
   "pixabay:191159": 1,
-  "pixabay:121952": 1
+  "pixabay:121952": 1,
+  "pixabay:36992": 1,
+  "pixabay:17399": 1,
+  "pixabay:69307": 1,
+  "pixabay:152599": 1,
+  "pixabay:3899": 1,
+  "pixabay:4305": 1,
+  "pixabay:45": 1,
+  "pixabay:17141": 1,
+  "pixabay:42852": 1,
+  "pixabay:218681": 1,
+  "pixabay:262189": 1,
+  "nasa:PIA12110": 1,
+  "pixabay:29224": 1,
+  "pixabay:5393": 1,
+  "pixabay:45986": 1,
+  "pixabay:20276": 1
  },
  "used_by_video": {
   "space_mystery_001": [
@@ -1494,6 +1526,24 @@
    "nasa:KSC-20240819-PH-JBS01_0009",
    "pixabay:191159",
    "pixabay:121952"
+  ],
+  "is_glass_a_liquid": [
+   "pixabay:36992",
+   "pixabay:17399",
+   "pixabay:69307",
+   "pixabay:152599",
+   "pixabay:3899",
+   "pixabay:4305",
+   "pixabay:45",
+   "pixabay:17141",
+   "pixabay:42852",
+   "pixabay:218681",
+   "pixabay:262189",
+   "nasa:PIA12110",
+   "pixabay:29224",
+   "pixabay:5393",
+   "pixabay:45986",
+   "pixabay:20276"
   ]
  },
  "rejected": [
